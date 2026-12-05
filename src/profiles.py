@@ -14,8 +14,8 @@ A cell is "returning-heavy" when 25% or more of its users are returning users
   P5 International           outside the US, any device
 
 Likelihood of an engaged session per profile = session-weighted mean of the
-gradient-boosting prediction (model fitted on all genuine traffic of the four
-modeled pages); observed rates are reported beside it.
+tuned Random Forest prediction (best model in src/model_tuned.py, refit on all
+genuine traffic of the four modeled pages); observed rates are reported beside it.
 
 Friction map: profile x page observed engaged rate on genuine traffic. A cell is
 a friction point when it has 1,000+ sessions and sits 5+ points below that
@@ -24,13 +24,15 @@ page average, used to rank friction points by size.
 
 Outputs: data/profiles.csv, data/friction_map.csv
 """
+import json
 import sys
 import numpy as np
 import pandas as pd
-from sklearn.ensemble import HistGradientBoostingRegressor
+from sklearn.ensemble import RandomForestClassifier
 
 sys.path.insert(0, __file__.rsplit("/", 1)[0])
-from model import prepare, PAGES  # noqa: E402
+from model import prepare  # noqa: E402
+from model_tuned import encode, expand  # noqa: E402
 
 PROFILE_NAMES = {
     "P1": "Returning US desktop", "P2": "Returning US mobile", "P3": "New US desktop",
@@ -54,16 +56,12 @@ def main(model_csv, out_dir):
     gen["ret_share"] = np.where(gen.total_users > 0, gen.returning_users / gen.total_users, 0)
     gen["profile"] = assign(gen)
 
-    # gradient-boosting likelihood on the four modeled pages
+    # tuned Random Forest likelihood on the four modeled pages
     m = prepare(gen)
-    feats = ["page", "device", "is_us", "ret_10", "weekend"]
-    X = m[feats].copy()
-    X["page"] = X.page.map({p: i for i, p in enumerate(PAGES)})
-    X["device"] = X.device.map({"desktop": 0, "mobile": 1, "tablet/other": 2})
-    gb = HistGradientBoostingRegressor(max_iter=400, learning_rate=0.05, max_leaf_nodes=31,
-                                       min_samples_leaf=40, categorical_features=[0, 1],
-                                       random_state=0).fit(X, m.rate, sample_weight=m.sessions)
-    gen.loc[m.index, "pred"] = gb.predict(X).clip(0, 1)
+    params = json.load(open(f"{out_dir}/tuned_params.json"))["random_forest"]
+    Xe, ye, we = expand(m)
+    rf = RandomForestClassifier(n_jobs=-1, random_state=0, **params).fit(Xe, ye, sample_weight=we)
+    gen.loc[m.index, "pred"] = rf.predict_proba(encode(m))[:, 1]
 
     tot = gen.sessions.sum()
     rows = []

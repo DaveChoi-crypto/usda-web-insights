@@ -3,6 +3,7 @@ USDA Web Insights: interactive app for the QM 389 final project (Team 5).
 
 Views
   1. USDA overview      system-wide traffic from GSA analytics.usa.gov
+  1b. Six-page explorer exploratory analysis of the six pages with filters
   2. Bot screening      how automated traffic was separated from genuine visitors
   3. Predictive drivers ranked factors behind engaged sessions
   4. User profiles      profiles built from the drivers, with service recommendations
@@ -54,6 +55,12 @@ def load():
         profiles=f("profiles.csv"),
         recs=f("recommendations.csv"),
         fm=f("friction_map.csv"),
+        cmp=f("model_comparison.csv"),
+        rfi=f("rf_importance.csv"),
+        eda=f("eda_page_summary.csv"),
+        rows=f("usda_model.csv", parse_dates=["date"],
+               usecols=["page", "date", "device", "is_us", "sessions", "engaged_sessions",
+                        "total_users", "returning_users", "bot_flag"]),
     )
     d["knowledge"] = (DATA / "advisor_knowledge.md").read_text()
     return d
@@ -82,11 +89,11 @@ k1, k2, k3, k4 = st.columns(4)
 k1.metric("USDA-wide visits (GSA)", f"{D['monthly_device'].visits.sum() / 1e6:.0f}M")
 k2.metric("Six-page sessions flagged as bots",
           f"{bot.sessions_flagged.sum() / bot.sessions.sum():.0%}")
-k3.metric("Strongest driver", D["rank"].iloc[0].driver)
+k3.metric("Strongest driver", D["rank"].iloc[0].driver.replace(" (page)", ""))
 k4.metric("Top-priority profile", top_profile.profile)
 
-tabs = st.tabs(["USDA overview", "Bot screening", "Predictive drivers", "User profiles",
-                "Friction map", "AI advisor"])
+tabs = st.tabs(["USDA overview", "Six-page explorer", "Bot screening", "Predictive drivers",
+                "User profiles", "Friction map", "AI advisor"])
 
 # ---------- 1. overview ----------
 with tabs[0]:
@@ -127,8 +134,79 @@ with tabs[0]:
             f"{D['ai'].iloc[0].assistant} accounts for {D['ai'].iloc[0].visits / ai_total:.0%}. "
             "The Radio comparison uses two different Analytics properties, so shares are approximate.")
 
-# ---------- 2. bot screening ----------
+# ---------- 1b. six-page explorer (EDA) ----------
 with tabs[1]:
+    st.subheader("Explore the six pages")
+    st.caption("Exploratory view of the USDA GA4 export. Filters apply to every chart on this tab.")
+    r = D["rows"]
+    c1, c2, c3, c4 = st.columns([3, 2, 1.4, 1.6])
+    pages = c1.multiselect("Pages", PAGES, default=PAGES)
+    devs = c2.multiselect("Devices", ["desktop", "mobile", "tablet", "smart tv"],
+                          default=["desktop", "mobile", "tablet", "smart tv"])
+    geo = c3.radio("Visitors", ["All", "US", "Non-US"], horizontal=False)
+    traffic = c4.radio("Traffic", ["Genuine only", "All traffic"], horizontal=False)
+    f = r[r.page.isin(pages) & r.device.isin(devs)]
+    if geo != "All":
+        f = f[f.is_us == (1 if geo == "US" else 0)]
+    if traffic == "Genuine only":
+        f = f[f.bot_flag == 0]
+    if f.empty:
+        st.warning("No data for this selection.")
+    else:
+        s = f.sessions.sum()
+        a, b, c, d = st.columns(4)
+        a.metric("Sessions", f"{s:,.0f}")
+        b.metric("Engaged rate", f"{f.engaged_sessions.sum() / s:.1%}")
+        c.metric("Mobile share", f"{f.loc[f.device == 'mobile', 'sessions'].sum() / s:.0%}")
+        d.metric("Returning-user share", f"{f.returning_users.sum() / max(f.total_users.sum(), 1):.0%}")
+        f = f.assign(month=f.date.dt.strftime("%Y-%m"))
+        mm = f.groupby(["month", "page"]).agg(sessions=("sessions", "sum"),
+                                              engaged=("engaged_sessions", "sum")).reset_index()
+        mm["engaged_rate"] = mm.engaged / mm.sessions
+        left, right = st.columns(2)
+        log = left.toggle("Log scale", value=True)
+        fig = px.line(mm, x="month", y="sessions", color="page", markers=True, log_y=log,
+                      title="Monthly sessions by page")
+        left.plotly_chart(style(fig), use_container_width=True)
+        fig = px.line(mm[mm.sessions >= 500], x="month", y="engaged_rate", color="page", markers=True,
+                      title="Monthly engaged-session rate (months with 500+ sessions)")
+        fig.update_yaxes(tickformat=".0%")
+        right.write("")
+        right.plotly_chart(style(fig), use_container_width=True)
+        left, right = st.columns(2)
+        wd = f.assign(dn=f.date.dt.dayofweek, weekday=f.date.dt.day_name().str[:3]).groupby(
+            ["dn", "weekday"])[["sessions", "engaged_sessions"]].sum().reset_index()
+        wd["engaged_rate"] = wd.engaged_sessions / wd.sessions
+        fig = px.bar(wd, x="weekday", y="engaged_rate", title="Engaged rate by weekday",
+                     color=wd.dn.ge(5).map({True: "weekend", False: "weekday"}),
+                     color_discrete_map={"weekday": BLUE, "weekend": GRAY},
+                     text=wd.engaged_rate.map(lambda v: f"{v:.0%}"))
+        fig.update_yaxes(tickformat=".0%")
+        left.plotly_chart(style(fig), use_container_width=True)
+        ret = (f.returning_users / f.total_users.where(f.total_users > 0)).fillna(0)
+        band = pd.cut(ret, [-0.01, 0.1, 0.2, 0.3, 0.4, 1.0],
+                      labels=["0-10%", "10-20%", "20-30%", "30-40%", "40%+"])
+        rb = f.assign(band=band).groupby("band", observed=True)[["sessions", "engaged_sessions"]].sum()
+        rb = rb.reset_index()
+        rb["engaged_rate"] = rb.engaged_sessions / rb.sessions
+        fig = px.bar(rb, x="band", y="engaged_rate", title="Engaged rate by returning-user share",
+                     text=rb.engaged_rate.map(lambda v: f"{v:.0%}"), color_discrete_sequence=[BLUE])
+        fig.update_yaxes(tickformat=".0%")
+        right.plotly_chart(style(fig), use_container_width=True)
+    e = D["eda"].copy()
+    e = e[["page", "sessions", "genuine_share", "engaged_rate", "mobile_share", "us_share",
+           "returning_share", "avg_duration_sec", "views_per_session", "countries"]]
+    e.columns = ["Page", "All sessions", "Genuine share", "Engaged rate (genuine)", "Mobile share",
+                 "US share", "Returning share", "Avg duration (s)", "Views per session", "Countries"]
+    st.markdown("**Page summary** (genuine traffic unless noted)")
+    st.dataframe(e.style.format({"All sessions": "{:,.0f}", "Genuine share": "{:.0%}",
+                                 "Engaged rate (genuine)": "{:.0%}", "Mobile share": "{:.0%}",
+                                 "US share": "{:.0%}", "Returning share": "{:.0%}",
+                                 "Avg duration (s)": "{:.0f}", "Views per session": "{:.2f}"}),
+                 hide_index=True, use_container_width=True)
+
+# ---------- 2. bot screening ----------
+with tabs[2]:
     st.subheader("Separating genuine visitors from automated traffic")
     st.markdown("Rules (surge, almost no returning users, desktop-only, odd page depth, one session "
                 "per user) plus a persistent-pattern rule, with Isolation Forest as a second "
@@ -168,7 +246,7 @@ with tabs[1]:
                "flagged under all 27 settings tested.")
 
 # ---------- 3. drivers ----------
-with tabs[2]:
+with tabs[3]:
     st.subheader("What drives an engaged session")
     rk = D["rank"].sort_values("deviance_share")
     a, b = st.columns(2)
@@ -202,16 +280,28 @@ with tabs[2]:
                 "odds of an engaged session compared with the Homepage. Returning visitors and US "
                 "visitors engage more; mobile and weekend visits engage less. With bots included, "
                 "US visitors look *less* engaged than foreign visitors; the filter reverses that.")
-    v = D["val"][["model", "test_wmae", "segment_wmae", "logloss_gain_vs_baseline"]].copy()
-    v.columns = ["Model", "Cell-level error (wMAE)", "Segment-level error (wMAE)",
-                 "Log-loss gain vs baseline"]
-    st.markdown("**Validation** (train Sep 2025 to May 2026, test Jun to Sep 2026)")
-    st.dataframe(v.style.format({c: "{:.3f}" for c in v.columns[1:3]} |
-                                {"Log-loss gain vs baseline": "{:+.1%}"}),
-                 hide_index=True, use_container_width=True)
+    left, right = st.columns([3, 2])
+    v = D["cmp"][["model", "test_auc", "test_logloss", "test_brier", "segment_wmae",
+                  "segment_error_cut_vs_baseline"]].copy()
+    v["segment_error_cut_vs_baseline"] = 0.0 - v.segment_error_cut_vs_baseline + 0.0
+    v.columns = ["Model", "AUC", "Log loss", "Brier score", "Segment error (wMAE)",
+                 "Segment error vs baseline"]
+    left.markdown("**Model comparison** (train Sep 2025 to May 2026, test Jun to Sep 2026; "
+                  "Random Forest and boosting tuned on a time-based validation split)")
+    left.dataframe(v.style.format({"AUC": "{:.3f}", "Log loss": "{:.3f}", "Brier score": "{:.3f}",
+                                   "Segment error (wMAE)": "{:.3f}",
+                                   "Segment error vs baseline": "{:+.0%}"}),
+                   hide_index=True, use_container_width=True)
+    left.caption("The tuned Random Forest is the best predictor (lowest log loss, Brier score and "
+                 "segment error) and scores the profile likelihoods. The logistic model is kept "
+                 "because its odds ratios are easy to explain.")
+    ri = D["rfi"].sort_values("rf_permutation_importance")
+    fig = px.bar(ri, x="rf_permutation_importance", y="driver", orientation="h",
+                 title="Random Forest permutation importance", color_discrete_sequence=[BLUE])
+    right.plotly_chart(style(fig, 300), use_container_width=True)
 
 # ---------- 4. profiles ----------
-with tabs[3]:
+with tabs[4]:
     st.subheader("User profiles and recommended services")
     st.caption("Profiles are groups of traffic built from the top drivers (returning share, US vs "
                "international, device). The data is aggregated, so profiles describe traffic "
@@ -240,7 +330,7 @@ with tabs[3]:
     st.success(f"**Recommended service:** {r.service}\n\n{r.detail}\n\n**AI support:** {r.ai}")
 
 # ---------- 5. friction map ----------
-with tabs[4]:
+with tabs[5]:
     st.subheader("Content friction map")
     fm = D["fm"]
     metric = st.radio("Show", ["Engaged rate", "Gap vs page average"], horizontal=True)
@@ -377,7 +467,7 @@ def offline_answer(q):
             "prioritize?*")
 
 
-with tabs[5]:
+with tabs[6]:
     st.subheader("AI advisor")
     online = bool(secret("GROQ_API_KEY"))
     st.caption("Connected to Groq LLM, grounded in this project's results." if online else

@@ -12,7 +12,7 @@ The interactive app (`app.py`) presents the results and includes an AI advisor c
 ## Repository structure
 
 ```
-app.py                     Streamlit app (6 views + AI advisor)
+app.py                     Streamlit app (7 views incl. six-page explorer + AI advisor)
 requirements.txt
 .streamlit/config.toml     app theme
 .streamlit/secrets.toml.example   template for the Groq API key (never commit the real key)
@@ -22,6 +22,8 @@ src/
   clean.py                 tidy page-day-country-device table from the GA4 export
   bot_filter.py            bot screening (rules + persistent pattern + Isolation Forest)
   model.py                 weighted logistic regression + gradient boosting, driver ranking, validation
+  model_tuned.py           tuned Random Forest and tuned gradient boosting (classification), model comparison
+  eda.py                   exploratory analysis tables for the six pages
   profiles.py              user profiles and friction map
   build_knowledge.py       recommendations and the knowledge file that grounds the chatbot
 data/
@@ -32,6 +34,8 @@ data/
   screen_cells.csv                 page-country-day screening table with all signals
   bot_summary.csv, bot_sensitivity.csv
   driver_ranking.csv, model_odds_ratios.csv, model_validation*.csv
+  model_comparison.csv, rf_importance.csv, tuned_params.json, rf_tuning_log.csv
+  eda_*.csv                        exploratory analysis tables
   profiles.csv, friction_map.csv, recommendations.csv
   gsa_*.csv                        system-wide summaries
   advisor_knowledge.md             results summary used by the AI advisor
@@ -47,7 +51,9 @@ pip install -r requirements.txt
 python src/clean.py data/raw/USDA_Dataset_Raw.xlsx data
 python src/bot_filter.py data/usda_clean.csv data
 python src/model.py data/usda_model.csv data
+python src/model_tuned.py data/usda_model.csv data
 python src/profiles.py data/usda_model.csv data
+python src/eda.py data/usda_model.csv data
 python src/gsa_summary.py data/gsa data/usda_clean.csv data
 python src/build_knowledge.py data
 streamlit run app.py
@@ -69,8 +75,8 @@ No bot labels exist, so screening combines transparent rules with an unsupervise
 - **Unit and target**: page-day-country-device cell; engaged sessions out of sessions, weighted by sessions. Genuine traffic only.
 - **Pages modeled**: Homepage, Radio, Press Releases, Grants and Loans. Veterans and Product of USA are descriptive only (too little data).
 - **Predictors**: page, device, US vs non-US, returning-user share, weekend, month. Duration, views per session and bounce rate are excluded because they define an engaged session (leakage).
-- **Models**: weighted binomial GLM (logistic regression on rates, quasi-binomial errors) for effect sizes; histogram gradient boosting as a check and for profile likelihoods.
-- **Validation**: train Sep 2025 to May 2026, test Jun to Sep 2026. At the segment level (page x device x US) gradient boosting cuts error by about a third versus the page-average baseline and the GLM by about 8%; single cells are too noisy for any model to beat the baseline by much.
+- **Models**: weighted binomial GLM (logistic regression on rates, quasi-binomial errors) for effect sizes; a **tuned Random Forest classifier** (each cell expanded into engaged and not-engaged rows weighted by sessions) as the main predictor and for profile likelihoods; tuned gradient boosting as a check. Tuning uses a time-based validation split inside the training period (fit Sep 2025 to Feb 2026, validate Mar to May 2026).
+- **Validation**: train Sep 2025 to May 2026, test Jun to Sep 2026. Tuned Random Forest: AUC 0.647, log loss 0.644 (baseline 0.656), segment-level error 40% below the page-average baseline; tuned gradient boosting 24%; logistic 8%. See `data/model_comparison.csv`.
 - **Ranked drivers**: content area (45% of explained deviance), returning-user share (12%), US vs non-US (4%), month (4%), device (3%), weekend (1%). Details: `docs/model_notes.md`.
 
 ## User profiles

@@ -53,7 +53,23 @@ Without the filter, US visitors look *less* engaged than foreign visitors, becau
 
 Segments are page x device x US with at least 500 test sessions. Month is left out of the validation models because the test months do not appear in training.
 
-**Reading.** Single cells are very noisy (many hold 14 to 28 sessions), so no model predicts them much better than the page average. At the segment level, which is the level used for user profiles, gradient boosting cuts the error by about a third and the GLM by about 8%. We therefore use the GLM to explain effects and gradient boosting to score profile likelihoods; both agree on the top drivers.
+**Reading.** Single cells are very noisy (many hold 14 to 28 sessions), so no model predicts them much better than the page average. At the segment level, which is the level used for user profiles, gradient boosting cuts the error by about a third and the GLM by about 8%. We therefore use the GLM to explain effects. After tuning (next section), the Random Forest became the main predictor and scores the profile likelihoods.
+
+## Tuned Random Forest (added after midterm feedback)
+The instructor asked for a stronger, tuned model such as a Random Forest for the classification task. We framed the task as classification: every genuine session is a case, engaged or not. Each cell becomes two weighted rows (engaged sessions with label 1, the rest with label 0), which is the same as fitting on individual sessions. Features: page, device, US vs non-US, returning-user share, weekend.
+
+**Tuning.** Grid search on a time-based validation split inside the training period (fit Sep 2025 to Feb 2026, validate Mar to May 2026), scored by weighted log loss. Random Forest grid: max depth 6/10/16/24/none, minimum leaf 5/20/100/400 rows, max features sqrt/0.6/1.0 (60 settings); best: no depth limit, minimum leaf 5, all features, refit with 500 trees. Gradient boosting got the same treatment (24 settings); best: learning rate 0.1, 15 leaves, minimum leaf 200, 200 iterations.
+
+| Model (test Jun to Sep 2026) | AUC | Log loss | Brier | Segment error | Segment error vs baseline |
+|---|---|---|---|---|---|
+| Baseline (page average) | 0.616 | 0.656 | 0.232 | 0.066 | 0% |
+| Weighted logistic regression | 0.635 | 0.668 | 0.235 | 0.061 | -8% |
+| Gradient boosting (tuned) | 0.648 | 0.649 | 0.229 | 0.051 | -24% |
+| Random Forest (tuned) | 0.647 | 0.644 | 0.227 | 0.040 | -40% |
+
+The tuned Random Forest has the lowest log loss, Brier score and segment error, and its AUC is within 0.001 of tuned boosting. It is now the main predictive model and scores the profile likelihoods. AUC values around 0.65 are modest because the features describe whole cells, not individual visitors.
+
+**Random Forest permutation importance** (increase in test log loss when a feature is shuffled): content area 0.092, US vs non-US 0.058, returning-user share 0.034, device 0.012, weekend 0.001. The top three drivers are the same as in the logistic model; only the order of US vs non-US and returning share swaps.
 
 ## Caveats
 - In summer 2026 Homepage mobile engagement rose (68% actual vs 52% predicted), so the mobile gap seen earlier in the year narrowed.

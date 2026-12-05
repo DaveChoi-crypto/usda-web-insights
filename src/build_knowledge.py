@@ -69,8 +69,9 @@ def main(data):
         lines.append(f"- {p}: {pct(r.pct_flagged)} flagged; engaged rate {pct(r.engaged_rate_all)} "
                      f"all traffic vs {pct(r.engaged_rate_filtered)} genuine.")
     lines += ["", "## Predictive drivers of engaged sessions (genuine traffic)",
-              "- Model: weighted logistic regression (explains effects) and gradient boosting "
-              "(scores likelihood); trained Sep 2025-May 2026, tested Jun-Sep 2026."]
+              "- Models: weighted logistic regression explains effects (odds ratios); a tuned Random "
+              "Forest classifier is the best predictor and scores profile likelihoods; tuned gradient "
+              "boosting is a check. Trained Sep 2025-May 2026, tested Jun-Sep 2026."]
     for r in rank.itertuples():
         lines.append(f"- {r.driver}: {r.deviance_share:.1%} of explained deviance")
     g = odds[odds.data == "genuine (filtered)"].odds_ratio
@@ -80,8 +81,29 @@ def main(data):
               f"{g.filter(like='mobile').iloc[0]:.2f}; US vs non-US {g['is_us']:.2f}; +10 points "
               f"returning share {g['ret_10']:.2f}; weekend {g['weekend']:.2f}.",
               f"- Without the bot filter, US vs non-US is {u['is_us']:.2f}: bots make foreign "
-              "traffic look more engaged, so the filter reverses this conclusion.", "",
-              "## User profiles (groups of traffic, not individuals)"]
+              "traffic look more engaged, so the filter reverses this conclusion."]
+    comp = pd.read_csv(f"{data}/model_comparison.csv")
+    for r in comp.itertuples():
+        lines.append(f"- Test results, {r.model}: AUC {r.test_auc:.3f}, log loss {r.test_logloss:.3f}, "
+                     f"segment error {r.segment_wmae:.3f} ({r.segment_error_cut_vs_baseline:.0%} lower "
+                     "than the page-average baseline).")
+    rfi = pd.read_csv(f"{data}/rf_importance.csv")
+    lines.append("- Random Forest permutation importance order: " + ", ".join(rfi.driver) + ".")
+    eda = pd.read_csv(f"{data}/eda_page_summary.csv")
+    wd = pd.read_csv(f"{data}/eda_weekday.csv")
+    wa = wd[wd.page == "All six pages"].set_index("weekday").engaged_rate
+    rb = pd.read_csv(f"{data}/eda_returning_bins.csv")
+    lines += ["", "## Exploratory analysis of the six pages (genuine traffic)"]
+    for r in eda.itertuples():
+        lines.append(f"- {r.page}: {r.genuine_sessions:,.0f} genuine sessions ({pct(r.genuine_share)} of "
+                     f"all), {pct(r.engaged_rate)} engaged, {pct(r.mobile_share)} mobile, {pct(r.us_share)} "
+                     f"US, returning share {pct(r.returning_share)}, average duration "
+                     f"{r.avg_duration_sec:.0f} seconds.")
+    lines.append(f"- Weekdays engage more than weekends: Monday {pct(wa['Mon'])}, Saturday "
+                 f"{pct(wa['Sat'])}, Sunday {pct(wa['Sun'])}.")
+    lines.append("- Engaged rate rises with returning-user share up to the 30-40% band: " + "; ".join(
+        f"{r.band} returning {pct(r.engaged_rate)}" for r in rb.itertuples()) + ".")
+    lines += ["", "## User profiles (groups of traffic, not individuals)"]
     for r in rec.sort_values("priority").itertuples():
         lines.append(f"- {r.profile} ({r.profile_id}): {pct(r.share_of_genuine)} of genuine sessions, "
                      f"{pct(r.engaged_rate)} engaged, {r.status}. Priority {r.priority}. "

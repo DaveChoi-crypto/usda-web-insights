@@ -1,0 +1,17 @@
+{
+  "random_forest": {
+    "max_depth": null,
+    "min_samples_leaf": 5,
+    "max_features": 1.0,
+    "n_estimators": 500
+  },
+  "gradient_boosting": {
+    "learning_rate": 0.1,
+    "max_leaf_nodes": 15,
+    "min_samples_leaf": 200,
+    "max_iter": 200
+  },
+  "tuning": "fit Sep 2025-Feb 2026, validate Mar-May 2026, weighted log loss",
+  "rf_grid_size": 60,
+  "gb_grid_size": 24
+}

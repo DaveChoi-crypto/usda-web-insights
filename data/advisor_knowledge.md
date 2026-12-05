@@ -17,7 +17,7 @@
 - Veterans: 0% flagged; engaged rate 64% all traffic vs 64% genuine.
 
 ## Predictive drivers of engaged sessions (genuine traffic)
-- Model: weighted logistic regression (explains effects) and gradient boosting (scores likelihood); trained Sep 2025-May 2026, tested Jun-Sep 2026.
+- Models: weighted logistic regression explains effects (odds ratios); a tuned Random Forest classifier is the best predictor and scores profile likelihoods; tuned gradient boosting is a check. Trained Sep 2025-May 2026, tested Jun-Sep 2026.
 - Content area (page): 45.2% of explained deviance
 - Returning-user share: 12.1% of explained deviance
 - Month: 3.9% of explained deviance
@@ -27,6 +27,21 @@
 - Weekend: 1.4% of explained deviance
 - Odds ratios: Grants and Loans vs Homepage 2.08; Radio vs Homepage 0.24; mobile vs desktop 0.80; US vs non-US 1.41; +10 points returning share 1.15; weekend 0.83.
 - Without the bot filter, US vs non-US is 0.72: bots make foreign traffic look more engaged, so the filter reverses this conclusion.
+- Test results, Baseline (page average): AUC 0.616, log loss 0.656, segment error 0.066 (0% lower than the page-average baseline).
+- Test results, Weighted logistic regression: AUC 0.635, log loss 0.668, segment error 0.061 (8% lower than the page-average baseline).
+- Test results, Gradient boosting (tuned): AUC 0.648, log loss 0.649, segment error 0.051 (24% lower than the page-average baseline).
+- Test results, Random Forest (tuned): AUC 0.647, log loss 0.644, segment error 0.040 (40% lower than the page-average baseline).
+- Random Forest permutation importance order: Content area (page), US vs non-US, Returning-user share, Device, Weekend.
+
+## Exploratory analysis of the six pages (genuine traffic)
+- Homepage: 5,416,284 genuine sessions (97% of all), 58% engaged, 46% mobile, 87% US, returning share 25%, average duration 236 seconds.
+- Press Releases: 407,327 genuine sessions (83% of all), 53% engaged, 15% mobile, 72% US, returning share 39%, average duration 150 seconds.
+- Radio: 664,611 genuine sessions (8% of all), 24% engaged, 14% mobile, 31% US, returning share 22%, average duration 64 seconds.
+- Product of USA: 22,116 genuine sessions (100% of all), 51% engaged, 40% mobile, 88% US, returning share 28%, average duration 149 seconds.
+- Grants and Loans: 375,691 genuine sessions (100% of all), 75% engaged, 60% mobile, 98% US, returning share 27%, average duration 110 seconds.
+- Veterans: 10,334 genuine sessions (100% of all), 64% engaged, 73% mobile, 96% US, returning share 17%, average duration 135 seconds.
+- Weekdays engage more than weekends: Monday 59%, Saturday 46%, Sunday 51%.
+- Engaged rate rises with returning-user share up to the 30-40% band: 0-10% returning 36%; 10-20% returning 50%; 20-30% returning 59%; 30-40% returning 66%; 40%+ returning 60%.
 
 ## User profiles (groups of traffic, not individuals)
 - New US mobile (P4): 31% of genuine sessions, 51% engaged, underserved. Priority 1. Recommended service: Mobile-first homepage with top tasks and a guided assistant. Largest group and underserved on the Homepage, the biggest friction point by volume. Put the top tasks above the fold on mobile, simplify the menu, and add a conversational assistant or guided search for first-time visitors. AI priority: High: mobile homepage assistant.
