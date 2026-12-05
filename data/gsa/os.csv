@@ -1,0 +1,2847 @@
+id,date,report_name,report_agency,os,visits
+83736269,2026-09-08,os,agriculture,Windows,334358
+83736271,2026-09-08,os,agriculture,iOS,118009
+83736272,2026-09-08,os,agriculture,Macintosh,102384
+83736275,2026-09-08,os,agriculture,Android,57647
+83736276,2026-09-08,os,agriculture,Linux,30259
+83736278,2026-09-08,os,agriculture,Chrome OS,15173
+83736279,2026-09-08,os,agriculture,(other),6630
+83736283,2026-09-08,os,agriculture,,1421
+83847083,2026-09-08,os,agriculture,(not set),1440
+83736268,2026-09-07,os,agriculture,Windows,566487
+83736270,2026-09-07,os,agriculture,iOS,122577
+83736273,2026-09-07,os,agriculture,Macintosh,68723
+83736274,2026-09-07,os,agriculture,Android,58904
+83736277,2026-09-07,os,agriculture,Linux,25715
+83736280,2026-09-07,os,agriculture,Chrome OS,3331
+83736281,2026-09-07,os,agriculture,(not set),2098
+83632289,2026-09-06,os,agriculture,Windows,144191
+83632291,2026-09-06,os,agriculture,iOS,98957
+83632293,2026-09-06,os,agriculture,Macintosh,53369
+83632295,2026-09-06,os,agriculture,Android,43571
+83632297,2026-09-06,os,agriculture,Linux,11236
+83632300,2026-09-06,os,agriculture,,1920
+83632302,2026-09-06,os,agriculture,Chrome OS,1658
+83632303,2026-09-06,os,agriculture,(other),652
+83736282,2026-09-06,os,agriculture,(not set),1940
+83632288,2026-09-05,os,agriculture,Windows,235997
+83632290,2026-09-05,os,agriculture,iOS,118586
+83632292,2026-09-05,os,agriculture,Android,57216
+83632294,2026-09-05,os,agriculture,Macintosh,50765
+83632296,2026-09-05,os,agriculture,Linux,19964
+83632299,2026-09-05,os,agriculture,Chrome OS,2030
+83632301,2026-09-05,os,agriculture,(not set),1751
+83516258,2026-09-04,os,agriculture,Windows,353777
+83516259,2026-09-04,os,agriculture,iOS,134530
+83516262,2026-09-04,os,agriculture,Macintosh,60919
+83516263,2026-09-04,os,agriculture,Android,60095
+83516265,2026-09-04,os,agriculture,Linux,19799
+83516268,2026-09-04,os,agriculture,Chrome OS,12771
+83516269,2026-09-04,os,agriculture,(other),6084
+83516272,2026-09-04,os,agriculture,,2117
+83632298,2026-09-04,os,agriculture,(not set),2171
+83516257,2026-09-03,os,agriculture,Windows,371117
+83516260,2026-09-03,os,agriculture,iOS,105797
+83516261,2026-09-03,os,agriculture,Macintosh,73380
+83516264,2026-09-03,os,agriculture,Android,50710
+83516266,2026-09-03,os,agriculture,Linux,18320
+83516267,2026-09-03,os,agriculture,Chrome OS,15600
+83516270,2026-09-03,os,agriculture,(not set),2623
+83360390,2026-09-02,os,agriculture,Windows,763769
+83360393,2026-09-02,os,agriculture,iOS,91392
+83360394,2026-09-02,os,agriculture,Macintosh,78507
+83360398,2026-09-02,os,agriculture,Android,45238
+83360399,2026-09-02,os,agriculture,Linux,33031
+83360401,2026-09-02,os,agriculture,Chrome OS,14848
+83360402,2026-09-02,os,agriculture,(other),4830
+83360404,2026-09-02,os,agriculture,,2386
+83516271,2026-09-02,os,agriculture,(not set),2427
+83360391,2026-09-01,os,agriculture,Windows,515556
+83360392,2026-09-01,os,agriculture,iOS,93073
+83360395,2026-09-01,os,agriculture,Macintosh,75889
+83360396,2026-09-01,os,agriculture,Linux,57593
+83360397,2026-09-01,os,agriculture,Android,49373
+83360400,2026-09-01,os,agriculture,Chrome OS,14856
+83360403,2026-09-01,os,agriculture,(not set),2499
+83284312,2026-08-31,os,agriculture,Windows,538891
+83284313,2026-08-31,os,agriculture,iOS,102762
+83284314,2026-08-31,os,agriculture,Macintosh,66607
+83284315,2026-08-31,os,agriculture,Android,62156
+83284316,2026-08-31,os,agriculture,Linux,15943
+83284317,2026-08-31,os,agriculture,Chrome OS,12363
+83284318,2026-08-31,os,agriculture,(not set),2615
+83206169,2026-08-30,os,agriculture,Windows,286381
+83206170,2026-08-30,os,agriculture,iOS,82712
+83206171,2026-08-30,os,agriculture,Macintosh,81197
+83206172,2026-08-30,os,agriculture,Android,47648
+83206173,2026-08-30,os,agriculture,Linux,15882
+83206174,2026-08-30,os,agriculture,Chrome OS,2470
+83206175,2026-08-30,os,agriculture,(not set),2194
+83111958,2026-08-29,os,agriculture,Windows,394499
+83111961,2026-08-29,os,agriculture,Macintosh,111394
+83111963,2026-08-29,os,agriculture,iOS,79086
+83111965,2026-08-29,os,agriculture,Android,46789
+83111966,2026-08-29,os,agriculture,Linux,37272
+83111970,2026-08-29,os,agriculture,,1873
+83111971,2026-08-29,os,agriculture,Chrome OS,1723
+83111972,2026-08-29,os,agriculture,(other),1118
+83206176,2026-08-29,os,agriculture,(not set),2002
+83111959,2026-08-28,os,agriculture,Windows,342705
+83111960,2026-08-28,os,agriculture,Macintosh,102369
+83111962,2026-08-28,os,agriculture,iOS,89994
+83111964,2026-08-28,os,agriculture,Android,51178
+83111967,2026-08-28,os,agriculture,Linux,18479
+83111968,2026-08-28,os,agriculture,Chrome OS,10649
+83111969,2026-08-28,os,agriculture,(not set),2264
+83031244,2026-08-27,os,agriculture,Windows,421046
+83031245,2026-08-27,os,agriculture,Macintosh,104105
+83031246,2026-08-27,os,agriculture,iOS,96414
+83031247,2026-08-27,os,agriculture,Android,53624
+83031248,2026-08-27,os,agriculture,Linux,19085
+83031249,2026-08-27,os,agriculture,Chrome OS,12447
+83031250,2026-08-27,os,agriculture,(not set),2519
+82912173,2026-08-26,os,agriculture,Windows,797302
+82912174,2026-08-26,os,agriculture,iOS,97953
+82912175,2026-08-26,os,agriculture,Macintosh,89489
+82912176,2026-08-26,os,agriculture,Android,51366
+82912177,2026-08-26,os,agriculture,Linux,31843
+82912178,2026-08-26,os,agriculture,Chrome OS,12136
+82912179,2026-08-26,os,agriculture,(other),3169
+82912180,2026-08-26,os,agriculture,,2200
+83031251,2026-08-26,os,agriculture,(not set),2270
+82863558,2026-08-25,os,agriculture,Windows,296993
+82863559,2026-08-25,os,agriculture,Macintosh,138191
+82863560,2026-08-25,os,agriculture,iOS,91341
+82863561,2026-08-25,os,agriculture,Android,44837
+82863562,2026-08-25,os,agriculture,Linux,33010
+82863563,2026-08-25,os,agriculture,Chrome OS,11125
+82863564,2026-08-25,os,agriculture,(other),2725
+82863565,2026-08-25,os,agriculture,,2167
+82912181,2026-08-25,os,agriculture,(not set),2190
+82804507,2026-08-24,os,agriculture,Windows,260568
+82804508,2026-08-24,os,agriculture,Macintosh,157631
+82804509,2026-08-24,os,agriculture,iOS,79258
+82804510,2026-08-24,os,agriculture,Android,37835
+82804511,2026-08-24,os,agriculture,Linux,29354
+82804512,2026-08-24,os,agriculture,Chrome OS,9292
+82804513,2026-08-24,os,agriculture,(other),6107
+82804514,2026-08-24,os,agriculture,,1908
+82863566,2026-08-24,os,agriculture,(not set),1929
+82757526,2026-08-23,os,agriculture,Windows,134536
+82757527,2026-08-23,os,agriculture,Macintosh,121395
+82757528,2026-08-23,os,agriculture,iOS,59074
+82757529,2026-08-23,os,agriculture,Linux,29293
+82757530,2026-08-23,os,agriculture,Android,30573
+82757531,2026-08-23,os,agriculture,Chrome OS,1836
+82757532,2026-08-23,os,agriculture,,1649
+82757534,2026-08-23,os,agriculture,(other),589
+82804515,2026-08-23,os,agriculture,(not set),1651
+82677930,2026-08-22,os,agriculture,Macintosh,185139
+82677932,2026-08-22,os,agriculture,Windows,133209
+82677934,2026-08-22,os,agriculture,iOS,56635
+82677936,2026-08-22,os,agriculture,Android,29928
+82677938,2026-08-22,os,agriculture,Linux,28422
+82677941,2026-08-22,os,agriculture,,1538
+82677943,2026-08-22,os,agriculture,Chrome OS,1365
+82677944,2026-08-22,os,agriculture,(other),629
+82757533,2026-08-22,os,agriculture,(not set),1547
+82677929,2026-08-21,os,agriculture,Windows,217830
+82677931,2026-08-21,os,agriculture,Macintosh,155315
+82677933,2026-08-21,os,agriculture,iOS,64184
+82677935,2026-08-21,os,agriculture,Android,33493
+82677937,2026-08-21,os,agriculture,Linux,28306
+82677939,2026-08-21,os,agriculture,Chrome OS,6753
+82677942,2026-08-21,os,agriculture,(not set),1485
+82569621,2026-08-20,os,agriculture,Windows,310650
+82569622,2026-08-20,os,agriculture,Macintosh,224704
+82569623,2026-08-20,os,agriculture,iOS,68437
+82569624,2026-08-20,os,agriculture,Android,34401
+82569625,2026-08-20,os,agriculture,Linux,31769
+82569626,2026-08-20,os,agriculture,Chrome OS,7746
+82569627,2026-08-20,os,agriculture,(other),2161
+82569629,2026-08-20,os,agriculture,,1543
+82677940,2026-08-20,os,agriculture,(not set),1550
+82494874,2026-08-19,os,agriculture,Windows,234652
+82494876,2026-08-19,os,agriculture,Macintosh,158269
+82494878,2026-08-19,os,agriculture,iOS,67984
+82494880,2026-08-19,os,agriculture,Android,35027
+82494881,2026-08-19,os,agriculture,Linux,19122
+82494883,2026-08-19,os,agriculture,Chrome OS,7356
+82494885,2026-08-19,os,agriculture,(other),1820
+82494886,2026-08-19,os,agriculture,,1608
+82569628,2026-08-19,os,agriculture,(not set),1621
+82494873,2026-08-18,os,agriculture,Windows,263836
+82494875,2026-08-18,os,agriculture,Macintosh,211079
+82494877,2026-08-18,os,agriculture,iOS,68418
+82494879,2026-08-18,os,agriculture,Android,39605
+82494882,2026-08-18,os,agriculture,Linux,18366
+82494884,2026-08-18,os,agriculture,Chrome OS,6313
+82494887,2026-08-18,os,agriculture,(not set),1490
+82405861,2026-08-17,os,agriculture,Windows,238874
+82405862,2026-08-17,os,agriculture,Macintosh,189690
+82405863,2026-08-17,os,agriculture,iOS,62734
+82405864,2026-08-17,os,agriculture,Android,34517
+82405865,2026-08-17,os,agriculture,Linux,14913
+82405866,2026-08-17,os,agriculture,Chrome OS,5252
+82405867,2026-08-17,os,agriculture,(not set),1426
+82303900,2026-08-16,os,agriculture,Macintosh,168302
+82303903,2026-08-16,os,agriculture,Windows,113096
+82303904,2026-08-16,os,agriculture,iOS,50259
+82303906,2026-08-16,os,agriculture,Android,26934
+82303908,2026-08-16,os,agriculture,Linux,14614
+82303910,2026-08-16,os,agriculture,,1418
+82303911,2026-08-16,os,agriculture,Chrome OS,1367
+82303914,2026-08-16,os,agriculture,(other),352
+82351898,2026-08-16,os,agriculture,(not set),1441
+82303901,2026-08-15,os,agriculture,Macintosh,164015
+82303902,2026-08-15,os,agriculture,Windows,131980
+82303905,2026-08-15,os,agriculture,iOS,47297
+82303907,2026-08-15,os,agriculture,Android,25543
+82303909,2026-08-15,os,agriculture,Linux,14101
+82303912,2026-08-15,os,agriculture,(not set),1222
+82303913,2026-08-15,os,agriculture,Chrome OS,1028
+82239266,2026-08-14,os,agriculture,Windows,235627
+82239267,2026-08-14,os,agriculture,Macintosh,184637
+82239268,2026-08-14,os,agriculture,iOS,54763
+82239269,2026-08-14,os,agriculture,Android,27417
+82239270,2026-08-14,os,agriculture,Linux,15805
+82239271,2026-08-14,os,agriculture,Chrome OS,4024
+82239272,2026-08-14,os,agriculture,(not set),1470
+82160022,2026-08-13,os,agriculture,Macintosh,249523
+82160023,2026-08-13,os,agriculture,Windows,219774
+82160024,2026-08-13,os,agriculture,iOS,58497
+82160025,2026-08-13,os,agriculture,Android,31239
+82160026,2026-08-13,os,agriculture,Linux,15040
+82160027,2026-08-13,os,agriculture,Chrome OS,4284
+82160029,2026-08-13,os,agriculture,(not set),1541
+82031580,2026-08-12,os,agriculture,Windows,279019
+82031582,2026-08-12,os,agriculture,Macintosh,155943
+82031584,2026-08-12,os,agriculture,iOS,70745
+82031586,2026-08-12,os,agriculture,Android,34896
+82031588,2026-08-12,os,agriculture,Linux,12801
+82031589,2026-08-12,os,agriculture,(other),3590
+82031591,2026-08-12,os,agriculture,Chrome OS,3826
+82031594,2026-08-12,os,agriculture,,1537
+82160028,2026-08-12,os,agriculture,(not set),1567
+82031579,2026-08-11,os,agriculture,Windows,277549
+82031581,2026-08-11,os,agriculture,Macintosh,264406
+82031583,2026-08-11,os,agriculture,iOS,76115
+82031585,2026-08-11,os,agriculture,Android,38439
+82031587,2026-08-11,os,agriculture,Linux,21455
+82031590,2026-08-11,os,agriculture,Chrome OS,3572
+82031593,2026-08-11,os,agriculture,(not set),1712
+81906649,2026-08-10,os,agriculture,Windows,255908
+81906650,2026-08-10,os,agriculture,Macintosh,207805
+81906651,2026-08-10,os,agriculture,iOS,66104
+81906652,2026-08-10,os,agriculture,Android,35460
+81906653,2026-08-10,os,agriculture,Linux,12885
+81906654,2026-08-10,os,agriculture,(other),3281
+81906655,2026-08-10,os,agriculture,Chrome OS,3370
+81906656,2026-08-10,os,agriculture,,1909
+82031592,2026-08-10,os,agriculture,(not set),1928
+81862840,2026-08-09,os,agriculture,Macintosh,292041
+81862843,2026-08-09,os,agriculture,Windows,110273
+81862844,2026-08-09,os,agriculture,iOS,64911
+81862846,2026-08-09,os,agriculture,Android,43668
+81862849,2026-08-09,os,agriculture,Linux,15732
+81862850,2026-08-09,os,agriculture,,1427
+81862852,2026-08-09,os,agriculture,Chrome OS,1269
+81862854,2026-08-09,os,agriculture,(other),755
+81906657,2026-08-09,os,agriculture,(not set),1437
+81862841,2026-08-08,os,agriculture,Macintosh,177291
+81862842,2026-08-08,os,agriculture,Windows,122707
+81862845,2026-08-08,os,agriculture,iOS,48470
+81862847,2026-08-08,os,agriculture,Android,25873
+81862848,2026-08-08,os,agriculture,Linux,15844
+81862851,2026-08-08,os,agriculture,(not set),1297
+81862853,2026-08-08,os,agriculture,Chrome OS,1091
+81709709,2026-08-07,os,agriculture,Macintosh,193812
+81709710,2026-08-07,os,agriculture,Windows,168872
+81709713,2026-08-07,os,agriculture,iOS,52391
+81709715,2026-08-07,os,agriculture,Android,29156
+81709717,2026-08-07,os,agriculture,Linux,12794
+81709719,2026-08-07,os,agriculture,Chrome OS,2241
+81709721,2026-08-07,os,agriculture,(other),1642
+81709723,2026-08-07,os,agriculture,,1319
+81765757,2026-08-07,os,agriculture,(not set),1361
+81709708,2026-08-06,os,agriculture,Windows,215380
+81709711,2026-08-06,os,agriculture,Macintosh,84027
+81709712,2026-08-06,os,agriculture,iOS,57867
+81709714,2026-08-06,os,agriculture,Android,30701
+81709716,2026-08-06,os,agriculture,Linux,17023
+81709718,2026-08-06,os,agriculture,Chrome OS,2255
+81709722,2026-08-06,os,agriculture,(not set),1445
+81597541,2026-08-05,os,agriculture,Windows,183697
+81597543,2026-08-05,os,agriculture,Macintosh,112756
+81597544,2026-08-05,os,agriculture,iOS,63659
+81597547,2026-08-05,os,agriculture,Android,30484
+81597549,2026-08-05,os,agriculture,Linux,13975
+81597551,2026-08-05,os,agriculture,(other),2133
+81597552,2026-08-05,os,agriculture,Chrome OS,2145
+81597554,2026-08-05,os,agriculture,,1688
+81709720,2026-08-05,os,agriculture,(not set),1708
+81597540,2026-08-04,os,agriculture,Windows,181859
+81597542,2026-08-04,os,agriculture,Macintosh,134412
+81597545,2026-08-04,os,agriculture,iOS,63652
+81597546,2026-08-04,os,agriculture,Android,31602
+81597548,2026-08-04,os,agriculture,Linux,30582
+81597550,2026-08-04,os,agriculture,Chrome OS,2160
+81597553,2026-08-04,os,agriculture,(not set),1879
+81506611,2026-08-03,os,agriculture,Macintosh,290973
+81506612,2026-08-03,os,agriculture,Windows,245419
+81506613,2026-08-03,os,agriculture,iOS,66761
+81506614,2026-08-03,os,agriculture,Linux,37404
+81506615,2026-08-03,os,agriculture,Android,35368
+81506616,2026-08-03,os,agriculture,Chrome OS,2280
+81506617,2026-08-03,os,agriculture,(not set),1506
+81434374,2026-08-02,os,agriculture,Macintosh,346558
+81434375,2026-08-02,os,agriculture,Windows,172209
+81434376,2026-08-02,os,agriculture,iOS,54724
+81434377,2026-08-02,os,agriculture,Linux,38461
+81434378,2026-08-02,os,agriculture,Android,27093
+81434379,2026-08-02,os,agriculture,(not set),1485
+81434380,2026-08-02,os,agriculture,Chrome OS,1415
+81348114,2026-08-01,os,agriculture,Macintosh,256513
+81348116,2026-08-01,os,agriculture,Windows,191804
+81348118,2026-08-01,os,agriculture,iOS,52871
+81348120,2026-08-01,os,agriculture,Linux,38172
+81348122,2026-08-01,os,agriculture,Android,28348
+81348123,2026-08-01,os,agriculture,(other),3993
+81348125,2026-08-01,os,agriculture,Chrome OS,1648
+81348127,2026-08-01,os,agriculture,,1278
+81434381,2026-08-01,os,agriculture,(not set),1370
+81348113,2026-07-31,os,agriculture,Macintosh,301445
+81348115,2026-07-31,os,agriculture,Windows,217995
+81348117,2026-07-31,os,agriculture,iOS,62651
+81348119,2026-07-31,os,agriculture,Linux,43419
+81348121,2026-07-31,os,agriculture,Android,33469
+81348124,2026-07-31,os,agriculture,Chrome OS,2077
+81348126,2026-07-31,os,agriculture,(not set),1303
+81257355,2026-07-30,os,agriculture,Windows,235009
+81257356,2026-07-30,os,agriculture,Macintosh,133619
+81257357,2026-07-30,os,agriculture,iOS,66053
+81257358,2026-07-30,os,agriculture,Android,33483
+81257359,2026-07-30,os,agriculture,Linux,24151
+81257360,2026-07-30,os,agriculture,Chrome OS,1881
+81257361,2026-07-30,os,agriculture,(not set),1329
+81213245,2026-07-29,os,agriculture,Windows,208428
+81213246,2026-07-29,os,agriculture,Macintosh,187958
+81213247,2026-07-29,os,agriculture,iOS,65050
+81213248,2026-07-29,os,agriculture,Linux,36375
+81213249,2026-07-29,os,agriculture,Android,34144
+81213250,2026-07-29,os,agriculture,Chrome OS,1957
+81213251,2026-07-29,os,agriculture,(not set),1469
+81104959,2026-07-28,os,agriculture,Windows,218424
+81104960,2026-07-28,os,agriculture,Macintosh,168869
+81104961,2026-07-28,os,agriculture,iOS,69340
+81104962,2026-07-28,os,agriculture,Android,36187
+81104963,2026-07-28,os,agriculture,Linux,12654
+81104964,2026-07-28,os,agriculture,Chrome OS,1946
+81104965,2026-07-28,os,agriculture,(not set),1423
+81020683,2026-07-27,os,agriculture,Windows,248176
+81020684,2026-07-27,os,agriculture,Macintosh,188091
+81020685,2026-07-27,os,agriculture,iOS,64062
+81020686,2026-07-27,os,agriculture,Android,35475
+81020687,2026-07-27,os,agriculture,Linux,11087
+81020688,2026-07-27,os,agriculture,(other),2283
+81020689,2026-07-27,os,agriculture,Chrome OS,2057
+81020691,2026-07-27,os,agriculture,,1358
+81104966,2026-07-27,os,agriculture,(not set),1368
+80959064,2026-07-26,os,agriculture,Macintosh,397957
+80959065,2026-07-26,os,agriculture,Windows,93877
+80959068,2026-07-26,os,agriculture,iOS,51538
+80959070,2026-07-26,os,agriculture,Android,27772
+80959071,2026-07-26,os,agriculture,Linux,17123
+80959073,2026-07-26,os,agriculture,,1335
+80959074,2026-07-26,os,agriculture,Chrome OS,1301
+80959076,2026-07-26,os,agriculture,(other),1103
+81020690,2026-07-26,os,agriculture,(not set),1375
+80959063,2026-07-25,os,agriculture,Macintosh,569945
+80959066,2026-07-25,os,agriculture,Windows,90492
+80959067,2026-07-25,os,agriculture,iOS,52336
+80959069,2026-07-25,os,agriculture,Android,28575
+80959072,2026-07-25,os,agriculture,Linux,11751
+80959075,2026-07-25,os,agriculture,(not set),1228
+80959077,2026-07-25,os,agriculture,Chrome OS,1100
+80882683,2026-07-24,os,agriculture,Macintosh,1067252
+80882684,2026-07-24,os,agriculture,Windows,164961
+80882685,2026-07-24,os,agriculture,iOS,60445
+80882686,2026-07-24,os,agriculture,Android,31161
+80882687,2026-07-24,os,agriculture,Linux,12548
+80882689,2026-07-24,os,agriculture,Chrome OS,1611
+80882690,2026-07-24,os,agriculture,(not set),1435
+80776243,2026-07-23,os,agriculture,Windows,174669
+80776244,2026-07-23,os,agriculture,Macintosh,136418
+80776245,2026-07-23,os,agriculture,iOS,66715
+80776246,2026-07-23,os,agriculture,Android,34627
+80776247,2026-07-23,os,agriculture,Linux,16417
+80776248,2026-07-23,os,agriculture,Chrome OS,1882
+80776250,2026-07-23,os,agriculture,,1612
+80776251,2026-07-23,os,agriculture,(other),1524
+80882688,2026-07-23,os,agriculture,(not set),1621
+80708819,2026-07-22,os,agriculture,Windows,224453
+80708821,2026-07-22,os,agriculture,iOS,64422
+80708823,2026-07-22,os,agriculture,Macintosh,58736
+80708825,2026-07-22,os,agriculture,Android,34413
+80708828,2026-07-22,os,agriculture,Linux,13059
+80708830,2026-07-22,os,agriculture,Chrome OS,1963
+80708833,2026-07-22,os,agriculture,,1608
+80708834,2026-07-22,os,agriculture,(other),1446
+80776249,2026-07-22,os,agriculture,(not set),1620
+80708820,2026-07-21,os,agriculture,Windows,221610
+80708822,2026-07-21,os,agriculture,iOS,63282
+80708824,2026-07-21,os,agriculture,Macintosh,53316
+80708826,2026-07-21,os,agriculture,Android,32110
+80708827,2026-07-21,os,agriculture,Linux,20620
+80708829,2026-07-21,os,agriculture,Chrome OS,2121
+80708832,2026-07-21,os,agriculture,(not set),1766
+80578583,2026-07-20,os,agriculture,Windows,232975
+80578585,2026-07-20,os,agriculture,iOS,64159
+80578586,2026-07-20,os,agriculture,Macintosh,61237
+80578589,2026-07-20,os,agriculture,Android,33494
+80578591,2026-07-20,os,agriculture,Linux,13807
+80578593,2026-07-20,os,agriculture,Chrome OS,2092
+80578594,2026-07-20,os,agriculture,,1871
+80578596,2026-07-20,os,agriculture,(other),1537
+80708831,2026-07-20,os,agriculture,(not set),1874
+80578584,2026-07-19,os,agriculture,Windows,187964
+80578587,2026-07-19,os,agriculture,Macintosh,56173
+80578588,2026-07-19,os,agriculture,iOS,49791
+80578590,2026-07-19,os,agriculture,Android,28893
+80578592,2026-07-19,os,agriculture,Linux,12789
+80578595,2026-07-19,os,agriculture,(not set),1556
+80578598,2026-07-19,os,agriculture,Chrome OS,1279
+80467362,2026-07-18,os,agriculture,Windows,135530
+80467365,2026-07-18,os,agriculture,Macintosh,58125
+80467366,2026-07-18,os,agriculture,iOS,51177
+80467368,2026-07-18,os,agriculture,Android,27352
+80467369,2026-07-18,os,agriculture,Linux,16857
+80467374,2026-07-18,os,agriculture,,1441
+80467375,2026-07-18,os,agriculture,Chrome OS,1114
+80467376,2026-07-18,os,agriculture,(other),519
+80578597,2026-07-18,os,agriculture,(not set),1454
+80467361,2026-07-17,os,agriculture,Windows,213778
+80467363,2026-07-17,os,agriculture,Macintosh,66763
+80467364,2026-07-17,os,agriculture,iOS,58495
+80467367,2026-07-17,os,agriculture,Android,31870
+80467370,2026-07-17,os,agriculture,Linux,16328
+80467371,2026-07-17,os,agriculture,(not set),1726
+80467372,2026-07-17,os,agriculture,Chrome OS,1694
+80333819,2026-07-16,os,agriculture,Windows,239825
+80333822,2026-07-16,os,agriculture,Macintosh,78335
+80333824,2026-07-16,os,agriculture,iOS,65258
+80333826,2026-07-16,os,agriculture,Android,32999
+80333827,2026-07-16,os,agriculture,Linux,26120
+80333829,2026-07-16,os,agriculture,(other),2460
+80333831,2026-07-16,os,agriculture,Chrome OS,2005
+80333832,2026-07-16,os,agriculture,,1639
+80467373,2026-07-16,os,agriculture,(not set),1604
+80333820,2026-07-15,os,agriculture,Windows,235130
+80333821,2026-07-15,os,agriculture,Macintosh,89217
+80333823,2026-07-15,os,agriculture,iOS,70804
+80333825,2026-07-15,os,agriculture,Android,36391
+80333828,2026-07-15,os,agriculture,Linux,15774
+80333830,2026-07-15,os,agriculture,Chrome OS,1992
+80333833,2026-07-15,os,agriculture,(not set),1498
+80187605,2026-07-14,os,agriculture,Windows,262804
+80187607,2026-07-14,os,agriculture,Macintosh,80047
+80187608,2026-07-14,os,agriculture,iOS,75660
+80187611,2026-07-14,os,agriculture,Android,38010
+80187614,2026-07-14,os,agriculture,Linux,15079
+80187616,2026-07-14,os,agriculture,Chrome OS,2019
+80187618,2026-07-14,os,agriculture,(not set),1777
+80187606,2026-07-13,os,agriculture,Windows,212769
+80187609,2026-07-13,os,agriculture,Macintosh,73968
+80187610,2026-07-13,os,agriculture,iOS,69381
+80187612,2026-07-13,os,agriculture,Android,37473
+80187613,2026-07-13,os,agriculture,Linux,18712
+80187615,2026-07-13,os,agriculture,Chrome OS,2073
+80187617,2026-07-13,os,agriculture,(not set),1826
+80057607,2026-07-12,os,agriculture,Windows,93109
+80057609,2026-07-12,os,agriculture,iOS,54784
+80057612,2026-07-12,os,agriculture,Macintosh,32191
+80057613,2026-07-12,os,agriculture,Android,30426
+80057615,2026-07-12,os,agriculture,Linux,25182
+80057616,2026-07-12,os,agriculture,,1761
+80057619,2026-07-12,os,agriculture,Chrome OS,1287
+80057621,2026-07-12,os,agriculture,(other),493
+80187619,2026-07-12,os,agriculture,(not set),1758
+80057606,2026-07-11,os,agriculture,Windows,93915
+80057608,2026-07-11,os,agriculture,iOS,53502
+80057610,2026-07-11,os,agriculture,Linux,33082
+80057611,2026-07-11,os,agriculture,Macintosh,32605
+80057614,2026-07-11,os,agriculture,Android,28121
+80057618,2026-07-11,os,agriculture,(not set),1504
+80057620,2026-07-11,os,agriculture,Chrome OS,1134
+79939552,2026-07-10,os,agriculture,Windows,162833
+79939554,2026-07-10,os,agriculture,iOS,64353
+79939556,2026-07-10,os,agriculture,Macintosh,48735
+79939558,2026-07-10,os,agriculture,Android,31975
+79939559,2026-07-10,os,agriculture,Linux,27016
+79939562,2026-07-10,os,agriculture,Chrome OS,1699
+79939564,2026-07-10,os,agriculture,,1599
+79939565,2026-07-10,os,agriculture,(other),1325
+80057617,2026-07-10,os,agriculture,(not set),1612
+79939551,2026-07-09,os,agriculture,Windows,176803
+79939553,2026-07-09,os,agriculture,iOS,66384
+79939555,2026-07-09,os,agriculture,Macintosh,52645
+79939557,2026-07-09,os,agriculture,Android,34637
+79939560,2026-07-09,os,agriculture,Linux,25747
+79939561,2026-07-09,os,agriculture,Chrome OS,2220
+79939563,2026-07-09,os,agriculture,(not set),1653
+79859617,2026-07-08,os,agriculture,Windows,190674
+79859618,2026-07-08,os,agriculture,iOS,66379
+79859619,2026-07-08,os,agriculture,Macintosh,41501
+79859620,2026-07-08,os,agriculture,Android,34318
+79859621,2026-07-08,os,agriculture,Linux,18136
+79859622,2026-07-08,os,agriculture,Chrome OS,2256
+79859623,2026-07-08,os,agriculture,(not set),1658
+79758796,2026-07-07,os,agriculture,Windows,194990
+79758798,2026-07-07,os,agriculture,iOS,69279
+79758801,2026-07-07,os,agriculture,Macintosh,43708
+79758802,2026-07-07,os,agriculture,Android,35121
+79758805,2026-07-07,os,agriculture,Linux,20482
+79758806,2026-07-07,os,agriculture,Chrome OS,2293
+79758808,2026-07-07,os,agriculture,(other),1811
+79758810,2026-07-07,os,agriculture,,1636
+79859624,2026-07-07,os,agriculture,(not set),1652
+79758797,2026-07-06,os,agriculture,Windows,192545
+79758799,2026-07-06,os,agriculture,iOS,67896
+79758800,2026-07-06,os,agriculture,Macintosh,58958
+79758803,2026-07-06,os,agriculture,Android,34604
+79758804,2026-07-06,os,agriculture,Linux,23620
+79758807,2026-07-06,os,agriculture,Chrome OS,2094
+79758809,2026-07-06,os,agriculture,(not set),1718
+79629944,2026-07-05,os,agriculture,Windows,90790
+79629947,2026-07-05,os,agriculture,Macintosh,57021
+79629948,2026-07-05,os,agriculture,iOS,54734
+79629950,2026-07-05,os,agriculture,Android,28352
+79629952,2026-07-05,os,agriculture,Linux,16324
+79629954,2026-07-05,os,agriculture,,1548
+79629956,2026-07-05,os,agriculture,Chrome OS,1159
+79629958,2026-07-05,os,agriculture,(other),316
+79664840,2026-07-05,os,agriculture,(not set),1556
+79629945,2026-07-04,os,agriculture,Windows,86991
+79629946,2026-07-04,os,agriculture,Macintosh,72112
+79629949,2026-07-04,os,agriculture,iOS,47477
+79629951,2026-07-04,os,agriculture,Android,27196
+79629953,2026-07-04,os,agriculture,Linux,14860
+79629955,2026-07-04,os,agriculture,(not set),1431
+79629957,2026-07-04,os,agriculture,Chrome OS,811
+79516971,2026-07-03,os,agriculture,Windows,110403
+79516973,2026-07-03,os,agriculture,Macintosh,95981
+79516975,2026-07-03,os,agriculture,iOS,59224
+79516977,2026-07-03,os,agriculture,Android,32249
+79516979,2026-07-03,os,agriculture,Linux,16892
+79516982,2026-07-03,os,agriculture,,1701
+79516983,2026-07-03,os,agriculture,Chrome OS,1247
+79516984,2026-07-03,os,agriculture,(other),417
+79552732,2026-07-03,os,agriculture,(not set),1704
+79516970,2026-07-02,os,agriculture,Windows,194945
+79516972,2026-07-02,os,agriculture,iOS,104006
+79516974,2026-07-02,os,agriculture,Macintosh,75046
+79516976,2026-07-02,os,agriculture,Android,47432
+79516978,2026-07-02,os,agriculture,Linux,31417
+79516980,2026-07-02,os,agriculture,Chrome OS,2151
+79516981,2026-07-02,os,agriculture,(not set),1884
+79419659,2026-07-01,os,agriculture,Windows,247437
+79419660,2026-07-01,os,agriculture,iOS,131155
+79419661,2026-07-01,os,agriculture,Linux,104004
+79419662,2026-07-01,os,agriculture,Macintosh,82873
+79419663,2026-07-01,os,agriculture,Android,56809
+79419664,2026-07-01,os,agriculture,Chrome OS,2659
+79419665,2026-07-01,os,agriculture,(not set),2386
+79354531,2026-06-30,os,agriculture,Windows,264455
+79354532,2026-06-30,os,agriculture,Linux,149271
+79354533,2026-06-30,os,agriculture,iOS,131579
+79354534,2026-06-30,os,agriculture,Macintosh,115867
+79354535,2026-06-30,os,agriculture,Android,59380
+79354536,2026-06-30,os,agriculture,Chrome OS,2820
+79354537,2026-06-30,os,agriculture,(not set),2536
+79252256,2026-06-29,os,agriculture,Windows,275144
+79252257,2026-06-29,os,agriculture,Macintosh,134681
+79252258,2026-06-29,os,agriculture,iOS,131772
+79252259,2026-06-29,os,agriculture,Android,57227
+79252260,2026-06-29,os,agriculture,Linux,25263
+79252261,2026-06-29,os,agriculture,Chrome OS,2814
+79252262,2026-06-29,os,agriculture,(other),2579
+79252263,2026-06-29,os,agriculture,,2352
+79354538,2026-06-29,os,agriculture,(not set),2380
+79200163,2026-06-28,os,agriculture,Windows,185669
+79200164,2026-06-28,os,agriculture,iOS,126960
+79200165,2026-06-28,os,agriculture,Macintosh,93584
+79200166,2026-06-28,os,agriculture,Android,58109
+79200167,2026-06-28,os,agriculture,Linux,18016
+79200168,2026-06-28,os,agriculture,(other),2417
+79200169,2026-06-28,os,agriculture,,2305
+79200172,2026-06-28,os,agriculture,Chrome OS,1911
+79252264,2026-06-28,os,agriculture,(not set),2307
+79128725,2026-06-27,os,agriculture,Windows,239431
+79128728,2026-06-27,os,agriculture,iOS,116498
+79128729,2026-06-27,os,agriculture,Macintosh,108282
+79128731,2026-06-27,os,agriculture,Android,50663
+79128733,2026-06-27,os,agriculture,Linux,32566
+79128735,2026-06-27,os,agriculture,(other),2556
+79128737,2026-06-27,os,agriculture,,2100
+79128740,2026-06-27,os,agriculture,Chrome OS,1694
+79200170,2026-06-27,os,agriculture,(not set),2127
+79128724,2026-06-26,os,agriculture,Windows,351448
+79128726,2026-06-26,os,agriculture,Macintosh,151105
+79128727,2026-06-26,os,agriculture,iOS,126033
+79128730,2026-06-26,os,agriculture,Android,56791
+79128732,2026-06-26,os,agriculture,Linux,46058
+79128734,2026-06-26,os,agriculture,(other),4758
+79128736,2026-06-26,os,agriculture,Chrome OS,2568
+79128739,2026-06-26,os,agriculture,,1927
+79200171,2026-06-26,os,agriculture,(not set),2076
+79022570,2026-06-25,os,agriculture,Windows,373085
+79022571,2026-06-25,os,agriculture,Macintosh,131474
+79022572,2026-06-25,os,agriculture,iOS,126275
+79022573,2026-06-25,os,agriculture,Android,58784
+79022574,2026-06-25,os,agriculture,Linux,31704
+79022575,2026-06-25,os,agriculture,(other),9960
+79022576,2026-06-25,os,agriculture,Chrome OS,2902
+79022578,2026-06-25,os,agriculture,,1994
+79128738,2026-06-25,os,agriculture,(not set),2094
+78909100,2026-06-24,os,agriculture,Windows,456930
+78909101,2026-06-24,os,agriculture,iOS,128498
+78909102,2026-06-24,os,agriculture,Macintosh,86315
+78909103,2026-06-24,os,agriculture,Android,59939
+78909104,2026-06-24,os,agriculture,Linux,36128
+78909105,2026-06-24,os,agriculture,(other),7622
+78909107,2026-06-24,os,agriculture,Chrome OS,2969
+78909108,2026-06-24,os,agriculture,,2202
+79022577,2026-06-24,os,agriculture,(not set),2688
+78880188,2026-06-23,os,agriculture,Windows,377144
+78880191,2026-06-23,os,agriculture,iOS,133673
+78880193,2026-06-23,os,agriculture,Macintosh,72178
+78880195,2026-06-23,os,agriculture,Android,58287
+78880196,2026-06-23,os,agriculture,Linux,25263
+78880198,2026-06-23,os,agriculture,(other),4831
+78880201,2026-06-23,os,agriculture,Chrome OS,3044
+78880202,2026-06-23,os,agriculture,,2521
+78909106,2026-06-23,os,agriculture,(not set),2684
+78880189,2026-06-22,os,agriculture,Windows,337119
+78880190,2026-06-22,os,agriculture,iOS,129401
+78880192,2026-06-22,os,agriculture,Macintosh,78196
+78880194,2026-06-22,os,agriculture,Android,58222
+78880197,2026-06-22,os,agriculture,Linux,10650
+78880199,2026-06-22,os,agriculture,Chrome OS,3302
+78880200,2026-06-22,os,agriculture,(not set),2869
+78758517,2026-06-21,os,agriculture,Windows,183596
+78758520,2026-06-21,os,agriculture,iOS,122043
+78758523,2026-06-21,os,agriculture,Macintosh,54330
+78758524,2026-06-21,os,agriculture,Android,56013
+78758525,2026-06-21,os,agriculture,Linux,18909
+78758528,2026-06-21,os,agriculture,,2257
+78758529,2026-06-21,os,agriculture,(other),2130
+78758531,2026-06-21,os,agriculture,Chrome OS,1926
+78880203,2026-06-21,os,agriculture,(not set),2419
+78758518,2026-06-20,os,agriculture,Windows,162249
+78758519,2026-06-20,os,agriculture,iOS,125781
+78758521,2026-06-20,os,agriculture,Android,54870
+78758522,2026-06-20,os,agriculture,Macintosh,54326
+78758526,2026-06-20,os,agriculture,Linux,8493
+78758530,2026-06-20,os,agriculture,(not set),2111
+78758532,2026-06-20,os,agriculture,Chrome OS,1646
+78661340,2026-06-19,os,agriculture,Windows,205287
+78661341,2026-06-19,os,agriculture,iOS,124995
+78661342,2026-06-19,os,agriculture,Android,54179
+78661343,2026-06-19,os,agriculture,Macintosh,44977
+78661344,2026-06-19,os,agriculture,Linux,9524
+78661345,2026-06-19,os,agriculture,,2446
+78661346,2026-06-19,os,agriculture,(other),2204
+78661347,2026-06-19,os,agriculture,Chrome OS,2088
+78758527,2026-06-19,os,agriculture,(not set),2524
+78613031,2026-06-18,os,agriculture,Windows,273550
+78613032,2026-06-18,os,agriculture,iOS,126838
+78613033,2026-06-18,os,agriculture,Android,58220
+78613034,2026-06-18,os,agriculture,Macintosh,54890
+78613035,2026-06-18,os,agriculture,Linux,14931
+78613036,2026-06-18,os,agriculture,Chrome OS,3095
+78613038,2026-06-18,os,agriculture,(not set),2758
+78505322,2026-06-17,os,agriculture,Windows,303890
+78505323,2026-06-17,os,agriculture,iOS,128428
+78505326,2026-06-17,os,agriculture,Android,59475
+78505328,2026-06-17,os,agriculture,Macintosh,57320
+78505330,2026-06-17,os,agriculture,Linux,12297
+78505331,2026-06-17,os,agriculture,(other),5339
+78505333,2026-06-17,os,agriculture,Chrome OS,3727
+78505336,2026-06-17,os,agriculture,,2829
+78613037,2026-06-17,os,agriculture,(not set),3042
+78505321,2026-06-16,os,agriculture,Windows,297966
+78505324,2026-06-16,os,agriculture,iOS,122859
+78505325,2026-06-16,os,agriculture,Macintosh,67313
+78505327,2026-06-16,os,agriculture,Android,56703
+78505329,2026-06-16,os,agriculture,Linux,20627
+78505332,2026-06-16,os,agriculture,Chrome OS,4117
+78505335,2026-06-16,os,agriculture,(not set),2861
+78381399,2026-06-15,os,agriculture,Windows,275196
+78381400,2026-06-15,os,agriculture,iOS,128144
+78381401,2026-06-15,os,agriculture,Macintosh,81599
+78381402,2026-06-15,os,agriculture,Android,56037
+78381403,2026-06-15,os,agriculture,Linux,13366
+78381404,2026-06-15,os,agriculture,Chrome OS,4423
+78381405,2026-06-15,os,agriculture,(other),3704
+78381407,2026-06-15,os,agriculture,,2784
+78505334,2026-06-15,os,agriculture,(not set),2947
+78302738,2026-06-14,os,agriculture,Windows,160021
+78302739,2026-06-14,os,agriculture,iOS,116878
+78302743,2026-06-14,os,agriculture,Macintosh,57878
+78302744,2026-06-14,os,agriculture,Android,55490
+78302745,2026-06-14,os,agriculture,Linux,11557
+78302747,2026-06-14,os,agriculture,,2801
+78302749,2026-06-14,os,agriculture,Chrome OS,2275
+78302750,2026-06-14,os,agriculture,(other),2239
+78381406,2026-06-14,os,agriculture,(not set),2940
+78302737,2026-06-13,os,agriculture,Windows,167699
+78302740,2026-06-13,os,agriculture,iOS,115066
+78302741,2026-06-13,os,agriculture,Macintosh,60246
+78302742,2026-06-13,os,agriculture,Android,56150
+78302746,2026-06-13,os,agriculture,Linux,9908
+78302748,2026-06-13,os,agriculture,(not set),2579
+78302751,2026-06-13,os,agriculture,Chrome OS,1720
+78228709,2026-06-12,os,agriculture,Windows,246796
+78228710,2026-06-12,os,agriculture,iOS,120504
+78228711,2026-06-12,os,agriculture,Macintosh,80801
+78228712,2026-06-12,os,agriculture,Android,57007
+78228713,2026-06-12,os,agriculture,Linux,9320
+78228714,2026-06-12,os,agriculture,Chrome OS,3896
+78228716,2026-06-12,os,agriculture,(not set),2530
+78110252,2026-06-11,os,agriculture,Windows,256212
+78110254,2026-06-11,os,agriculture,iOS,125135
+78110257,2026-06-11,os,agriculture,Android,58025
+78110258,2026-06-11,os,agriculture,Macintosh,58358
+78110259,2026-06-11,os,agriculture,Linux,17721
+78110262,2026-06-11,os,agriculture,Chrome OS,5569
+78110263,2026-06-11,os,agriculture,(other),5205
+78110266,2026-06-11,os,agriculture,,2462
+78228715,2026-06-11,os,agriculture,(not set),2596
+78110251,2026-06-10,os,agriculture,Windows,369342
+78110253,2026-06-10,os,agriculture,iOS,134058
+78110255,2026-06-10,os,agriculture,Macintosh,65851
+78110256,2026-06-10,os,agriculture,Android,62453
+78110260,2026-06-10,os,agriculture,Linux,10041
+78110261,2026-06-10,os,agriculture,Chrome OS,6203
+78110264,2026-06-10,os,agriculture,(not set),3076
+78003019,2026-06-09,os,agriculture,Windows,328546
+78003020,2026-06-09,os,agriculture,iOS,137438
+78003021,2026-06-09,os,agriculture,Macintosh,79800
+78003022,2026-06-09,os,agriculture,Android,63584
+78003023,2026-06-09,os,agriculture,Linux,9971
+78003024,2026-06-09,os,agriculture,(other),6206
+78003025,2026-06-09,os,agriculture,Chrome OS,6490
+78003027,2026-06-09,os,agriculture,,2924
+78110265,2026-06-09,os,agriculture,(not set),3063
+77907390,2026-06-08,os,agriculture,Windows,272288
+77907392,2026-06-08,os,agriculture,iOS,140449
+77907394,2026-06-08,os,agriculture,Macintosh,129395
+77907396,2026-06-08,os,agriculture,Android,66286
+77907398,2026-06-08,os,agriculture,Linux,9031
+77907400,2026-06-08,os,agriculture,(other),6338
+77907401,2026-06-08,os,agriculture,Chrome OS,6635
+77907402,2026-06-08,os,agriculture,,3377
+78003026,2026-06-08,os,agriculture,(not set),3530
+77907391,2026-06-07,os,agriculture,Windows,148686
+77907393,2026-06-07,os,agriculture,iOS,122626
+77907395,2026-06-07,os,agriculture,Macintosh,112481
+77907397,2026-06-07,os,agriculture,Android,55149
+77907399,2026-06-07,os,agriculture,Linux,7855
+77907403,2026-06-07,os,agriculture,(not set),3089
+77907405,2026-06-07,os,agriculture,Chrome OS,2474
+77817872,2026-06-06,os,agriculture,Windows,195612
+77817873,2026-06-06,os,agriculture,Macintosh,123788
+77817874,2026-06-06,os,agriculture,iOS,119294
+77817875,2026-06-06,os,agriculture,Android,55051
+77817876,2026-06-06,os,agriculture,Linux,7653
+77817877,2026-06-06,os,agriculture,(other),4001
+77817879,2026-06-06,os,agriculture,,2460
+77817880,2026-06-06,os,agriculture,Chrome OS,1940
+77907404,2026-06-06,os,agriculture,(not set),2488
+77738598,2026-06-05,os,agriculture,Windows,899437
+77738600,2026-06-05,os,agriculture,Macintosh,123285
+77738602,2026-06-05,os,agriculture,iOS,123407
+77738604,2026-06-05,os,agriculture,Android,57112
+77738605,2026-06-05,os,agriculture,(other),20314
+77738607,2026-06-05,os,agriculture,Linux,9542
+77738609,2026-06-05,os,agriculture,Chrome OS,5533
+77738611,2026-06-05,os,agriculture,,2571
+77817878,2026-06-05,os,agriculture,(not set),2741
+77738597,2026-06-04,os,agriculture,Windows,1154804
+77738599,2026-06-04,os,agriculture,iOS,128861
+77738601,2026-06-04,os,agriculture,Macintosh,115415
+77738603,2026-06-04,os,agriculture,Android,58150
+77738606,2026-06-04,os,agriculture,Linux,11189
+77738608,2026-06-04,os,agriculture,Chrome OS,7573
+77738610,2026-06-04,os,agriculture,(not set),2916
+77676606,2026-06-03,os,agriculture,Windows,991738
+77676607,2026-06-03,os,agriculture,iOS,127991
+77676608,2026-06-03,os,agriculture,Macintosh,92693
+77676609,2026-06-03,os,agriculture,Android,57895
+77676610,2026-06-03,os,agriculture,Linux,12040
+77676611,2026-06-03,os,agriculture,Chrome OS,8391
+77676613,2026-06-03,os,agriculture,(not set),3080
+77551381,2026-06-02,os,agriculture,Windows,989472
+77551382,2026-06-02,os,agriculture,iOS,131114
+77551383,2026-06-02,os,agriculture,Macintosh,82643
+77551384,2026-06-02,os,agriculture,Android,62163
+77551385,2026-06-02,os,agriculture,(other),14078
+77551386,2026-06-02,os,agriculture,Linux,14429
+77551387,2026-06-02,os,agriculture,Chrome OS,9220
+77551388,2026-06-02,os,agriculture,,2936
+77676612,2026-06-02,os,agriculture,(not set),3382
+77474385,2026-06-01,os,agriculture,Windows,662760
+77474388,2026-06-01,os,agriculture,iOS,135816
+77474390,2026-06-01,os,agriculture,Macintosh,85052
+77474391,2026-06-01,os,agriculture,Android,63939
+77474393,2026-06-01,os,agriculture,Linux,15909
+77474395,2026-06-01,os,agriculture,(other),8570
+77474396,2026-06-01,os,agriculture,Chrome OS,9781
+77474398,2026-06-01,os,agriculture,,2248
+77551389,2026-06-01,os,agriculture,(not set),2671
+77474386,2026-05-31,os,agriculture,Windows,438694
+77474387,2026-05-31,os,agriculture,iOS,123062
+77474389,2026-05-31,os,agriculture,Macintosh,94258
+77474392,2026-05-31,os,agriculture,Android,55627
+77474394,2026-05-31,os,agriculture,Linux,10935
+77474397,2026-05-31,os,agriculture,Chrome OS,2794
+77474399,2026-05-31,os,agriculture,(not set),1840
+77409201,2026-05-30,os,agriculture,Windows,336265
+77409202,2026-05-30,os,agriculture,iOS,121078
+77409203,2026-05-30,os,agriculture,Macintosh,80073
+77409204,2026-05-30,os,agriculture,Android,55338
+77409205,2026-05-30,os,agriculture,Linux,10888
+77409206,2026-05-30,os,agriculture,Chrome OS,2059
+77409207,2026-05-30,os,agriculture,(not set),1921
+77331410,2026-05-29,os,agriculture,Windows,427938
+77331411,2026-05-29,os,agriculture,iOS,125105
+77331412,2026-05-29,os,agriculture,Macintosh,104709
+77331413,2026-05-29,os,agriculture,Android,57754
+77331414,2026-05-29,os,agriculture,Linux,11760
+77331415,2026-05-29,os,agriculture,Chrome OS,7942
+77331416,2026-05-29,os,agriculture,(not set),2443
+77289992,2026-05-28,os,agriculture,Windows,490137
+77289993,2026-05-28,os,agriculture,iOS,115420
+77289994,2026-05-28,os,agriculture,Macintosh,84300
+77289995,2026-05-28,os,agriculture,Android,53860
+77289996,2026-05-28,os,agriculture,Linux,13220
+77289997,2026-05-28,os,agriculture,Chrome OS,10284
+77289998,2026-05-28,os,agriculture,(not set),2955
+77148678,2026-05-27,os,agriculture,Windows,482286
+77148680,2026-05-27,os,agriculture,iOS,118157
+77148681,2026-05-27,os,agriculture,Macintosh,89595
+77148684,2026-05-27,os,agriculture,Android,54342
+77148687,2026-05-27,os,agriculture,Linux,11884
+77148688,2026-05-27,os,agriculture,Chrome OS,10514
+77148689,2026-05-27,os,agriculture,(other),7103
+77148691,2026-05-27,os,agriculture,,2344
+77221607,2026-05-27,os,agriculture,(not set),2715
+77148677,2026-05-26,os,agriculture,Windows,493267
+77148679,2026-05-26,os,agriculture,iOS,114790
+77148682,2026-05-26,os,agriculture,Macintosh,67754
+77148683,2026-05-26,os,agriculture,Android,53692
+77148685,2026-05-26,os,agriculture,Linux,13471
+77148686,2026-05-26,os,agriculture,Chrome OS,11702
+77148690,2026-05-26,os,agriculture,(not set),2679
+77091302,2026-05-25,os,agriculture,Windows,325090
+77091303,2026-05-25,os,agriculture,iOS,121274
+77091304,2026-05-25,os,agriculture,Android,54484
+77091305,2026-05-25,os,agriculture,Macintosh,51339
+77091306,2026-05-25,os,agriculture,Linux,11282
+77091307,2026-05-25,os,agriculture,Chrome OS,3443
+77091308,2026-05-25,os,agriculture,(not set),3176
+77091309,2026-05-25,os,agriculture,BlackBerry,51
+77035604,2026-05-24,os,agriculture,Windows,359627
+77035605,2026-05-24,os,agriculture,iOS,120165
+77035606,2026-05-24,os,agriculture,Android,51273
+77035607,2026-05-24,os,agriculture,Macintosh,49478
+77035608,2026-05-24,os,agriculture,Linux,10973
+77035609,2026-05-24,os,agriculture,(not set),2998
+77035610,2026-05-24,os,agriculture,Chrome OS,2234
+76977438,2026-05-23,os,agriculture,Windows,312581
+76977439,2026-05-23,os,agriculture,iOS,117510
+76977440,2026-05-23,os,agriculture,Macintosh,53196
+76977441,2026-05-23,os,agriculture,Android,51766
+76977442,2026-05-23,os,agriculture,Linux,16338
+76977444,2026-05-23,os,agriculture,(not set),2349
+76977445,2026-05-23,os,agriculture,Chrome OS,1915
+76864044,2026-05-22,os,agriculture,Windows,288645
+76864045,2026-05-22,os,agriculture,iOS,116729
+76864046,2026-05-22,os,agriculture,Macintosh,63597
+76864047,2026-05-22,os,agriculture,Android,51177
+76864048,2026-05-22,os,agriculture,Linux,12052
+76864049,2026-05-22,os,agriculture,Chrome OS,9152
+76864050,2026-05-22,os,agriculture,(other),3699
+76864052,2026-05-22,os,agriculture,,2683
+76977443,2026-05-22,os,agriculture,(not set),2722
+76806642,2026-05-21,os,agriculture,Windows,305319
+76806644,2026-05-21,os,agriculture,iOS,109546
+76806646,2026-05-21,os,agriculture,Macintosh,68591
+76806648,2026-05-21,os,agriculture,Android,49486
+76806649,2026-05-21,os,agriculture,Linux,20303
+76806651,2026-05-21,os,agriculture,Chrome OS,13351
+76806653,2026-05-21,os,agriculture,(other),4796
+76806654,2026-05-21,os,agriculture,,3096
+76864051,2026-05-21,os,agriculture,(not set),3172
+76806641,2026-05-20,os,agriculture,Windows,318530
+76806643,2026-05-20,os,agriculture,iOS,109586
+76806645,2026-05-20,os,agriculture,Macintosh,70191
+76806647,2026-05-20,os,agriculture,Android,52126
+76806650,2026-05-20,os,agriculture,Chrome OS,14089
+76806652,2026-05-20,os,agriculture,Linux,12083
+76806655,2026-05-20,os,agriculture,(not set),3086
+76701467,2026-05-19,os,agriculture,Windows,319542
+76701468,2026-05-19,os,agriculture,iOS,111596
+76701469,2026-05-19,os,agriculture,Macintosh,71045
+76701470,2026-05-19,os,agriculture,Android,53021
+76701471,2026-05-19,os,agriculture,Chrome OS,14518
+76701472,2026-05-19,os,agriculture,Linux,11983
+76701473,2026-05-19,os,agriculture,(not set),3292
+76653729,2026-05-18,os,agriculture,Windows,530397
+76653730,2026-05-18,os,agriculture,iOS,114299
+76653731,2026-05-18,os,agriculture,Macintosh,73896
+76653732,2026-05-18,os,agriculture,Android,56618
+76653733,2026-05-18,os,agriculture,Linux,17820
+76653734,2026-05-18,os,agriculture,Chrome OS,16263
+76653735,2026-05-18,os,agriculture,(not set),2511
+76570581,2026-05-17,os,agriculture,Windows,389028
+76570582,2026-05-17,os,agriculture,iOS,110472
+76570583,2026-05-17,os,agriculture,Macintosh,64711
+76570584,2026-05-17,os,agriculture,Android,50969
+76570585,2026-05-17,os,agriculture,Linux,16980
+76570586,2026-05-17,os,agriculture,Chrome OS,3381
+76570587,2026-05-17,os,agriculture,(not set),2052
+76476427,2026-05-16,os,agriculture,Windows,450648
+76476429,2026-05-16,os,agriculture,iOS,102623
+76476431,2026-05-16,os,agriculture,Macintosh,71211
+76476433,2026-05-16,os,agriculture,Android,48322
+76476434,2026-05-16,os,agriculture,Linux,23324
+76476437,2026-05-16,os,agriculture,(other),8274
+76476439,2026-05-16,os,agriculture,Chrome OS,2373
+76476440,2026-05-16,os,agriculture,,1599
+76527950,2026-05-16,os,agriculture,(not set),1667
+76476426,2026-05-15,os,agriculture,Windows,547913
+76476428,2026-05-15,os,agriculture,iOS,103600
+76476430,2026-05-15,os,agriculture,Macintosh,95287
+76476432,2026-05-15,os,agriculture,Android,49024
+76476435,2026-05-15,os,agriculture,Linux,16858
+76476436,2026-05-15,os,agriculture,Chrome OS,12317
+76476438,2026-05-15,os,agriculture,(not set),2084
+76377878,2026-05-14,os,agriculture,Windows,609284
+76377879,2026-05-14,os,agriculture,iOS,103129
+76377880,2026-05-14,os,agriculture,Macintosh,101974
+76377881,2026-05-14,os,agriculture,Android,48234
+76377882,2026-05-14,os,agriculture,Chrome OS,18197
+76377883,2026-05-14,os,agriculture,Linux,14843
+76377884,2026-05-14,os,agriculture,(not set),2290
+76262320,2026-05-13,os,agriculture,Windows,408238
+76262321,2026-05-13,os,agriculture,Macintosh,108267
+76262322,2026-05-13,os,agriculture,iOS,105489
+76262323,2026-05-13,os,agriculture,Android,48296
+76262324,2026-05-13,os,agriculture,Chrome OS,19363
+76262325,2026-05-13,os,agriculture,(other),12432
+76262326,2026-05-13,os,agriculture,Linux,11719
+76262328,2026-05-13,os,agriculture,,2415
+76323575,2026-05-13,os,agriculture,(not set),2503
+76199649,2026-05-12,os,agriculture,Windows,449916
+76199651,2026-05-12,os,agriculture,Macintosh,150235
+76199653,2026-05-12,os,agriculture,iOS,108331
+76199655,2026-05-12,os,agriculture,Android,50502
+76199658,2026-05-12,os,agriculture,Chrome OS,20719
+76199659,2026-05-12,os,agriculture,(other),16091
+76199660,2026-05-12,os,agriculture,Linux,12187
+76199661,2026-05-12,os,agriculture,,2296
+76262327,2026-05-12,os,agriculture,(not set),2532
+76199648,2026-05-11,os,agriculture,Windows,612740
+76199650,2026-05-11,os,agriculture,Macintosh,167644
+76199652,2026-05-11,os,agriculture,iOS,103597
+76199654,2026-05-11,os,agriculture,Android,49908
+76199656,2026-05-11,os,agriculture,Chrome OS,20076
+76199657,2026-05-11,os,agriculture,Linux,19945
+76199662,2026-05-11,os,agriculture,(not set),2213
+76114794,2026-05-10,os,agriculture,Windows,441656
+76114795,2026-05-10,os,agriculture,Macintosh,122634
+76114796,2026-05-10,os,agriculture,iOS,93712
+76114797,2026-05-10,os,agriculture,Android,46558
+76114798,2026-05-10,os,agriculture,Linux,10663
+76114799,2026-05-10,os,agriculture,Chrome OS,3351
+76114800,2026-05-10,os,agriculture,(not set),1919
+75986116,2026-05-09,os,agriculture,Windows,349686
+75986117,2026-05-09,os,agriculture,Macintosh,200396
+75986118,2026-05-09,os,agriculture,iOS,94089
+75986119,2026-05-09,os,agriculture,Android,45555
+75986120,2026-05-09,os,agriculture,(other),12039
+75986121,2026-05-09,os,agriculture,Linux,10444
+75986123,2026-05-09,os,agriculture,Chrome OS,2250
+75986124,2026-05-09,os,agriculture,,1628
+76114801,2026-05-09,os,agriculture,(not set),1768
+75919760,2026-05-08,os,agriculture,Windows,441766
+75919763,2026-05-08,os,agriculture,Macintosh,334097
+75919765,2026-05-08,os,agriculture,iOS,95874
+75919767,2026-05-08,os,agriculture,Android,46020
+75919769,2026-05-08,os,agriculture,(other),21059
+75919771,2026-05-08,os,agriculture,Chrome OS,15991
+75919772,2026-05-08,os,agriculture,Linux,12678
+75919775,2026-05-08,os,agriculture,,1718
+75986122,2026-05-08,os,agriculture,(not set),1979
+75919761,2026-05-07,os,agriculture,Windows,389662
+75919762,2026-05-07,os,agriculture,Macintosh,367549
+75919764,2026-05-07,os,agriculture,iOS,97567
+75919766,2026-05-07,os,agriculture,Android,45416
+75919768,2026-05-07,os,agriculture,Chrome OS,21163
+75919770,2026-05-07,os,agriculture,Linux,13545
+75919773,2026-05-07,os,agriculture,(not set),2214
+75803807,2026-05-06,os,agriculture,Windows,468308
+75803808,2026-05-06,os,agriculture,Macintosh,235407
+75803809,2026-05-06,os,agriculture,iOS,99612
+75803810,2026-05-06,os,agriculture,Android,47612
+75803811,2026-05-06,os,agriculture,(other),19988
+75803812,2026-05-06,os,agriculture,Chrome OS,20475
+75803813,2026-05-06,os,agriculture,Linux,13075
+75803815,2026-05-06,os,agriculture,,1950
+75919774,2026-05-06,os,agriculture,(not set),2174
+75695330,2026-05-05,os,agriculture,Windows,547406
+75695332,2026-05-05,os,agriculture,Macintosh,434579
+75695334,2026-05-05,os,agriculture,iOS,97411
+75695336,2026-05-05,os,agriculture,Android,48344
+75695337,2026-05-05,os,agriculture,(other),29436
+75695339,2026-05-05,os,agriculture,Chrome OS,20849
+75695341,2026-05-05,os,agriculture,Linux,12255
+75695343,2026-05-05,os,agriculture,,2067
+75803814,2026-05-05,os,agriculture,(not set),2493
+75695329,2026-05-04,os,agriculture,Macintosh,843198
+75695331,2026-05-04,os,agriculture,Windows,442560
+75695333,2026-05-04,os,agriculture,iOS,103954
+75695335,2026-05-04,os,agriculture,Android,49962
+75695338,2026-05-04,os,agriculture,Chrome OS,19523
+75695340,2026-05-04,os,agriculture,Linux,12468
+75695342,2026-05-04,os,agriculture,(not set),2330
+75621624,2026-05-03,os,agriculture,Macintosh,1025938
+75621625,2026-05-03,os,agriculture,Windows,314241
+75621626,2026-05-03,os,agriculture,iOS,95995
+75621627,2026-05-03,os,agriculture,Android,45912
+75621628,2026-05-03,os,agriculture,Linux,10580
+75621629,2026-05-03,os,agriculture,Chrome OS,3489
+75621630,2026-05-03,os,agriculture,(not set),2405
+75576164,2026-05-02,os,agriculture,Macintosh,802051
+75576165,2026-05-02,os,agriculture,Windows,305491
+75576166,2026-05-02,os,agriculture,iOS,92908
+75576167,2026-05-02,os,agriculture,Android,44430
+75576168,2026-05-02,os,agriculture,Linux,12905
+75576169,2026-05-02,os,agriculture,Chrome OS,2433
+75576170,2026-05-02,os,agriculture,(not set),1948
+75507605,2026-05-01,os,agriculture,Macintosh,689063
+75507606,2026-05-01,os,agriculture,Windows,548617
+75507607,2026-05-01,os,agriculture,iOS,99249
+75507608,2026-05-01,os,agriculture,Android,51279
+75507609,2026-05-01,os,agriculture,Linux,17730
+75507610,2026-05-01,os,agriculture,Chrome OS,15939
+75507611,2026-05-01,os,agriculture,(not set),2095
+75426294,2026-04-30,os,agriculture,Macintosh,828659
+75426295,2026-04-30,os,agriculture,Windows,482708
+75426296,2026-04-30,os,agriculture,iOS,105277
+75426297,2026-04-30,os,agriculture,Android,47712
+75426298,2026-04-30,os,agriculture,Chrome OS,20855
+75426299,2026-04-30,os,agriculture,Linux,14612
+75426301,2026-04-30,os,agriculture,(not set),2234
+75315439,2026-04-29,os,agriculture,Macintosh,744511
+75315440,2026-04-29,os,agriculture,Windows,588826
+75315441,2026-04-29,os,agriculture,iOS,96408
+75315442,2026-04-29,os,agriculture,Android,45964
+75315443,2026-04-29,os,agriculture,(other),31055
+75315444,2026-04-29,os,agriculture,Chrome OS,20951
+75315445,2026-04-29,os,agriculture,Linux,16188
+75315447,2026-04-29,os,agriculture,,1927
+75426300,2026-04-29,os,agriculture,(not set),2329
+75234361,2026-04-28,os,agriculture,Macintosh,694688
+75234363,2026-04-28,os,agriculture,Windows,348185
+75234365,2026-04-28,os,agriculture,iOS,95955
+75234367,2026-04-28,os,agriculture,Android,45818
+75234368,2026-04-28,os,agriculture,(other),24665
+75234370,2026-04-28,os,agriculture,Chrome OS,19846
+75234372,2026-04-28,os,agriculture,Linux,14724
+75234374,2026-04-28,os,agriculture,,2032
+75315446,2026-04-28,os,agriculture,(not set),2274
+75234360,2026-04-27,os,agriculture,Macintosh,668387
+75234362,2026-04-27,os,agriculture,Windows,388024
+75234364,2026-04-27,os,agriculture,iOS,98683
+75234366,2026-04-27,os,agriculture,Android,47087
+75234369,2026-04-27,os,agriculture,Chrome OS,19862
+75234371,2026-04-27,os,agriculture,Linux,14595
+75234373,2026-04-27,os,agriculture,(not set),2541
+75166157,2026-04-26,os,agriculture,Macintosh,668158
+75166158,2026-04-26,os,agriculture,Windows,456255
+75166159,2026-04-26,os,agriculture,iOS,100146
+75166160,2026-04-26,os,agriculture,Android,47752
+75166161,2026-04-26,os,agriculture,Linux,10737
+75166162,2026-04-26,os,agriculture,Chrome OS,3908
+75166163,2026-04-26,os,agriculture,(not set),2109
+75081489,2026-04-25,os,agriculture,Macintosh,632889
+75081490,2026-04-25,os,agriculture,Windows,343324
+75081491,2026-04-25,os,agriculture,iOS,92797
+75081492,2026-04-25,os,agriculture,Android,44208
+75081493,2026-04-25,os,agriculture,Linux,11278
+75081494,2026-04-25,os,agriculture,Chrome OS,2539
+75081496,2026-04-25,os,agriculture,(not set),1910
+74986683,2026-04-24,os,agriculture,Macintosh,589235
+74986684,2026-04-24,os,agriculture,Windows,360259
+74986685,2026-04-24,os,agriculture,iOS,101104
+74986686,2026-04-24,os,agriculture,Android,46309
+74986687,2026-04-24,os,agriculture,(other),22713
+74986688,2026-04-24,os,agriculture,Linux,16562
+74986689,2026-04-24,os,agriculture,Chrome OS,14659
+74986691,2026-04-24,os,agriculture,,1730
+75081495,2026-04-24,os,agriculture,(not set),2013
+74916118,2026-04-23,os,agriculture,Macintosh,606376
+74916121,2026-04-23,os,agriculture,Windows,398995
+74916123,2026-04-23,os,agriculture,iOS,99973
+74916125,2026-04-23,os,agriculture,Android,47533
+74916126,2026-04-23,os,agriculture,(other),27473
+74916129,2026-04-23,os,agriculture,Chrome OS,19128
+74916130,2026-04-23,os,agriculture,Linux,15366
+74916132,2026-04-23,os,agriculture,,1765
+74986690,2026-04-23,os,agriculture,(not set),2074
+74916119,2026-04-22,os,agriculture,Macintosh,572101
+74916120,2026-04-22,os,agriculture,Windows,419618
+74916122,2026-04-22,os,agriculture,iOS,95219
+74916124,2026-04-22,os,agriculture,Android,45575
+74916127,2026-04-22,os,agriculture,Chrome OS,19301
+74916128,2026-04-22,os,agriculture,Linux,16888
+74916131,2026-04-22,os,agriculture,(not set),2386
+74834834,2026-04-21,os,agriculture,Macintosh,581739
+74834835,2026-04-21,os,agriculture,Windows,389034
+74834836,2026-04-21,os,agriculture,iOS,103998
+74834837,2026-04-21,os,agriculture,Android,48067
+74834838,2026-04-21,os,agriculture,Linux,22242
+74834839,2026-04-21,os,agriculture,Chrome OS,19564
+74834840,2026-04-21,os,agriculture,(not set),2173
+74750364,2026-04-20,os,agriculture,Macintosh,659268
+74750365,2026-04-20,os,agriculture,Windows,368368
+74750366,2026-04-20,os,agriculture,iOS,99078
+74750367,2026-04-20,os,agriculture,Android,45304
+74750368,2026-04-20,os,agriculture,Chrome OS,18808
+74750369,2026-04-20,os,agriculture,Linux,14110
+74750370,2026-04-20,os,agriculture,(not set),2256
+74641514,2026-04-19,os,agriculture,Macintosh,550125
+74641516,2026-04-19,os,agriculture,Windows,215539
+74641518,2026-04-19,os,agriculture,iOS,108558
+74641521,2026-04-19,os,agriculture,Android,46224
+74641523,2026-04-19,os,agriculture,Linux,17963
+74641524,2026-04-19,os,agriculture,(other),12486
+74641525,2026-04-19,os,agriculture,Chrome OS,3846
+74641527,2026-04-19,os,agriculture,,1762
+74691597,2026-04-19,os,agriculture,(not set),2002
+74641515,2026-04-18,os,agriculture,Macintosh,458021
+74641517,2026-04-18,os,agriculture,Windows,149118
+74641519,2026-04-18,os,agriculture,iOS,85231
+74641520,2026-04-18,os,agriculture,Android,41897
+74641522,2026-04-18,os,agriculture,Linux,20709
+74641526,2026-04-18,os,agriculture,Chrome OS,2435
+74641528,2026-04-18,os,agriculture,(not set),1730
+74559896,2026-04-17,os,agriculture,Macintosh,360557
+74559897,2026-04-17,os,agriculture,Windows,295678
+74559898,2026-04-17,os,agriculture,iOS,89975
+74559899,2026-04-17,os,agriculture,Android,43510
+74559900,2026-04-17,os,agriculture,Linux,16305
+74559901,2026-04-17,os,agriculture,Chrome OS,14777
+74559902,2026-04-17,os,agriculture,(not set),1985
+74481520,2026-04-16,os,agriculture,Windows,281220
+74481521,2026-04-16,os,agriculture,Macintosh,226003
+74481522,2026-04-16,os,agriculture,iOS,92837
+74481523,2026-04-16,os,agriculture,Android,44622
+74481524,2026-04-16,os,agriculture,Linux,28003
+74481525,2026-04-16,os,agriculture,Chrome OS,17990
+74481526,2026-04-16,os,agriculture,(not set),1908
+74426936,2026-04-15,os,agriculture,Macintosh,307862
+74426937,2026-04-15,os,agriculture,Windows,278868
+74426938,2026-04-15,os,agriculture,iOS,94257
+74426939,2026-04-15,os,agriculture,Android,44546
+74426940,2026-04-15,os,agriculture,Linux,21418
+74426941,2026-04-15,os,agriculture,Chrome OS,17643
+74426942,2026-04-15,os,agriculture,(not set),1936
+74353000,2026-04-14,os,agriculture,Macintosh,432075
+74353001,2026-04-14,os,agriculture,Windows,372025
+74353002,2026-04-14,os,agriculture,iOS,91884
+74353003,2026-04-14,os,agriculture,Android,45937
+74353004,2026-04-14,os,agriculture,Chrome OS,18482
+74353005,2026-04-14,os,agriculture,Linux,16969
+74353006,2026-04-14,os,agriculture,(not set),1582
+74272137,2026-04-13,os,agriculture,Windows,487751
+74272138,2026-04-13,os,agriculture,Macintosh,239798
+74272139,2026-04-13,os,agriculture,iOS,94399
+74272140,2026-04-13,os,agriculture,Android,45231
+74272141,2026-04-13,os,agriculture,Linux,31843
+74272142,2026-04-13,os,agriculture,Chrome OS,17406
+74272143,2026-04-13,os,agriculture,(not set),2032
+74202765,2026-04-12,os,agriculture,Windows,250073
+74202766,2026-04-12,os,agriculture,Macintosh,230552
+74202767,2026-04-12,os,agriculture,iOS,94649
+74202768,2026-04-12,os,agriculture,Android,45865
+74202769,2026-04-12,os,agriculture,Linux,15781
+74202770,2026-04-12,os,agriculture,Chrome OS,3679
+74202771,2026-04-12,os,agriculture,(not set),2031
+74156430,2026-04-11,os,agriculture,Windows,225607
+74156431,2026-04-11,os,agriculture,Macintosh,187186
+74156432,2026-04-11,os,agriculture,iOS,96806
+74156433,2026-04-11,os,agriculture,Android,46343
+74156434,2026-04-11,os,agriculture,Linux,20861
+74156435,2026-04-11,os,agriculture,Chrome OS,2469
+74156436,2026-04-11,os,agriculture,(not set),1785
+74087650,2026-04-10,os,agriculture,Windows,353360
+74087651,2026-04-10,os,agriculture,Macintosh,304685
+74087652,2026-04-10,os,agriculture,iOS,111801
+74087653,2026-04-10,os,agriculture,Android,51654
+74087654,2026-04-10,os,agriculture,Linux,15271
+74087655,2026-04-10,os,agriculture,Chrome OS,12049
+74087656,2026-04-10,os,agriculture,(not set),1960
+74005126,2026-04-09,os,agriculture,Windows,286299
+74005127,2026-04-09,os,agriculture,Macintosh,264666
+74005128,2026-04-09,os,agriculture,iOS,116239
+74005129,2026-04-09,os,agriculture,Android,54994
+74005130,2026-04-09,os,agriculture,Chrome OS,15236
+74005131,2026-04-09,os,agriculture,Linux,14748
+74005132,2026-04-09,os,agriculture,(not set),2418
+73933682,2026-04-08,os,agriculture,Windows,315188
+73933683,2026-04-08,os,agriculture,Macintosh,297174
+73933684,2026-04-08,os,agriculture,iOS,97423
+73933685,2026-04-08,os,agriculture,Android,43468
+73933686,2026-04-08,os,agriculture,Linux,15397
+73933687,2026-04-08,os,agriculture,Chrome OS,14885
+73933688,2026-04-08,os,agriculture,(not set),2201
+73844989,2026-04-07,os,agriculture,Windows,427114
+73844990,2026-04-07,os,agriculture,Macintosh,332400
+73844991,2026-04-07,os,agriculture,iOS,95822
+73844992,2026-04-07,os,agriculture,Android,46782
+73844993,2026-04-07,os,agriculture,Linux,15369
+73844994,2026-04-07,os,agriculture,Chrome OS,14699
+73844996,2026-04-07,os,agriculture,(not set),1996
+73768331,2026-04-06,os,agriculture,Windows,410163
+73768332,2026-04-06,os,agriculture,Macintosh,267374
+73768333,2026-04-06,os,agriculture,iOS,99192
+73768334,2026-04-06,os,agriculture,Android,46977
+73768335,2026-04-06,os,agriculture,Linux,13218
+73768336,2026-04-06,os,agriculture,Chrome OS,10625
+73768337,2026-04-06,os,agriculture,(other),6760
+73768338,2026-04-06,os,agriculture,,1811
+73844995,2026-04-06,os,agriculture,(not set),2207
+73708954,2026-04-05,os,agriculture,Windows,325494
+73708955,2026-04-05,os,agriculture,Macintosh,269379
+73708956,2026-04-05,os,agriculture,iOS,91258
+73708957,2026-04-05,os,agriculture,Android,41458
+73708958,2026-04-05,os,agriculture,Linux,17159
+73708959,2026-04-05,os,agriculture,Chrome OS,2535
+73708960,2026-04-05,os,agriculture,(not set),1835
+73649480,2026-04-04,os,agriculture,Windows,363641
+73649481,2026-04-04,os,agriculture,Macintosh,233619
+73649482,2026-04-04,os,agriculture,iOS,93896
+73649483,2026-04-04,os,agriculture,Android,41835
+73649484,2026-04-04,os,agriculture,Linux,12837
+73649485,2026-04-04,os,agriculture,Chrome OS,2103
+73649486,2026-04-04,os,agriculture,(not set),1808
+73580656,2026-04-03,os,agriculture,Windows,473985
+73580657,2026-04-03,os,agriculture,Macintosh,195489
+73580658,2026-04-03,os,agriculture,iOS,107611
+73580659,2026-04-03,os,agriculture,Android,50073
+73580660,2026-04-03,os,agriculture,Linux,13083
+73580661,2026-04-03,os,agriculture,Chrome OS,5953
+73580662,2026-04-03,os,agriculture,(not set),1775
+73516121,2026-04-02,os,agriculture,Windows,576205
+73516122,2026-04-02,os,agriculture,Macintosh,217711
+73516123,2026-04-02,os,agriculture,iOS,129177
+73516124,2026-04-02,os,agriculture,Android,60293
+73516125,2026-04-02,os,agriculture,Linux,17836
+73516126,2026-04-02,os,agriculture,Chrome OS,12550
+73516127,2026-04-02,os,agriculture,(not set),1737
+73435291,2026-04-01,os,agriculture,Windows,564296
+73435292,2026-04-01,os,agriculture,Macintosh,343649
+73435293,2026-04-01,os,agriculture,iOS,120360
+73435294,2026-04-01,os,agriculture,Android,57168
+73435295,2026-04-01,os,agriculture,Linux,21282
+73435296,2026-04-01,os,agriculture,Chrome OS,14469
+73435297,2026-04-01,os,agriculture,(not set),1746
+73354953,2026-03-31,os,agriculture,Windows,755688
+73354954,2026-03-31,os,agriculture,Macintosh,177339
+73354955,2026-03-31,os,agriculture,iOS,112863
+73354956,2026-03-31,os,agriculture,Android,52405
+73354957,2026-03-31,os,agriculture,Linux,37999
+73354958,2026-03-31,os,agriculture,Chrome OS,15397
+73354959,2026-03-31,os,agriculture,(not set),1780
+73284982,2026-03-30,os,agriculture,Windows,813307
+73284983,2026-03-30,os,agriculture,Macintosh,163324
+73284984,2026-03-30,os,agriculture,iOS,101642
+73284985,2026-03-30,os,agriculture,Android,46445
+73284986,2026-03-30,os,agriculture,Linux,22039
+73284987,2026-03-30,os,agriculture,Chrome OS,14540
+73284988,2026-03-30,os,agriculture,(not set),1715
+73236542,2026-03-29,os,agriculture,Windows,619641
+73236543,2026-03-29,os,agriculture,Macintosh,152990
+73236544,2026-03-29,os,agriculture,iOS,93464
+73236545,2026-03-29,os,agriculture,Android,42704
+73236546,2026-03-29,os,agriculture,Linux,11181
+73236547,2026-03-29,os,agriculture,Chrome OS,3032
+73236548,2026-03-29,os,agriculture,(not set),1459
+73171772,2026-03-28,os,agriculture,Windows,461696
+73171773,2026-03-28,os,agriculture,Macintosh,156837
+73171774,2026-03-28,os,agriculture,iOS,86786
+73171775,2026-03-28,os,agriculture,Android,40678
+73171776,2026-03-28,os,agriculture,Linux,11391
+73171777,2026-03-28,os,agriculture,Chrome OS,2270
+73171778,2026-03-28,os,agriculture,(not set),1342
+73097126,2026-03-27,os,agriculture,Windows,598036
+73097127,2026-03-27,os,agriculture,Macintosh,207223
+73097128,2026-03-27,os,agriculture,iOS,92931
+73097129,2026-03-27,os,agriculture,Android,43054
+73097130,2026-03-27,os,agriculture,Linux,13640
+73097131,2026-03-27,os,agriculture,Chrome OS,12848
+73097133,2026-03-27,os,agriculture,(not set),1591
+73023970,2026-03-26,os,agriculture,Windows,715419
+73023971,2026-03-26,os,agriculture,Macintosh,173052
+73023972,2026-03-26,os,agriculture,iOS,98939
+73023973,2026-03-26,os,agriculture,Android,51143
+73023974,2026-03-26,os,agriculture,(other),16034
+73023975,2026-03-26,os,agriculture,Chrome OS,16392
+73023976,2026-03-26,os,agriculture,Linux,13151
+73023977,2026-03-26,os,agriculture,,1561
+73097132,2026-03-26,os,agriculture,(not set),1684
+72953623,2026-03-25,os,agriculture,Windows,780891
+72953624,2026-03-25,os,agriculture,Macintosh,179478
+72953625,2026-03-25,os,agriculture,iOS,100306
+72953626,2026-03-25,os,agriculture,Android,48727
+72953627,2026-03-25,os,agriculture,Chrome OS,18504
+72953628,2026-03-25,os,agriculture,Linux,12334
+72953629,2026-03-25,os,agriculture,(not set),1873
+72880606,2026-03-24,os,agriculture,Windows,735524
+72880607,2026-03-24,os,agriculture,Macintosh,185164
+72880608,2026-03-24,os,agriculture,iOS,108205
+72880609,2026-03-24,os,agriculture,Android,56404
+72880610,2026-03-24,os,agriculture,Chrome OS,17803
+72880611,2026-03-24,os,agriculture,Linux,14449
+72880612,2026-03-24,os,agriculture,(other),12936
+72880613,2026-03-24,os,agriculture,,1658
+72953630,2026-03-24,os,agriculture,(not set),1766
+72812369,2026-03-23,os,agriculture,Windows,702482
+72812370,2026-03-23,os,agriculture,Macintosh,209554
+72812371,2026-03-23,os,agriculture,iOS,105160
+72812372,2026-03-23,os,agriculture,Android,47685
+72812373,2026-03-23,os,agriculture,Chrome OS,16631
+72812374,2026-03-23,os,agriculture,Linux,14014
+72812375,2026-03-23,os,agriculture,(not set),1577
+72747181,2026-03-22,os,agriculture,Windows,602212
+72747182,2026-03-22,os,agriculture,Macintosh,187388
+72747183,2026-03-22,os,agriculture,iOS,89569
+72747184,2026-03-22,os,agriculture,Android,42979
+72747185,2026-03-22,os,agriculture,Linux,10855
+72747186,2026-03-22,os,agriculture,Chrome OS,3377
+72747187,2026-03-22,os,agriculture,(not set),1313
+72682874,2026-03-21,os,agriculture,Windows,582523
+72682875,2026-03-21,os,agriculture,Macintosh,204457
+72682876,2026-03-21,os,agriculture,iOS,85430
+72682877,2026-03-21,os,agriculture,Android,39367
+72682878,2026-03-21,os,agriculture,Linux,12079
+72682879,2026-03-21,os,agriculture,(other),8012
+72682880,2026-03-21,os,agriculture,Chrome OS,2227
+72682881,2026-03-21,os,agriculture,,1177
+72747188,2026-03-21,os,agriculture,(not set),1246
+72623327,2026-03-20,os,agriculture,Windows,434412
+72623328,2026-03-20,os,agriculture,Macintosh,244510
+72623329,2026-03-20,os,agriculture,iOS,91371
+72623330,2026-03-20,os,agriculture,Android,41393
+72623331,2026-03-20,os,agriculture,Chrome OS,10921
+72623332,2026-03-20,os,agriculture,Linux,9397
+72623333,2026-03-20,os,agriculture,(not set),1332
+72558323,2026-03-19,os,agriculture,Windows,608836
+72558324,2026-03-19,os,agriculture,Macintosh,257907
+72558325,2026-03-19,os,agriculture,iOS,89996
+72558326,2026-03-19,os,agriculture,Android,42558
+72558327,2026-03-19,os,agriculture,Linux,18956
+72558328,2026-03-19,os,agriculture,Chrome OS,15216
+72558329,2026-03-19,os,agriculture,(other),11676
+72558330,2026-03-19,os,agriculture,,1198
+72623334,2026-03-19,os,agriculture,(not set),1275
+72508454,2026-03-18,os,agriculture,Windows,541771
+72508455,2026-03-18,os,agriculture,Macintosh,474592
+72508456,2026-03-18,os,agriculture,iOS,89493
+72508457,2026-03-18,os,agriculture,Android,41571
+72508458,2026-03-18,os,agriculture,Linux,19668
+72508459,2026-03-18,os,agriculture,Chrome OS,15787
+72508460,2026-03-18,os,agriculture,(not set),1206
+72410360,2026-03-17,os,agriculture,Windows,546658
+72410361,2026-03-17,os,agriculture,Macintosh,293839
+72410362,2026-03-17,os,agriculture,iOS,88829
+72410363,2026-03-17,os,agriculture,Android,43195
+72410364,2026-03-17,os,agriculture,Chrome OS,15814
+72410365,2026-03-17,os,agriculture,Linux,12503
+72410366,2026-03-17,os,agriculture,(not set),1571
+72337384,2026-03-16,os,agriculture,Windows,585312
+72337385,2026-03-16,os,agriculture,Macintosh,381297
+72337386,2026-03-16,os,agriculture,iOS,88749
+72337387,2026-03-16,os,agriculture,Android,43155
+72337388,2026-03-16,os,agriculture,Linux,20028
+72337389,2026-03-16,os,agriculture,Chrome OS,13656
+72337390,2026-03-16,os,agriculture,(not set),1506
+72272997,2026-03-15,os,agriculture,Windows,467235
+72272998,2026-03-15,os,agriculture,Macintosh,295104
+72272999,2026-03-15,os,agriculture,iOS,86917
+72273000,2026-03-15,os,agriculture,Android,41055
+72273001,2026-03-15,os,agriculture,Linux,16858
+72273002,2026-03-15,os,agriculture,Chrome OS,3490
+72273003,2026-03-15,os,agriculture,(not set),1552
+72213432,2026-03-14,os,agriculture,Windows,425046
+72213433,2026-03-14,os,agriculture,Macintosh,338515
+72213434,2026-03-14,os,agriculture,iOS,82137
+72213435,2026-03-14,os,agriculture,Android,39009
+72213436,2026-03-14,os,agriculture,Linux,12080
+72213437,2026-03-14,os,agriculture,Chrome OS,2310
+72213438,2026-03-14,os,agriculture,(not set),1314
+72148238,2026-03-13,os,agriculture,Windows,565810
+72148239,2026-03-13,os,agriculture,Macintosh,314573
+72148240,2026-03-13,os,agriculture,iOS,86160
+72148241,2026-03-13,os,agriculture,Android,42357
+72148242,2026-03-13,os,agriculture,Linux,14996
+72148243,2026-03-13,os,agriculture,Chrome OS,13097
+72148244,2026-03-13,os,agriculture,(not set),1583
+72070280,2026-03-12,os,agriculture,Windows,609702
+72070281,2026-03-12,os,agriculture,Macintosh,468670
+72070282,2026-03-12,os,agriculture,iOS,91235
+72070283,2026-03-12,os,agriculture,Android,41630
+72070284,2026-03-12,os,agriculture,Chrome OS,18495
+72070285,2026-03-12,os,agriculture,Linux,15671
+72070286,2026-03-12,os,agriculture,(not set),1645
+71996801,2026-03-11,os,agriculture,Windows,590822
+71996802,2026-03-11,os,agriculture,Macintosh,262743
+71996803,2026-03-11,os,agriculture,iOS,89620
+71996804,2026-03-11,os,agriculture,Android,44277
+71996805,2026-03-11,os,agriculture,Linux,21872
+71996806,2026-03-11,os,agriculture,(other),19342
+71996807,2026-03-11,os,agriculture,Chrome OS,21458
+71996808,2026-03-11,os,agriculture,,1341
+72070287,2026-03-11,os,agriculture,(not set),1493
+71919851,2026-03-10,os,agriculture,Windows,612884
+71919852,2026-03-10,os,agriculture,Macintosh,206495
+71919853,2026-03-10,os,agriculture,iOS,93500
+71919854,2026-03-10,os,agriculture,Android,45244
+71919855,2026-03-10,os,agriculture,Chrome OS,23416
+71919856,2026-03-10,os,agriculture,Linux,14630
+71919857,2026-03-10,os,agriculture,(not set),1651
+71854512,2026-03-09,os,agriculture,Windows,636975
+71854513,2026-03-09,os,agriculture,Macintosh,298981
+71854514,2026-03-09,os,agriculture,iOS,96125
+71854515,2026-03-09,os,agriculture,Android,44096
+71854516,2026-03-09,os,agriculture,Chrome OS,21244
+71854517,2026-03-09,os,agriculture,Linux,14290
+71854518,2026-03-09,os,agriculture,(not set),1553
+71784138,2026-03-08,os,agriculture,Windows,403445
+71784139,2026-03-08,os,agriculture,Macintosh,281582
+71784140,2026-03-08,os,agriculture,iOS,85098
+71784141,2026-03-08,os,agriculture,Android,39510
+71784142,2026-03-08,os,agriculture,Linux,9914
+71784143,2026-03-08,os,agriculture,Chrome OS,3744
+71784144,2026-03-08,os,agriculture,(not set),1399
+71737993,2026-03-07,os,agriculture,Windows,342164
+71737994,2026-03-07,os,agriculture,Macintosh,284902
+71737995,2026-03-07,os,agriculture,iOS,81840
+71737996,2026-03-07,os,agriculture,Android,40228
+71737997,2026-03-07,os,agriculture,Linux,10041
+71737998,2026-03-07,os,agriculture,Chrome OS,2734
+71737999,2026-03-07,os,agriculture,(not set),1224
+71651255,2026-03-06,os,agriculture,Windows,557105
+71651256,2026-03-06,os,agriculture,Macintosh,302033
+71651257,2026-03-06,os,agriculture,iOS,93445
+71651258,2026-03-06,os,agriculture,Android,58979
+71651259,2026-03-06,os,agriculture,Chrome OS,19135
+71651260,2026-03-06,os,agriculture,Linux,12538
+71651263,2026-03-06,os,agriculture,(not set),1238
+71572029,2026-03-05,os,agriculture,Windows,482236
+71572030,2026-03-05,os,agriculture,Macintosh,321055
+71572031,2026-03-05,os,agriculture,iOS,104842
+71572032,2026-03-05,os,agriculture,Android,58498
+71572033,2026-03-05,os,agriculture,Chrome OS,24037
+71572034,2026-03-05,os,agriculture,(other),17750
+71572035,2026-03-05,os,agriculture,Linux,12884
+71572036,2026-03-05,os,agriculture,,1342
+71651261,2026-03-05,os,agriculture,(not set),1440
+71502150,2026-03-04,os,agriculture,Windows,592726
+71502151,2026-03-04,os,agriculture,Macintosh,379437
+71502152,2026-03-04,os,agriculture,iOS,100792
+71502153,2026-03-04,os,agriculture,Android,56171
+71502154,2026-03-04,os,agriculture,(other),22359
+71502155,2026-03-04,os,agriculture,Chrome OS,24678
+71502156,2026-03-04,os,agriculture,Linux,13303
+71502158,2026-03-04,os,agriculture,,1103
+71651262,2026-03-04,os,agriculture,(not set),1275
+71418813,2026-03-03,os,agriculture,Windows,616777
+71418814,2026-03-03,os,agriculture,Macintosh,367183
+71418815,2026-03-03,os,agriculture,iOS,85545
+71418816,2026-03-03,os,agriculture,Android,43314
+71418817,2026-03-03,os,agriculture,Chrome OS,22046
+71418818,2026-03-03,os,agriculture,(other),18838
+71418819,2026-03-03,os,agriculture,Linux,10687
+71418820,2026-03-03,os,agriculture,,1289
+71365027,2026-03-02,os,agriculture,Windows,904721
+71365028,2026-03-02,os,agriculture,Macintosh,334515
+71365029,2026-03-02,os,agriculture,iOS,93015
+71365030,2026-03-02,os,agriculture,Android,45074
+71365031,2026-03-02,os,agriculture,(other),31266
+71365032,2026-03-02,os,agriculture,Chrome OS,24173
+71365033,2026-03-02,os,agriculture,Linux,13364
+71365034,2026-03-02,os,agriculture,,1002
+71502157,2026-03-02,os,agriculture,(not set),1311
+71314882,2026-03-01,os,agriculture,Windows,1047418
+71314883,2026-03-01,os,agriculture,Macintosh,341300
+71314884,2026-03-01,os,agriculture,iOS,86593
+71314885,2026-03-01,os,agriculture,Android,43378
+71314886,2026-03-01,os,agriculture,Linux,30148
+71314887,2026-03-01,os,agriculture,Chrome OS,4280
+71314888,2026-03-01,os,agriculture,(not set),1291
+71228930,2026-02-28,os,agriculture,Windows,1122138
+71228931,2026-02-28,os,agriculture,Macintosh,306322
+71228932,2026-02-28,os,agriculture,iOS,82896
+71228933,2026-02-28,os,agriculture,Android,40537
+71228934,2026-02-28,os,agriculture,Linux,21046
+71228935,2026-02-28,os,agriculture,Chrome OS,2715
+71228937,2026-02-28,os,agriculture,(not set),1135
+71159553,2026-02-27,os,agriculture,Windows,679691
+71159554,2026-02-27,os,agriculture,Macintosh,387078
+71159555,2026-02-27,os,agriculture,iOS,89140
+71159556,2026-02-27,os,agriculture,Android,50090
+71159557,2026-02-27,os,agriculture,Chrome OS,19242
+71159558,2026-02-27,os,agriculture,(other),11977
+71159559,2026-02-27,os,agriculture,Linux,11051
+71159561,2026-02-27,os,agriculture,,1253
+71228936,2026-02-27,os,agriculture,(not set),1336
+71081581,2026-02-26,os,agriculture,Windows,622147
+71081582,2026-02-26,os,agriculture,Macintosh,401106
+71081583,2026-02-26,os,agriculture,iOS,96757
+71081584,2026-02-26,os,agriculture,Android,45844
+71081585,2026-02-26,os,agriculture,Chrome OS,23772
+71081586,2026-02-26,os,agriculture,(other),17789
+71081587,2026-02-26,os,agriculture,Linux,10440
+71081589,2026-02-26,os,agriculture,,1435
+71159560,2026-02-26,os,agriculture,(not set),1575
+71017375,2026-02-25,os,agriculture,Windows,544121
+71017376,2026-02-25,os,agriculture,Macintosh,406159
+71017377,2026-02-25,os,agriculture,iOS,102980
+71017378,2026-02-25,os,agriculture,Android,49773
+71017379,2026-02-25,os,agriculture,(other),22022
+71017380,2026-02-25,os,agriculture,Chrome OS,22046
+71017381,2026-02-25,os,agriculture,Linux,10483
+71017382,2026-02-25,os,agriculture,,1483
+71081588,2026-02-25,os,agriculture,(not set),1650
+70925706,2026-02-24,os,agriculture,Windows,581078
+70925707,2026-02-24,os,agriculture,Macintosh,405402
+70925708,2026-02-24,os,agriculture,iOS,97010
+70925709,2026-02-24,os,agriculture,Android,46542
+70925710,2026-02-24,os,agriculture,(other),19492
+70925711,2026-02-24,os,agriculture,Chrome OS,18994
+70925712,2026-02-24,os,agriculture,Linux,11773
+70925714,2026-02-24,os,agriculture,,1298
+71017383,2026-02-24,os,agriculture,(not set),1436
+70863329,2026-02-23,os,agriculture,Windows,573009
+70863330,2026-02-23,os,agriculture,Macintosh,412631
+70863331,2026-02-23,os,agriculture,iOS,107111
+70863332,2026-02-23,os,agriculture,Android,52405
+70863333,2026-02-23,os,agriculture,(other),20353
+70863334,2026-02-23,os,agriculture,Chrome OS,17162
+70863335,2026-02-23,os,agriculture,Linux,8503
+70863336,2026-02-23,os,agriculture,,1608
+70925713,2026-02-23,os,agriculture,(not set),1739
+70793947,2026-02-22,os,agriculture,Windows,464863
+70793948,2026-02-22,os,agriculture,Macintosh,400643
+70793949,2026-02-22,os,agriculture,iOS,89348
+70793950,2026-02-22,os,agriculture,Android,40495
+70793951,2026-02-22,os,agriculture,Linux,7316
+70793952,2026-02-22,os,agriculture,Chrome OS,4021
+70793953,2026-02-22,os,agriculture,(not set),1566
+70735770,2026-02-21,os,agriculture,Windows,533833
+70735771,2026-02-21,os,agriculture,Macintosh,377165
+70735772,2026-02-21,os,agriculture,iOS,86366
+70735773,2026-02-21,os,agriculture,Android,41848
+70735774,2026-02-21,os,agriculture,Linux,18096
+70735775,2026-02-21,os,agriculture,Chrome OS,2689
+70735776,2026-02-21,os,agriculture,(not set),1230
+70663511,2026-02-20,os,agriculture,Windows,614635
+70663512,2026-02-20,os,agriculture,Macintosh,374794
+70663513,2026-02-20,os,agriculture,iOS,98401
+70663514,2026-02-20,os,agriculture,Android,46548
+70663515,2026-02-20,os,agriculture,(other),17973
+70663516,2026-02-20,os,agriculture,Chrome OS,14365
+70663517,2026-02-20,os,agriculture,Linux,9711
+70663519,2026-02-20,os,agriculture,,1075
+70735777,2026-02-20,os,agriculture,(not set),1216
+70583344,2026-02-19,os,agriculture,Windows,625762
+70583345,2026-02-19,os,agriculture,Macintosh,376347
+70583346,2026-02-19,os,agriculture,iOS,85152
+70583347,2026-02-19,os,agriculture,Android,41731
+70583348,2026-02-19,os,agriculture,(other),16764
+70583349,2026-02-19,os,agriculture,Chrome OS,16809
+70583350,2026-02-19,os,agriculture,Linux,13552
+70583351,2026-02-19,os,agriculture,,1254
+70663518,2026-02-19,os,agriculture,(not set),1385
+70506927,2026-02-18,os,agriculture,Windows,598429
+70506928,2026-02-18,os,agriculture,Macintosh,407417
+70506929,2026-02-18,os,agriculture,iOS,86420
+70506930,2026-02-18,os,agriculture,Android,40720
+70506931,2026-02-18,os,agriculture,(other),17756
+70506932,2026-02-18,os,agriculture,Chrome OS,17085
+70506933,2026-02-18,os,agriculture,Linux,13662
+70506935,2026-02-18,os,agriculture,,1013
+70583352,2026-02-18,os,agriculture,(not set),1171
+70430633,2026-02-17,os,agriculture,Windows,604745
+70430634,2026-02-17,os,agriculture,Macintosh,408117
+70430635,2026-02-17,os,agriculture,iOS,85099
+70430636,2026-02-17,os,agriculture,Android,43002
+70430637,2026-02-17,os,agriculture,(other),20649
+70430638,2026-02-17,os,agriculture,Chrome OS,15783
+70430639,2026-02-17,os,agriculture,Linux,9574
+70430640,2026-02-17,os,agriculture,,1002
+70506934,2026-02-17,os,agriculture,(not set),1193
+70373018,2026-02-16,os,agriculture,Macintosh,419343
+70373019,2026-02-16,os,agriculture,Windows,360716
+70373020,2026-02-16,os,agriculture,iOS,80339
+70373021,2026-02-16,os,agriculture,Android,41458
+70373022,2026-02-16,os,agriculture,Linux,16169
+70373023,2026-02-16,os,agriculture,Chrome OS,5944
+70373024,2026-02-16,os,agriculture,(not set),1280
+70308284,2026-02-15,os,agriculture,Macintosh,400327
+70308285,2026-02-15,os,agriculture,Windows,361367
+70308286,2026-02-15,os,agriculture,iOS,83621
+70308287,2026-02-15,os,agriculture,Android,41298
+70308288,2026-02-15,os,agriculture,Linux,7417
+70308289,2026-02-15,os,agriculture,Chrome OS,2916
+70308290,2026-02-15,os,agriculture,(not set),1252
+70243507,2026-02-14,os,agriculture,Macintosh,391573
+70243508,2026-02-14,os,agriculture,Windows,277111
+70243509,2026-02-14,os,agriculture,iOS,81868
+70243510,2026-02-14,os,agriculture,Android,38412
+70243511,2026-02-14,os,agriculture,Linux,7206
+70243512,2026-02-14,os,agriculture,Chrome OS,2124
+70243514,2026-02-14,os,agriculture,(not set),1213
+70167742,2026-02-13,os,agriculture,Macintosh,394960
+70167743,2026-02-13,os,agriculture,Windows,284061
+70167744,2026-02-13,os,agriculture,iOS,90180
+70167745,2026-02-13,os,agriculture,Android,48899
+70167746,2026-02-13,os,agriculture,Chrome OS,11987
+70167747,2026-02-13,os,agriculture,Linux,9763
+70167748,2026-02-13,os,agriculture,(other),9041
+70167750,2026-02-13,os,agriculture,,1239
+70243513,2026-02-13,os,agriculture,(not set),1283
+70089941,2026-02-12,os,agriculture,Windows,558082
+70089942,2026-02-12,os,agriculture,Macintosh,397179
+70089943,2026-02-12,os,agriculture,iOS,86340
+70089944,2026-02-12,os,agriculture,Android,50838
+70089945,2026-02-12,os,agriculture,Chrome OS,18127
+70089946,2026-02-12,os,agriculture,(other),14702
+70089947,2026-02-12,os,agriculture,Linux,8897
+70089948,2026-02-12,os,agriculture,,1417
+70167749,2026-02-12,os,agriculture,(not set),1520
+70016037,2026-02-11,os,agriculture,Windows,468734
+70016038,2026-02-11,os,agriculture,Macintosh,387571
+70016039,2026-02-11,os,agriculture,iOS,80420
+70016040,2026-02-11,os,agriculture,Android,46862
+70016041,2026-02-11,os,agriculture,Chrome OS,18918
+70016042,2026-02-11,os,agriculture,Linux,15488
+70016043,2026-02-11,os,agriculture,(other),12903
+70016045,2026-02-11,os,agriculture,,1267
+70089949,2026-02-11,os,agriculture,(not set),1364
+69922540,2026-02-10,os,agriculture,Windows,567952
+69922541,2026-02-10,os,agriculture,Macintosh,284019
+69922542,2026-02-10,os,agriculture,iOS,85718
+69922543,2026-02-10,os,agriculture,Android,41924
+69922544,2026-02-10,os,agriculture,Chrome OS,18771
+69922545,2026-02-10,os,agriculture,Linux,13541
+69922546,2026-02-10,os,agriculture,(other),7759
+69922548,2026-02-10,os,agriculture,,1309
+70016044,2026-02-10,os,agriculture,(not set),1366
+69854865,2026-02-09,os,agriculture,Windows,607289
+69854866,2026-02-09,os,agriculture,Macintosh,219123
+69854867,2026-02-09,os,agriculture,iOS,77414
+69854868,2026-02-09,os,agriculture,Android,41569
+69854869,2026-02-09,os,agriculture,Chrome OS,16929
+69854870,2026-02-09,os,agriculture,Linux,9545
+69854871,2026-02-09,os,agriculture,(other),9115
+69854872,2026-02-09,os,agriculture,,1258
+69922547,2026-02-09,os,agriculture,(not set),1312
+69786951,2026-02-08,os,agriculture,Windows,461186
+69786952,2026-02-08,os,agriculture,Macintosh,150335
+69786953,2026-02-08,os,agriculture,iOS,70985
+69786954,2026-02-08,os,agriculture,Android,35840
+69786955,2026-02-08,os,agriculture,Linux,6534
+69786956,2026-02-08,os,agriculture,Chrome OS,3305
+69786957,2026-02-08,os,agriculture,(not set),1032
+69726984,2026-02-07,os,agriculture,Windows,614012
+69726985,2026-02-07,os,agriculture,Macintosh,163631
+69726986,2026-02-07,os,agriculture,iOS,74634
+69726987,2026-02-07,os,agriculture,Android,36207
+69726988,2026-02-07,os,agriculture,Linux,7869
+69726989,2026-02-07,os,agriculture,Chrome OS,2452
+69726990,2026-02-07,os,agriculture,(not set),1082
+69640172,2026-02-06,os,agriculture,Windows,700052
+69640173,2026-02-06,os,agriculture,Macintosh,208332
+69640174,2026-02-06,os,agriculture,iOS,76349
+69640175,2026-02-06,os,agriculture,Android,38892
+69640176,2026-02-06,os,agriculture,Chrome OS,15658
+69640177,2026-02-06,os,agriculture,Linux,13904
+69640178,2026-02-06,os,agriculture,(other),11031
+69640180,2026-02-06,os,agriculture,,823
+69726991,2026-02-06,os,agriculture,(not set),900
+69583126,2026-02-05,os,agriculture,Windows,956113
+69583127,2026-02-05,os,agriculture,Macintosh,152103
+69583128,2026-02-05,os,agriculture,iOS,79559
+69583129,2026-02-05,os,agriculture,Android,39979
+69583130,2026-02-05,os,agriculture,(other),20277
+69583131,2026-02-05,os,agriculture,Chrome OS,18282
+69583132,2026-02-05,os,agriculture,Linux,12552
+69583133,2026-02-05,os,agriculture,,947
+69640179,2026-02-05,os,agriculture,(not set),1129
+69499175,2026-02-04,os,agriculture,Windows,843726
+69499176,2026-02-04,os,agriculture,Macintosh,110930
+69499177,2026-02-04,os,agriculture,iOS,83877
+69499178,2026-02-04,os,agriculture,Android,41637
+69499179,2026-02-04,os,agriculture,Chrome OS,17420
+69499180,2026-02-04,os,agriculture,(other),13192
+69499181,2026-02-04,os,agriculture,Linux,11981
+69499182,2026-02-04,os,agriculture,,1066
+69549731,2026-02-04,os,agriculture,(not set),1175
+69422214,2026-02-03,os,agriculture,Windows,944087
+69422215,2026-02-03,os,agriculture,Macintosh,175975
+69422216,2026-02-03,os,agriculture,iOS,81302
+69422217,2026-02-03,os,agriculture,Android,41458
+69422218,2026-02-03,os,agriculture,Chrome OS,17518
+69422219,2026-02-03,os,agriculture,Linux,12676
+69422220,2026-02-03,os,agriculture,(not set),1309
+69338368,2026-02-02,os,agriculture,Windows,1049647
+69338369,2026-02-02,os,agriculture,Macintosh,290316
+69338370,2026-02-02,os,agriculture,iOS,85356
+69338371,2026-02-02,os,agriculture,Android,43011
+69338372,2026-02-02,os,agriculture,Chrome OS,16449
+69338373,2026-02-02,os,agriculture,Linux,12646
+69338374,2026-02-02,os,agriculture,(not set),1244
+69266770,2026-02-01,os,agriculture,Windows,929970
+69266771,2026-02-01,os,agriculture,Macintosh,306702
+69266772,2026-02-01,os,agriculture,iOS,82530
+69266773,2026-02-01,os,agriculture,Android,41291
+69266774,2026-02-01,os,agriculture,Linux,22469
+69266775,2026-02-01,os,agriculture,Chrome OS,3547
+69266776,2026-02-01,os,agriculture,(not set),1255
+69198308,2026-01-31,os,agriculture,Windows,771434
+69198309,2026-01-31,os,agriculture,Macintosh,287181
+69198310,2026-01-31,os,agriculture,iOS,76205
+69198311,2026-01-31,os,agriculture,Android,37056
+69198312,2026-01-31,os,agriculture,Linux,9117
+69198313,2026-01-31,os,agriculture,Chrome OS,2579
+69198314,2026-01-31,os,agriculture,(not set),1198
+69118808,2026-01-30,os,agriculture,Windows,958699
+69118809,2026-01-30,os,agriculture,Macintosh,315820
+69118810,2026-01-30,os,agriculture,iOS,78987
+69118811,2026-01-30,os,agriculture,Android,42087
+69118812,2026-01-30,os,agriculture,Chrome OS,12851
+69118813,2026-01-30,os,agriculture,Linux,10500
+69118814,2026-01-30,os,agriculture,(not set),1394
+69046634,2026-01-29,os,agriculture,Windows,924556
+69046635,2026-01-29,os,agriculture,Macintosh,298836
+69046636,2026-01-29,os,agriculture,iOS,76925
+69046637,2026-01-29,os,agriculture,Android,39251
+69046638,2026-01-29,os,agriculture,Chrome OS,15266
+69046639,2026-01-29,os,agriculture,Linux,14515
+69046640,2026-01-29,os,agriculture,(not set),1374
+68974966,2026-01-28,os,agriculture,Windows,914783
+68974967,2026-01-28,os,agriculture,Macintosh,195133
+68974968,2026-01-28,os,agriculture,iOS,75049
+68974969,2026-01-28,os,agriculture,Android,36382
+68974970,2026-01-28,os,agriculture,Linux,26021
+68974971,2026-01-28,os,agriculture,(other),16362
+68974972,2026-01-28,os,agriculture,Chrome OS,14324
+68974974,2026-01-28,os,agriculture,,980
+69046641,2026-01-28,os,agriculture,(not set),1150
+68900135,2026-01-27,os,agriculture,Windows,792659
+68900136,2026-01-27,os,agriculture,Macintosh,100487
+68900137,2026-01-27,os,agriculture,iOS,74418
+68900138,2026-01-27,os,agriculture,Android,38432
+68900139,2026-01-27,os,agriculture,(other),15339
+68900140,2026-01-27,os,agriculture,Chrome OS,12495
+68900141,2026-01-27,os,agriculture,Linux,10130
+68900142,2026-01-27,os,agriculture,,904
+68974973,2026-01-27,os,agriculture,(not set),1030
+68835946,2026-01-26,os,agriculture,Windows,849111
+68835947,2026-01-26,os,agriculture,Macintosh,93445
+68835948,2026-01-26,os,agriculture,iOS,73329
+68835949,2026-01-26,os,agriculture,Android,36410
+68835950,2026-01-26,os,agriculture,Linux,22040
+68835951,2026-01-26,os,agriculture,(other),15408
+68835952,2026-01-26,os,agriculture,Chrome OS,9352
+68835953,2026-01-26,os,agriculture,,588
+68900143,2026-01-26,os,agriculture,(not set),726
+68777009,2026-01-25,os,agriculture,Windows,616157
+68777010,2026-01-25,os,agriculture,Macintosh,95006
+68777011,2026-01-25,os,agriculture,iOS,70943
+68777012,2026-01-25,os,agriculture,Linux,54972
+68777013,2026-01-25,os,agriculture,Android,34578
+68777014,2026-01-25,os,agriculture,Chrome OS,2928
+68777015,2026-01-25,os,agriculture,(not set),1391
+68777016,2026-01-25,os,agriculture,BlackBerry,115
+68710053,2026-01-24,os,agriculture,Windows,614340
+68710054,2026-01-24,os,agriculture,Macintosh,95218
+68710055,2026-01-24,os,agriculture,iOS,74775
+68710056,2026-01-24,os,agriculture,Android,33158
+68710057,2026-01-24,os,agriculture,Linux,20886
+68710058,2026-01-24,os,agriculture,Chrome OS,2315
+68710059,2026-01-24,os,agriculture,(not set),1136
+68644480,2026-01-23,os,agriculture,Windows,729740
+68644481,2026-01-23,os,agriculture,Macintosh,113063
+68644482,2026-01-23,os,agriculture,iOS,71261
+68644483,2026-01-23,os,agriculture,Android,36108
+68644484,2026-01-23,os,agriculture,Linux,12998
+68644485,2026-01-23,os,agriculture,Chrome OS,12623
+68644486,2026-01-23,os,agriculture,(not set),1011
+68587049,2026-01-22,os,agriculture,Windows,748024
+68587050,2026-01-22,os,agriculture,Macintosh,126627
+68587051,2026-01-22,os,agriculture,iOS,75918
+68587052,2026-01-22,os,agriculture,Android,38080
+68587053,2026-01-22,os,agriculture,Chrome OS,17714
+68587054,2026-01-22,os,agriculture,Linux,10503
+68587055,2026-01-22,os,agriculture,(not set),1120
+68511366,2026-01-21,os,agriculture,Windows,809108
+68511367,2026-01-21,os,agriculture,Macintosh,108009
+68511368,2026-01-21,os,agriculture,iOS,78344
+68511369,2026-01-21,os,agriculture,Android,41843
+68511370,2026-01-21,os,agriculture,Chrome OS,17030
+68511371,2026-01-21,os,agriculture,Linux,9954
+68511372,2026-01-21,os,agriculture,(not set),979
+68432402,2026-01-20,os,agriculture,Windows,806260
+68432403,2026-01-20,os,agriculture,Macintosh,126800
+68432404,2026-01-20,os,agriculture,iOS,81670
+68432405,2026-01-20,os,agriculture,Android,49687
+68432406,2026-01-20,os,agriculture,Chrome OS,16443
+68432407,2026-01-20,os,agriculture,Linux,10505
+68432408,2026-01-20,os,agriculture,(not set),1202
+68365049,2026-01-19,os,agriculture,Windows,786338
+68365050,2026-01-19,os,agriculture,Macintosh,129236
+68365051,2026-01-19,os,agriculture,iOS,89903
+68365052,2026-01-19,os,agriculture,Android,47430
+68365053,2026-01-19,os,agriculture,Linux,9985
+68365054,2026-01-19,os,agriculture,Chrome OS,4421
+68365055,2026-01-19,os,agriculture,(not set),1041
+68302519,2026-01-18,os,agriculture,Windows,668581
+68302520,2026-01-18,os,agriculture,Macintosh,126131
+68302521,2026-01-18,os,agriculture,iOS,88542
+68302522,2026-01-18,os,agriculture,Android,43172
+68302523,2026-01-18,os,agriculture,Linux,10909
+68302524,2026-01-18,os,agriculture,Chrome OS,2406
+68302525,2026-01-18,os,agriculture,(not set),1210
+68241390,2026-01-17,os,agriculture,Windows,755704
+68241391,2026-01-17,os,agriculture,Macintosh,131418
+68241392,2026-01-17,os,agriculture,iOS,81477
+68241393,2026-01-17,os,agriculture,Android,42419
+68241394,2026-01-17,os,agriculture,Linux,9863
+68241395,2026-01-17,os,agriculture,(other),7322
+68241396,2026-01-17,os,agriculture,Chrome OS,2130
+68241397,2026-01-17,os,agriculture,,888
+68302526,2026-01-17,os,agriculture,(not set),1005
+68180055,2026-01-16,os,agriculture,Windows,830423
+68180056,2026-01-16,os,agriculture,Macintosh,154064
+68180057,2026-01-16,os,agriculture,iOS,80163
+68180058,2026-01-16,os,agriculture,Android,41392
+68180059,2026-01-16,os,agriculture,Chrome OS,14039
+68180060,2026-01-16,os,agriculture,Linux,11197
+68180061,2026-01-16,os,agriculture,(not set),935
+68092910,2026-01-15,os,agriculture,Windows,860512
+68092911,2026-01-15,os,agriculture,Macintosh,166755
+68092912,2026-01-15,os,agriculture,iOS,89090
+68092913,2026-01-15,os,agriculture,Android,46508
+68092914,2026-01-15,os,agriculture,Chrome OS,16901
+68092915,2026-01-15,os,agriculture,Linux,11277
+68092917,2026-01-15,os,agriculture,(not set),1255
+68030566,2026-01-14,os,agriculture,Windows,806214
+68030567,2026-01-14,os,agriculture,Macintosh,173615
+68030568,2026-01-14,os,agriculture,iOS,87884
+68030569,2026-01-14,os,agriculture,Android,42234
+68030570,2026-01-14,os,agriculture,Chrome OS,17855
+68030571,2026-01-14,os,agriculture,(other),13606
+68030572,2026-01-14,os,agriculture,Linux,10776
+68030574,2026-01-14,os,agriculture,,1061
+68092916,2026-01-14,os,agriculture,(not set),1329
+67964951,2026-01-13,os,agriculture,Windows,797324
+67964952,2026-01-13,os,agriculture,Macintosh,172858
+67964953,2026-01-13,os,agriculture,iOS,88053
+67964954,2026-01-13,os,agriculture,Android,45474
+67964955,2026-01-13,os,agriculture,(other),17762
+67964956,2026-01-13,os,agriculture,Chrome OS,18121
+67964957,2026-01-13,os,agriculture,Linux,14992
+67964958,2026-01-13,os,agriculture,,936
+68030573,2026-01-13,os,agriculture,(not set),1215
+67890697,2026-01-12,os,agriculture,Windows,771921
+67890698,2026-01-12,os,agriculture,Macintosh,124331
+67890699,2026-01-12,os,agriculture,iOS,90421
+67890700,2026-01-12,os,agriculture,Android,48146
+67890701,2026-01-12,os,agriculture,Chrome OS,17718
+67890702,2026-01-12,os,agriculture,Linux,11720
+67890703,2026-01-12,os,agriculture,(not set),1481
+67839983,2026-01-11,os,agriculture,Windows,638755
+67839984,2026-01-11,os,agriculture,Macintosh,163917
+67839985,2026-01-11,os,agriculture,iOS,84284
+67839986,2026-01-11,os,agriculture,Android,42348
+67839987,2026-01-11,os,agriculture,Linux,10735
+67839988,2026-01-11,os,agriculture,Chrome OS,3326
+67839989,2026-01-11,os,agriculture,(not set),1366
+67776498,2026-01-10,os,agriculture,Windows,629662
+67776499,2026-01-10,os,agriculture,Macintosh,140457
+67776500,2026-01-10,os,agriculture,iOS,93745
+67776501,2026-01-10,os,agriculture,Android,45703
+67776502,2026-01-10,os,agriculture,Linux,9634
+67776503,2026-01-10,os,agriculture,Chrome OS,2304
+67776504,2026-01-10,os,agriculture,(not set),1132
+67729714,2026-01-09,os,agriculture,Windows,722175
+67729715,2026-01-09,os,agriculture,Macintosh,140899
+67729716,2026-01-09,os,agriculture,iOS,107298
+67729717,2026-01-09,os,agriculture,Android,54022
+67729718,2026-01-09,os,agriculture,Chrome OS,15925
+67729719,2026-01-09,os,agriculture,Linux,10754
+67729721,2026-01-09,os,agriculture,(not set),1253
+67642499,2026-01-08,os,agriculture,Windows,708840
+67642500,2026-01-08,os,agriculture,Macintosh,213219
+67642501,2026-01-08,os,agriculture,iOS,108439
+67642502,2026-01-08,os,agriculture,Android,53508
+67642503,2026-01-08,os,agriculture,Chrome OS,17891
+67642504,2026-01-08,os,agriculture,(other),14252
+67642505,2026-01-08,os,agriculture,Linux,11770
+67642506,2026-01-08,os,agriculture,,1127
+67729720,2026-01-08,os,agriculture,(not set),1318
+67577887,2026-01-07,os,agriculture,Windows,715812
+67577888,2026-01-07,os,agriculture,Macintosh,177857
+67577889,2026-01-07,os,agriculture,iOS,100581
+67577890,2026-01-07,os,agriculture,Android,49256
+67577891,2026-01-07,os,agriculture,Linux,18210
+67577892,2026-01-07,os,agriculture,Chrome OS,14599
+67577893,2026-01-07,os,agriculture,(not set),1340
+67509298,2026-01-06,os,agriculture,Windows,860035
+67509299,2026-01-06,os,agriculture,iOS,88797
+67509300,2026-01-06,os,agriculture,Macintosh,82927
+67509301,2026-01-06,os,agriculture,Android,47688
+67509302,2026-01-06,os,agriculture,Chrome OS,11793
+67509303,2026-01-06,os,agriculture,Linux,10314
+67509304,2026-01-06,os,agriculture,(not set),1451
+67440206,2026-01-05,os,agriculture,Windows,866136
+67440207,2026-01-05,os,agriculture,Macintosh,88098
+67440208,2026-01-05,os,agriculture,iOS,84029
+67440209,2026-01-05,os,agriculture,Android,43230
+67440210,2026-01-05,os,agriculture,Linux,9124
+67440211,2026-01-05,os,agriculture,Chrome OS,7735
+67440212,2026-01-05,os,agriculture,(not set),1488
+67383666,2026-01-04,os,agriculture,Windows,903149
+67383667,2026-01-04,os,agriculture,iOS,81586
+67383668,2026-01-04,os,agriculture,Macintosh,75377
+67383669,2026-01-04,os,agriculture,Android,40620
+67383670,2026-01-04,os,agriculture,Linux,10519
+67383671,2026-01-04,os,agriculture,Chrome OS,2248
+67383672,2026-01-04,os,agriculture,(not set),1262
+67324712,2026-01-03,os,agriculture,Windows,858770
+67324713,2026-01-03,os,agriculture,iOS,78893
+67324714,2026-01-03,os,agriculture,Macintosh,67095
+67324715,2026-01-03,os,agriculture,Android,39606
+67324716,2026-01-03,os,agriculture,Linux,8124
+67324717,2026-01-03,os,agriculture,Chrome OS,1765
+67324718,2026-01-03,os,agriculture,(not set),1116
+67271027,2026-01-02,os,agriculture,Windows,695027
+67271028,2026-01-02,os,agriculture,iOS,93420
+67271029,2026-01-02,os,agriculture,Macintosh,64933
+67271030,2026-01-02,os,agriculture,Android,48396
+67271031,2026-01-02,os,agriculture,Linux,7944
+67271032,2026-01-02,os,agriculture,Chrome OS,2084
+67271033,2026-01-02,os,agriculture,(not set),1042
+67151236,2026-01-01,os,agriculture,Windows,728267
+67151240,2026-01-01,os,agriculture,iOS,100838
+67151242,2026-01-01,os,agriculture,Macintosh,57454
+67151243,2026-01-01,os,agriculture,Android,50888
+67151244,2026-01-01,os,agriculture,(other),20213
+67151245,2026-01-01,os,agriculture,Linux,11083
+67151248,2026-01-01,os,agriculture,Chrome OS,1758
+67151250,2026-01-01,os,agriculture,,245
+67241981,2026-01-01,os,agriculture,(not set),345
+67151237,2025-12-31,os,agriculture,Windows,666129
+67151238,2025-12-31,os,agriculture,Macintosh,183882
+67151239,2025-12-31,os,agriculture,iOS,96891
+67151241,2025-12-31,os,agriculture,Android,57200
+67151246,2025-12-31,os,agriculture,Linux,9375
+67151247,2025-12-31,os,agriculture,Chrome OS,1680
+67151249,2025-12-31,os,agriculture,(not set),356
+67082960,2025-12-30,os,agriculture,Windows,435196
+67082961,2025-12-30,os,agriculture,iOS,91284
+67082962,2025-12-30,os,agriculture,Macintosh,81164
+67082963,2025-12-30,os,agriculture,Android,45004
+67082964,2025-12-30,os,agriculture,Linux,11150
+67082965,2025-12-30,os,agriculture,Chrome OS,1911
+67082966,2025-12-30,os,agriculture,(not set),1228
+67015263,2025-12-29,os,agriculture,Windows,378889
+67015264,2025-12-29,os,agriculture,Macintosh,188032
+67015265,2025-12-29,os,agriculture,iOS,87062
+67015266,2025-12-29,os,agriculture,Android,43134
+67015267,2025-12-29,os,agriculture,Linux,10034
+67015268,2025-12-29,os,agriculture,Chrome OS,1994
+67015269,2025-12-29,os,agriculture,(not set),964
+66960073,2025-12-28,os,agriculture,Windows,284696
+66960074,2025-12-28,os,agriculture,Macintosh,215607
+66960075,2025-12-28,os,agriculture,iOS,83740
+66960076,2025-12-28,os,agriculture,Android,41933
+66960077,2025-12-28,os,agriculture,Linux,10223
+66960078,2025-12-28,os,agriculture,Chrome OS,1452
+66960079,2025-12-28,os,agriculture,(not set),961
+66894739,2025-12-27,os,agriculture,Windows,273538
+66894740,2025-12-27,os,agriculture,Macintosh,235092
+66894741,2025-12-27,os,agriculture,iOS,77712
+66894742,2025-12-27,os,agriculture,Android,37778
+66894743,2025-12-27,os,agriculture,Linux,10479
+66894744,2025-12-27,os,agriculture,Chrome OS,1306
+66894745,2025-12-27,os,agriculture,(not set),1028
+66838021,2025-12-26,os,agriculture,Macintosh,257144
+66838022,2025-12-26,os,agriculture,Windows,266084
+66838023,2025-12-26,os,agriculture,iOS,70420
+66838024,2025-12-26,os,agriculture,Android,35206
+66838025,2025-12-26,os,agriculture,Linux,19965
+66838026,2025-12-26,os,agriculture,(other),3507
+66838027,2025-12-26,os,agriculture,Chrome OS,1256
+66838029,2025-12-26,os,agriculture,,927
+66894746,2025-12-26,os,agriculture,(not set),1001
+66778152,2025-12-25,os,agriculture,Windows,343080
+66778153,2025-12-25,os,agriculture,Macintosh,207113
+66778154,2025-12-25,os,agriculture,iOS,60105
+66778155,2025-12-25,os,agriculture,Android,29937
+66778156,2025-12-25,os,agriculture,Linux,23264
+66778157,2025-12-25,os,agriculture,(other),3897
+66778158,2025-12-25,os,agriculture,,1095
+66778160,2025-12-25,os,agriculture,Chrome OS,773
+66778161,2025-12-25,os,agriculture,BlackBerry,125
+66838028,2025-12-25,os,agriculture,(not set),1152
+66721135,2025-12-24,os,agriculture,Windows,273049
+66721136,2025-12-24,os,agriculture,Macintosh,216778
+66721137,2025-12-24,os,agriculture,iOS,56415
+66721138,2025-12-24,os,agriculture,Android,28397
+66721139,2025-12-24,os,agriculture,Linux,10189
+66721140,2025-12-24,os,agriculture,(other),1794
+66721141,2025-12-24,os,agriculture,Chrome OS,933
+66721142,2025-12-24,os,agriculture,,821
+66778159,2025-12-24,os,agriculture,(not set),835
+66650855,2025-12-23,os,agriculture,Windows,334175
+66650856,2025-12-23,os,agriculture,Macintosh,75739
+66650857,2025-12-23,os,agriculture,iOS,62542
+66650858,2025-12-23,os,agriculture,Android,32465
+66650859,2025-12-23,os,agriculture,Linux,10689
+66650860,2025-12-23,os,agriculture,Chrome OS,1982
+66650862,2025-12-23,os,agriculture,(not set),1003
+66588209,2025-12-22,os,agriculture,Windows,367908
+66588210,2025-12-22,os,agriculture,iOS,64281
+66588211,2025-12-22,os,agriculture,Macintosh,48143
+66588212,2025-12-22,os,agriculture,Android,34624
+66588213,2025-12-22,os,agriculture,Linux,9713
+66588214,2025-12-22,os,agriculture,(other),5427
+66588215,2025-12-22,os,agriculture,Chrome OS,3357
+66588216,2025-12-22,os,agriculture,,1012
+66650861,2025-12-22,os,agriculture,(not set),1056
+66536343,2025-12-21,os,agriculture,Windows,200472
+66536344,2025-12-21,os,agriculture,iOS,63357
+66536345,2025-12-21,os,agriculture,Macintosh,38246
+66536346,2025-12-21,os,agriculture,Android,33887
+66536347,2025-12-21,os,agriculture,Linux,9210
+66536348,2025-12-21,os,agriculture,Chrome OS,1622
+66536350,2025-12-21,os,agriculture,(not set),960
+66473992,2025-12-20,os,agriculture,Windows,231610
+66473993,2025-12-20,os,agriculture,iOS,61401
+66473994,2025-12-20,os,agriculture,Macintosh,43255
+66473995,2025-12-20,os,agriculture,Android,34877
+66473996,2025-12-20,os,agriculture,Linux,9723
+66473997,2025-12-20,os,agriculture,(other),1748
+66473998,2025-12-20,os,agriculture,Chrome OS,1335
+66473999,2025-12-20,os,agriculture,,1003
+66536349,2025-12-20,os,agriculture,(not set),1016
+66396361,2025-12-19,os,agriculture,Windows,325386
+66396362,2025-12-19,os,agriculture,iOS,72369
+66396363,2025-12-19,os,agriculture,Android,51266
+66396364,2025-12-19,os,agriculture,Macintosh,44192
+66396365,2025-12-19,os,agriculture,Linux,10175
+66396366,2025-12-19,os,agriculture,Chrome OS,6151
+66396368,2025-12-19,os,agriculture,(not set),1093
+66324027,2025-12-18,os,agriculture,Windows,348368
+66324028,2025-12-18,os,agriculture,iOS,70689
+66324029,2025-12-18,os,agriculture,Macintosh,51637
+66324030,2025-12-18,os,agriculture,Android,38956
+66324031,2025-12-18,os,agriculture,Linux,11377
+66324032,2025-12-18,os,agriculture,Chrome OS,10439
+66324033,2025-12-18,os,agriculture,(other),6037
+66324035,2025-12-18,os,agriculture,,1427
+66396367,2025-12-18,os,agriculture,(not set),1470
+66262268,2025-12-17,os,agriculture,Windows,358628
+66262269,2025-12-17,os,agriculture,iOS,72674
+66262270,2025-12-17,os,agriculture,Macintosh,55797
+66262271,2025-12-17,os,agriculture,Android,36989
+66262272,2025-12-17,os,agriculture,Chrome OS,12413
+66262273,2025-12-17,os,agriculture,Linux,11185
+66262274,2025-12-17,os,agriculture,(other),4895
+66262275,2025-12-17,os,agriculture,,1408
+66324034,2025-12-17,os,agriculture,(not set),1430
+66194240,2025-12-16,os,agriculture,Windows,408466
+66194241,2025-12-16,os,agriculture,iOS,78161
+66194242,2025-12-16,os,agriculture,Macintosh,53980
+66194243,2025-12-16,os,agriculture,Android,41356
+66194244,2025-12-16,os,agriculture,Chrome OS,13612
+66194245,2025-12-16,os,agriculture,Linux,11375
+66194246,2025-12-16,os,agriculture,(not set),1607
+66122297,2025-12-15,os,agriculture,Windows,376268
+66122298,2025-12-15,os,agriculture,iOS,76046
+66122299,2025-12-15,os,agriculture,Macintosh,76447
+66122300,2025-12-15,os,agriculture,Android,44827
+66122301,2025-12-15,os,agriculture,Chrome OS,14245
+66122302,2025-12-15,os,agriculture,Linux,12070
+66122303,2025-12-15,os,agriculture,(other),6283
+66122305,2025-12-15,os,agriculture,,1428
+66194247,2025-12-15,os,agriculture,(not set),1465
+66078106,2025-12-14,os,agriculture,Windows,202462
+66078107,2025-12-14,os,agriculture,iOS,66562
+66078108,2025-12-14,os,agriculture,Macintosh,66628
+66078109,2025-12-14,os,agriculture,Android,38063
+66078110,2025-12-14,os,agriculture,Linux,11968
+66078111,2025-12-14,os,agriculture,Chrome OS,3203
+66078112,2025-12-14,os,agriculture,(other),2254
+66078113,2025-12-14,os,agriculture,,1450
+66122304,2025-12-14,os,agriculture,(not set),1475
+65999601,2025-12-13,os,agriculture,Windows,235101
+65999602,2025-12-13,os,agriculture,Macintosh,70142
+65999603,2025-12-13,os,agriculture,iOS,64276
+65999604,2025-12-13,os,agriculture,Android,38435
+65999605,2025-12-13,os,agriculture,Linux,10741
+65999606,2025-12-13,os,agriculture,(other),2312
+65999607,2025-12-13,os,agriculture,Chrome OS,2183
+65999609,2025-12-13,os,agriculture,,1364
+66078114,2025-12-13,os,agriculture,(not set),1382
+65932335,2025-12-12,os,agriculture,Windows,332731
+65932336,2025-12-12,os,agriculture,Macintosh,82626
+65932337,2025-12-12,os,agriculture,iOS,73022
+65932338,2025-12-12,os,agriculture,Android,48538
+65932339,2025-12-12,os,agriculture,Chrome OS,13094
+65932340,2025-12-12,os,agriculture,Linux,12073
+65932341,2025-12-12,os,agriculture,(other),6446
+65932343,2025-12-12,os,agriculture,,1575
+65999608,2025-12-12,os,agriculture,(not set),1603
+65862602,2025-12-11,os,agriculture,Windows,432681
+65862603,2025-12-11,os,agriculture,iOS,85853
+65862604,2025-12-11,os,agriculture,Macintosh,81009
+65862605,2025-12-11,os,agriculture,Android,48560
+65862606,2025-12-11,os,agriculture,Chrome OS,16921
+65862607,2025-12-11,os,agriculture,(other),11949
+65862608,2025-12-11,os,agriculture,Linux,11558
+65862609,2025-12-11,os,agriculture,,1672
+65932342,2025-12-11,os,agriculture,(not set),1735
+65783484,2025-12-10,os,agriculture,Windows,558089
+65783485,2025-12-10,os,agriculture,iOS,90295
+65783486,2025-12-10,os,agriculture,Macintosh,87340
+65783487,2025-12-10,os,agriculture,Android,49875
+65783488,2025-12-10,os,agriculture,(other),20822
+65783489,2025-12-10,os,agriculture,Chrome OS,16788
+65783490,2025-12-10,os,agriculture,Linux,15330
+65783492,2025-12-10,os,agriculture,,1352
+65862610,2025-12-10,os,agriculture,(not set),1512
+65728478,2025-12-09,os,agriculture,Windows,572654
+65728479,2025-12-09,os,agriculture,iOS,89104
+65728480,2025-12-09,os,agriculture,Macintosh,79811
+65728481,2025-12-09,os,agriculture,Android,44074
+65728482,2025-12-09,os,agriculture,(other),20671
+65728483,2025-12-09,os,agriculture,Chrome OS,18162
+65728484,2025-12-09,os,agriculture,Linux,12956
+65728486,2025-12-09,os,agriculture,,1317
+65783491,2025-12-09,os,agriculture,(not set),1499
+65656869,2025-12-08,os,agriculture,Windows,532160
+65656870,2025-12-08,os,agriculture,iOS,86812
+65656871,2025-12-08,os,agriculture,Macintosh,82850
+65656872,2025-12-08,os,agriculture,Android,39865
+65656873,2025-12-08,os,agriculture,(other),18115
+65656874,2025-12-08,os,agriculture,Chrome OS,15841
+65656875,2025-12-08,os,agriculture,Linux,10318
+65656876,2025-12-08,os,agriculture,,1361
+65728485,2025-12-08,os,agriculture,(not set),1519
+65598423,2025-12-07,os,agriculture,Windows,384727
+65598424,2025-12-07,os,agriculture,Macintosh,65864
+65598425,2025-12-07,os,agriculture,iOS,65305
+65598426,2025-12-07,os,agriculture,Android,34493
+65598427,2025-12-07,os,agriculture,Linux,9923
+65598428,2025-12-07,os,agriculture,Chrome OS,3800
+65598429,2025-12-07,os,agriculture,(not set),1336
+65539654,2025-12-06,os,agriculture,Windows,354392
+65539655,2025-12-06,os,agriculture,iOS,66850
+65539656,2025-12-06,os,agriculture,Macintosh,58774
+65539657,2025-12-06,os,agriculture,Android,33953
+65539658,2025-12-06,os,agriculture,Linux,11651
+65539659,2025-12-06,os,agriculture,Chrome OS,2499
+65539660,2025-12-06,os,agriculture,(not set),1138
+65474087,2025-12-05,os,agriculture,Windows,462751
+65474088,2025-12-05,os,agriculture,Macintosh,72305
+65474089,2025-12-05,os,agriculture,iOS,67938
+65474090,2025-12-05,os,agriculture,Android,35294
+65474091,2025-12-05,os,agriculture,Chrome OS,14707
+65474092,2025-12-05,os,agriculture,Linux,10766
+65474094,2025-12-05,os,agriculture,(not set),1235
+65399884,2025-12-04,os,agriculture,Windows,452297
+65399885,2025-12-04,os,agriculture,Macintosh,78609
+65399886,2025-12-04,os,agriculture,iOS,67509
+65399887,2025-12-04,os,agriculture,Android,34750
+65399888,2025-12-04,os,agriculture,Chrome OS,17478
+65399889,2025-12-04,os,agriculture,Linux,13452
+65399890,2025-12-04,os,agriculture,(other),10456
+65399891,2025-12-04,os,agriculture,,1246
+65474093,2025-12-04,os,agriculture,(not set),1305
+65328735,2025-12-03,os,agriculture,Windows,495748
+65328736,2025-12-03,os,agriculture,Macintosh,78637
+65328737,2025-12-03,os,agriculture,iOS,71492
+65328738,2025-12-03,os,agriculture,Android,39933
+65328739,2025-12-03,os,agriculture,Chrome OS,17029
+65328740,2025-12-03,os,agriculture,Linux,13278
+65328741,2025-12-03,os,agriculture,(other),11803
+65328742,2025-12-03,os,agriculture,,1155
+65399892,2025-12-03,os,agriculture,(not set),1219
+65258310,2025-12-02,os,agriculture,Windows,484512
+65258311,2025-12-02,os,agriculture,Macintosh,75106
+65258312,2025-12-02,os,agriculture,iOS,74135
+65258313,2025-12-02,os,agriculture,Android,38602
+65258314,2025-12-02,os,agriculture,Chrome OS,15630
+65258315,2025-12-02,os,agriculture,Linux,11328
+65258317,2025-12-02,os,agriculture,(not set),1265
+65187021,2025-12-01,os,agriculture,Windows,511163
+65187022,2025-12-01,os,agriculture,Macintosh,86548
+65187023,2025-12-01,os,agriculture,iOS,72877
+65187024,2025-12-01,os,agriculture,Android,37165
+65187025,2025-12-01,os,agriculture,(other),13161
+65187026,2025-12-01,os,agriculture,Chrome OS,14050
+65187027,2025-12-01,os,agriculture,Linux,12482
+65187029,2025-12-01,os,agriculture,,1217
+65258316,2025-12-01,os,agriculture,(not set),1318
+65133375,2025-11-30,os,agriculture,Windows,386187
+65133376,2025-11-30,os,agriculture,Macintosh,72478
+65133377,2025-11-30,os,agriculture,iOS,70857
+65133378,2025-11-30,os,agriculture,Android,34034
+65133379,2025-11-30,os,agriculture,Linux,11104
+65133380,2025-11-30,os,agriculture,(other),7564
+65133381,2025-11-30,os,agriculture,Chrome OS,3327
+65133382,2025-11-30,os,agriculture,,1459
+65187028,2025-11-30,os,agriculture,(not set),1488
+65082138,2025-11-29,os,agriculture,Windows,380141
+65082139,2025-11-29,os,agriculture,iOS,74806
+65082140,2025-11-29,os,agriculture,Macintosh,59249
+65082141,2025-11-29,os,agriculture,Android,33930
+65082142,2025-11-29,os,agriculture,Linux,10020
+65082143,2025-11-29,os,agriculture,Chrome OS,1996
+65082144,2025-11-29,os,agriculture,(not set),1233
+65023670,2025-11-28,os,agriculture,Windows,384025
+65023671,2025-11-28,os,agriculture,iOS,78455
+65023672,2025-11-28,os,agriculture,Macintosh,62369
+65023673,2025-11-28,os,agriculture,Android,34625
+65023674,2025-11-28,os,agriculture,Linux,11298
+65023675,2025-11-28,os,agriculture,Chrome OS,1982
+65023676,2025-11-28,os,agriculture,(not set),1164
+64962824,2025-11-27,os,agriculture,Windows,290914
+64962825,2025-11-27,os,agriculture,iOS,111671
+64962826,2025-11-27,os,agriculture,Macintosh,57999
+64962827,2025-11-27,os,agriculture,Android,52973
+64962828,2025-11-27,os,agriculture,Linux,11191
+64962829,2025-11-27,os,agriculture,Chrome OS,1712
+64962831,2025-11-27,os,agriculture,(not set),1250
+64962832,2025-11-27,os,agriculture,Fuchsia,92
+64896699,2025-11-26,os,agriculture,Windows,341889
+64896700,2025-11-26,os,agriculture,iOS,91249
+64896701,2025-11-26,os,agriculture,Macintosh,68108
+64896702,2025-11-26,os,agriculture,Android,42755
+64896703,2025-11-26,os,agriculture,Linux,25423
+64896704,2025-11-26,os,agriculture,(other),9122
+64896705,2025-11-26,os,agriculture,Chrome OS,3266
+64896706,2025-11-26,os,agriculture,,1457
+64962830,2025-11-26,os,agriculture,(not set),1566
+64830240,2025-11-25,os,agriculture,Windows,354915
+64830241,2025-11-25,os,agriculture,iOS,84898
+64830242,2025-11-25,os,agriculture,Macintosh,78891
+64830243,2025-11-25,os,agriculture,Android,41686
+64830244,2025-11-25,os,agriculture,Linux,35647
+64830245,2025-11-25,os,agriculture,Chrome OS,9057
+64830246,2025-11-25,os,agriculture,(not set),1526
+64830247,2025-11-25,os,agriculture,BlackBerry,121
+64763198,2025-11-24,os,agriculture,Windows,416647
+64763199,2025-11-24,os,agriculture,iOS,85738
+64763200,2025-11-24,os,agriculture,Macintosh,82519
+64763201,2025-11-24,os,agriculture,Android,41139
+64763202,2025-11-24,os,agriculture,Linux,11768
+64763203,2025-11-24,os,agriculture,Chrome OS,11016
+64763204,2025-11-24,os,agriculture,(not set),1267
+64708039,2025-11-23,os,agriculture,Windows,309957
+64708040,2025-11-23,os,agriculture,iOS,81669
+64708041,2025-11-23,os,agriculture,Macintosh,62476
+64708042,2025-11-23,os,agriculture,Android,38319
+64708043,2025-11-23,os,agriculture,Linux,10530
+64708044,2025-11-23,os,agriculture,Chrome OS,3072
+64708045,2025-11-23,os,agriculture,(not set),1284
+64645168,2025-11-22,os,agriculture,Windows,422451
+64645169,2025-11-22,os,agriculture,iOS,79787
+64645170,2025-11-22,os,agriculture,Macintosh,68206
+64645171,2025-11-22,os,agriculture,Android,37237
+64645172,2025-11-22,os,agriculture,Linux,9848
+64645173,2025-11-22,os,agriculture,Chrome OS,2236
+64645175,2025-11-22,os,agriculture,(not set),910
+64579387,2025-11-21,os,agriculture,Windows,529554
+64579388,2025-11-21,os,agriculture,iOS,79871
+64579389,2025-11-21,os,agriculture,Macintosh,73378
+64579390,2025-11-21,os,agriculture,Android,38993
+64579391,2025-11-21,os,agriculture,(other),17684
+64579392,2025-11-21,os,agriculture,Chrome OS,13998
+64579393,2025-11-21,os,agriculture,Linux,11646
+64579395,2025-11-21,os,agriculture,,896
+64645174,2025-11-21,os,agriculture,(not set),1000
+64508927,2025-11-20,os,agriculture,Windows,423351
+64508928,2025-11-20,os,agriculture,iOS,87280
+64508929,2025-11-20,os,agriculture,Macintosh,78441
+64508930,2025-11-20,os,agriculture,Android,41361
+64508931,2025-11-20,os,agriculture,Chrome OS,19065
+64508932,2025-11-20,os,agriculture,(other),13099
+64508933,2025-11-20,os,agriculture,Linux,12697
+64508935,2025-11-20,os,agriculture,,1112
+64579394,2025-11-20,os,agriculture,(not set),1194
+64442173,2025-11-19,os,agriculture,Windows,561137
+64442174,2025-11-19,os,agriculture,iOS,84741
+64442175,2025-11-19,os,agriculture,Macintosh,76980
+64442176,2025-11-19,os,agriculture,Android,43787
+64442177,2025-11-19,os,agriculture,(other),18904
+64442178,2025-11-19,os,agriculture,Chrome OS,18499
+64442179,2025-11-19,os,agriculture,Linux,12818
+64442181,2025-11-19,os,agriculture,,1080
+64508934,2025-11-19,os,agriculture,(not set),1221
+64370608,2025-11-18,os,agriculture,Windows,490440
+64370609,2025-11-18,os,agriculture,iOS,94917
+64370610,2025-11-18,os,agriculture,Macintosh,86117
+64370611,2025-11-18,os,agriculture,Android,49457
+64370612,2025-11-18,os,agriculture,(other),17793
+64370613,2025-11-18,os,agriculture,Chrome OS,19198
+64370614,2025-11-18,os,agriculture,Linux,12637
+64370615,2025-11-18,os,agriculture,,1133
+64442180,2025-11-18,os,agriculture,(not set),1247
+64299634,2025-11-17,os,agriculture,Windows,584787
+64299635,2025-11-17,os,agriculture,iOS,94108
+64299636,2025-11-17,os,agriculture,Macintosh,82964
+64299637,2025-11-17,os,agriculture,Android,48891
+64299638,2025-11-17,os,agriculture,Chrome OS,16859
+64299639,2025-11-17,os,agriculture,Linux,13963
+64299640,2025-11-17,os,agriculture,(not set),1338
+64237216,2025-11-16,os,agriculture,Windows,566412
+64237217,2025-11-16,os,agriculture,iOS,87936
+64237218,2025-11-16,os,agriculture,Macintosh,66074
+64237219,2025-11-16,os,agriculture,Android,46369
+64237220,2025-11-16,os,agriculture,Linux,10869
+64237221,2025-11-16,os,agriculture,Chrome OS,3764
+64237222,2025-11-16,os,agriculture,(not set),1128
+64175296,2025-11-15,os,agriculture,Windows,605705
+64175297,2025-11-15,os,agriculture,iOS,88907
+64175298,2025-11-15,os,agriculture,Macintosh,67378
+64175299,2025-11-15,os,agriculture,Android,45265
+64175300,2025-11-15,os,agriculture,Linux,10518
+64175301,2025-11-15,os,agriculture,Chrome OS,2479
+64175302,2025-11-15,os,agriculture,(not set),977
+64109467,2025-11-14,os,agriculture,Windows,581977
+64109468,2025-11-14,os,agriculture,iOS,97130
+64109469,2025-11-14,os,agriculture,Macintosh,92728
+64109470,2025-11-14,os,agriculture,Android,52251
+64109471,2025-11-14,os,agriculture,Chrome OS,14436
+64109472,2025-11-14,os,agriculture,Linux,11153
+64109474,2025-11-14,os,agriculture,(not set),1076
+64032641,2025-11-13,os,agriculture,Windows,557042
+64032642,2025-11-13,os,agriculture,iOS,112212
+64032643,2025-11-13,os,agriculture,Macintosh,106550
+64032644,2025-11-13,os,agriculture,Android,62907
+64032645,2025-11-13,os,agriculture,(other),22870
+64032646,2025-11-13,os,agriculture,Chrome OS,18481
+64032647,2025-11-13,os,agriculture,Linux,11874
+64032648,2025-11-13,os,agriculture,,975
+64109473,2025-11-13,os,agriculture,(not set),1113
+63974788,2025-11-12,os,agriculture,Windows,455156
+63974789,2025-11-12,os,agriculture,iOS,108082
+63974790,2025-11-12,os,agriculture,Macintosh,107531
+63974791,2025-11-12,os,agriculture,Android,72982
+63974792,2025-11-12,os,agriculture,Chrome OS,16380
+63974793,2025-11-12,os,agriculture,Linux,11657
+63974794,2025-11-12,os,agriculture,(not set),1199
+63901440,2025-11-11,os,agriculture,Windows,476468
+63901441,2025-11-11,os,agriculture,iOS,103343
+63901442,2025-11-11,os,agriculture,Macintosh,91682
+63901443,2025-11-11,os,agriculture,Android,62747
+63901444,2025-11-11,os,agriculture,(other),19575
+63901445,2025-11-11,os,agriculture,Linux,13089
+63901446,2025-11-11,os,agriculture,Chrome OS,11782
+63901447,2025-11-11,os,agriculture,,1016
+63974795,2025-11-11,os,agriculture,(not set),1181
+63841560,2025-11-10,os,agriculture,Windows,685295
+63841561,2025-11-10,os,agriculture,iOS,127481
+63841562,2025-11-10,os,agriculture,Macintosh,121458
+63841563,2025-11-10,os,agriculture,Android,67956
+63841564,2025-11-10,os,agriculture,Chrome OS,14961
+63841565,2025-11-10,os,agriculture,Linux,11808
+63841566,2025-11-10,os,agriculture,(not set),1041
+63780145,2025-11-09,os,agriculture,Windows,810277
+63780146,2025-11-09,os,agriculture,iOS,137990
+63780147,2025-11-09,os,agriculture,Macintosh,107090
+63780148,2025-11-09,os,agriculture,Android,72707
+63780149,2025-11-09,os,agriculture,Linux,10839
+63780150,2025-11-09,os,agriculture,Chrome OS,3613
+63780151,2025-11-09,os,agriculture,(not set),917
+63728483,2025-11-08,os,agriculture,Windows,452409
+63728484,2025-11-08,os,agriculture,iOS,133775
+63728485,2025-11-08,os,agriculture,Macintosh,92240
+63728486,2025-11-08,os,agriculture,Android,69775
+63728487,2025-11-08,os,agriculture,Linux,12104
+63728488,2025-11-08,os,agriculture,Chrome OS,2550
+63728490,2025-11-08,os,agriculture,(not set),909
+63651186,2025-11-07,os,agriculture,Windows,551546
+63651187,2025-11-07,os,agriculture,iOS,143473
+63651188,2025-11-07,os,agriculture,Macintosh,99779
+63651189,2025-11-07,os,agriculture,Android,87349
+63651190,2025-11-07,os,agriculture,(other),31356
+63651191,2025-11-07,os,agriculture,Linux,15203
+63651192,2025-11-07,os,agriculture,Chrome OS,13531
+63651193,2025-11-07,os,agriculture,,680
+63728489,2025-11-07,os,agriculture,(not set),949
+63588796,2025-11-06,os,agriculture,Windows,433405
+63588797,2025-11-06,os,agriculture,iOS,131166
+63588798,2025-11-06,os,agriculture,Macintosh,96090
+63588799,2025-11-06,os,agriculture,Android,85559
+63588800,2025-11-06,os,agriculture,Chrome OS,15803
+63588801,2025-11-06,os,agriculture,Linux,11932
+63588802,2025-11-06,os,agriculture,(not set),1111
+63520405,2025-11-05,os,agriculture,Windows,391103
+63520406,2025-11-05,os,agriculture,iOS,125002
+63520407,2025-11-05,os,agriculture,Macintosh,89292
+63520408,2025-11-05,os,agriculture,Android,67865
+63520409,2025-11-05,os,agriculture,Chrome OS,15985
+63520410,2025-11-05,os,agriculture,Linux,12872
+63520411,2025-11-05,os,agriculture,(not set),964
+63458027,2025-11-04,os,agriculture,Windows,513821
+63458028,2025-11-04,os,agriculture,iOS,142876
+63458029,2025-11-04,os,agriculture,Macintosh,88275
+63458030,2025-11-04,os,agriculture,Android,77920
+63458031,2025-11-04,os,agriculture,Chrome OS,14056
+63458032,2025-11-04,os,agriculture,Linux,12366
+63458033,2025-11-04,os,agriculture,(not set),981
+63385229,2025-11-03,os,agriculture,Windows,664017
+63385230,2025-11-03,os,agriculture,iOS,138899
+63385231,2025-11-03,os,agriculture,Macintosh,96609
+63385232,2025-11-03,os,agriculture,Android,74648
+63385233,2025-11-03,os,agriculture,(other),35357
+63385234,2025-11-03,os,agriculture,Linux,11557
+63385235,2025-11-03,os,agriculture,Chrome OS,14068
+63385236,2025-11-03,os,agriculture,,771
+63440603,2025-11-03,os,agriculture,(not set),1056
+63326408,2025-11-02,os,agriculture,Windows,412186
+63326409,2025-11-02,os,agriculture,iOS,134024
+63326410,2025-11-02,os,agriculture,Android,77777
+63326411,2025-11-02,os,agriculture,Macintosh,70735
+63326412,2025-11-02,os,agriculture,Linux,10638
+63326413,2025-11-02,os,agriculture,Chrome OS,3687
+63326414,2025-11-02,os,agriculture,(not set),1089
+63272771,2025-11-01,os,agriculture,Windows,340660
+63272772,2025-11-01,os,agriculture,iOS,134146
+63272773,2025-11-01,os,agriculture,Android,80865
+63272774,2025-11-01,os,agriculture,Macintosh,56376
+63272775,2025-11-01,os,agriculture,Linux,9393
+63272776,2025-11-01,os,agriculture,Chrome OS,2389
+63272777,2025-11-01,os,agriculture,(not set),980
+63210749,2025-10-31,os,agriculture,Windows,449554
+63210750,2025-10-31,os,agriculture,iOS,144747
+63210751,2025-10-31,os,agriculture,Macintosh,81301
+63210752,2025-10-31,os,agriculture,Android,76885
+63210753,2025-10-31,os,agriculture,Linux,12453
+63210754,2025-10-31,os,agriculture,Chrome OS,9520
+63210756,2025-10-31,os,agriculture,(not set),926
+63134642,2025-10-30,os,agriculture,Windows,401415
+63134643,2025-10-30,os,agriculture,iOS,170014
+63134644,2025-10-30,os,agriculture,Macintosh,103760
+63134645,2025-10-30,os,agriculture,Android,78526
+63134646,2025-10-30,os,agriculture,(other),25586
+63134647,2025-10-30,os,agriculture,Linux,14322
+63134648,2025-10-30,os,agriculture,Chrome OS,14340
+63134649,2025-10-30,os,agriculture,,926
+63210755,2025-10-30,os,agriculture,(not set),1095
+63069749,2025-10-29,os,agriculture,Windows,386891
+63069750,2025-10-29,os,agriculture,iOS,203881
+63069751,2025-10-29,os,agriculture,Macintosh,109627
+63069752,2025-10-29,os,agriculture,Android,107226
+63069753,2025-10-29,os,agriculture,Chrome OS,15316
+63069754,2025-10-29,os,agriculture,Linux,12752
+63069755,2025-10-29,os,agriculture,(not set),1208
+62997301,2025-10-28,os,agriculture,Windows,498514
+62997302,2025-10-28,os,agriculture,iOS,254131
+62997303,2025-10-28,os,agriculture,Android,121497
+62997304,2025-10-28,os,agriculture,Macintosh,93165
+62997305,2025-10-28,os,agriculture,Chrome OS,15562
+62997306,2025-10-28,os,agriculture,Linux,14739
+62997307,2025-10-28,os,agriculture,(not set),885
+62926998,2025-10-27,os,agriculture,Windows,441237
+62926999,2025-10-27,os,agriculture,iOS,261182
+62927000,2025-10-27,os,agriculture,Android,126165
+62927001,2025-10-27,os,agriculture,Macintosh,92371
+62927002,2025-10-27,os,agriculture,Chrome OS,15741
+62927003,2025-10-27,os,agriculture,Linux,12348
+62927004,2025-10-27,os,agriculture,(not set),998
+62868011,2025-10-26,os,agriculture,Windows,344995
+62868012,2025-10-26,os,agriculture,iOS,176855
+62868013,2025-10-26,os,agriculture,Android,94158
+62868014,2025-10-26,os,agriculture,Macintosh,65715
+62868015,2025-10-26,os,agriculture,Linux,26600
+62868016,2025-10-26,os,agriculture,Chrome OS,3624
+62868017,2025-10-26,os,agriculture,(not set),1325
+62812255,2025-10-25,os,agriculture,Windows,336560
+62812256,2025-10-25,os,agriculture,iOS,97243
+62812257,2025-10-25,os,agriculture,Macintosh,52674
+62812258,2025-10-25,os,agriculture,Android,47019
+62812259,2025-10-25,os,agriculture,Linux,36117
+62812260,2025-10-25,os,agriculture,Chrome OS,2182
+62812261,2025-10-25,os,agriculture,(not set),1057
+62812262,2025-10-25,os,agriculture,BlackBerry,99
+62751252,2025-10-24,os,agriculture,Windows,349667
+62751253,2025-10-24,os,agriculture,iOS,92628
+62751254,2025-10-24,os,agriculture,Macintosh,68863
+62751255,2025-10-24,os,agriculture,Android,42990
+62751256,2025-10-24,os,agriculture,Linux,13868
+62751257,2025-10-24,os,agriculture,Chrome OS,11365
+62751258,2025-10-24,os,agriculture,(not set),748
+62683236,2025-10-23,os,agriculture,Windows,390533
+62683237,2025-10-23,os,agriculture,iOS,99758
+62683238,2025-10-23,os,agriculture,Macintosh,77367
+62683239,2025-10-23,os,agriculture,Android,49376
+62683240,2025-10-23,os,agriculture,Chrome OS,14886
+62683241,2025-10-23,os,agriculture,Linux,12064
+62683242,2025-10-23,os,agriculture,(not set),870
+62618088,2025-10-22,os,agriculture,Windows,417918
+62618089,2025-10-22,os,agriculture,iOS,100349
+62618090,2025-10-22,os,agriculture,Macintosh,94836
+62618091,2025-10-22,os,agriculture,Android,51153
+62618092,2025-10-22,os,agriculture,Chrome OS,14275
+62618093,2025-10-22,os,agriculture,Linux,12023
+62618094,2025-10-22,os,agriculture,(not set),954
+62543814,2025-10-21,os,agriculture,Windows,433291
+62543815,2025-10-21,os,agriculture,Macintosh,101031
+62543816,2025-10-21,os,agriculture,iOS,92905
+62543817,2025-10-21,os,agriculture,Android,45860
+62543818,2025-10-21,os,agriculture,Linux,22069
+62543819,2025-10-21,os,agriculture,Chrome OS,15135
+62543820,2025-10-21,os,agriculture,(not set),882
+62471076,2025-10-20,os,agriculture,Windows,368541
+62471077,2025-10-20,os,agriculture,Macintosh,110562
+62471078,2025-10-20,os,agriculture,iOS,95227
+62471079,2025-10-20,os,agriculture,Android,45923
+62471080,2025-10-20,os,agriculture,Chrome OS,11217
+62471081,2025-10-20,os,agriculture,Linux,10136
+62471082,2025-10-20,os,agriculture,(not set),893
+62421846,2025-10-19,os,agriculture,Windows,224231
+62421847,2025-10-19,os,agriculture,Macintosh,90958
+62421848,2025-10-19,os,agriculture,iOS,87234
+62421849,2025-10-19,os,agriculture,Android,42202
+62421850,2025-10-19,os,agriculture,Linux,9166
+62421851,2025-10-19,os,agriculture,Chrome OS,3110
+62421852,2025-10-19,os,agriculture,(not set),940
+62369070,2025-10-18,os,agriculture,Windows,167558
+62369071,2025-10-18,os,agriculture,iOS,92524
+62369072,2025-10-18,os,agriculture,Macintosh,69260
+62369073,2025-10-18,os,agriculture,Android,40373
+62369074,2025-10-18,os,agriculture,Linux,14810
+62369075,2025-10-18,os,agriculture,Chrome OS,2032
+62369076,2025-10-18,os,agriculture,(not set),1037
+62300281,2025-10-17,os,agriculture,Windows,206698
+62300282,2025-10-17,os,agriculture,iOS,92881
+62300283,2025-10-17,os,agriculture,Macintosh,75932
+62300284,2025-10-17,os,agriculture,Android,43220
+62300285,2025-10-17,os,agriculture,Linux,17913
+62300286,2025-10-17,os,agriculture,Chrome OS,10133
+62300287,2025-10-17,os,agriculture,(not set),989
+62231679,2025-10-16,os,agriculture,Windows,251639
+62231680,2025-10-16,os,agriculture,iOS,93180
+62231681,2025-10-16,os,agriculture,Macintosh,70514
+62231682,2025-10-16,os,agriculture,Android,42059
+62231683,2025-10-16,os,agriculture,Linux,19339
+62231684,2025-10-16,os,agriculture,Chrome OS,13007
+62231685,2025-10-16,os,agriculture,(not set),1016
+62164271,2025-10-15,os,agriculture,Windows,312006
+62164272,2025-10-15,os,agriculture,iOS,93025
+62164273,2025-10-15,os,agriculture,Macintosh,66763
+62164274,2025-10-15,os,agriculture,Android,42393
+62164275,2025-10-15,os,agriculture,Chrome OS,13626
+62164276,2025-10-15,os,agriculture,Linux,11482
+62164278,2025-10-15,os,agriculture,(not set),1011
+62094695,2025-10-14,os,agriculture,Windows,292082
+62094696,2025-10-14,os,agriculture,iOS,95476
+62094697,2025-10-14,os,agriculture,Macintosh,69316
+62094698,2025-10-14,os,agriculture,Android,44666
+62094699,2025-10-14,os,agriculture,Chrome OS,13074
+62094700,2025-10-14,os,agriculture,Linux,12068
+62094701,2025-10-14,os,agriculture,(other),10296
+62094702,2025-10-14,os,agriculture,,1007
+62164277,2025-10-14,os,agriculture,(not set),1063
+62029225,2025-10-13,os,agriculture,Windows,396749
+62029226,2025-10-13,os,agriculture,iOS,100809
+62029227,2025-10-13,os,agriculture,Macintosh,66916
+62029228,2025-10-13,os,agriculture,Android,48595
+62029229,2025-10-13,os,agriculture,Linux,11803
+62029230,2025-10-13,os,agriculture,Chrome OS,8754
+62029231,2025-10-13,os,agriculture,(not set),866
+61969980,2025-10-12,os,agriculture,Windows,349813
+61969981,2025-10-12,os,agriculture,iOS,96544
+61969982,2025-10-12,os,agriculture,Macintosh,51114
+61969983,2025-10-12,os,agriculture,Android,42703
+61969984,2025-10-12,os,agriculture,Linux,14920
+61969985,2025-10-12,os,agriculture,Chrome OS,2679
+61969986,2025-10-12,os,agriculture,(not set),816
+61915969,2025-10-11,os,agriculture,Windows,324660
+61915970,2025-10-11,os,agriculture,iOS,96255
+61915971,2025-10-11,os,agriculture,Android,41621
+61915972,2025-10-11,os,agriculture,Macintosh,41055
+61915973,2025-10-11,os,agriculture,Linux,18628
+61915974,2025-10-11,os,agriculture,Chrome OS,1953
+61915975,2025-10-11,os,agriculture,(not set),697
+61852556,2025-10-10,os,agriculture,Windows,300338
+61852557,2025-10-10,os,agriculture,iOS,102622
+61852558,2025-10-10,os,agriculture,Macintosh,46659
+61852559,2025-10-10,os,agriculture,Android,45176
+61852560,2025-10-10,os,agriculture,Linux,12381
+61852561,2025-10-10,os,agriculture,Chrome OS,9297
+61852562,2025-10-10,os,agriculture,(not set),1050
+61780937,2025-10-09,os,agriculture,Windows,488214
+61780938,2025-10-09,os,agriculture,iOS,116852
+61780939,2025-10-09,os,agriculture,Android,72129
+61780940,2025-10-09,os,agriculture,Macintosh,43858
+61780941,2025-10-09,os,agriculture,Chrome OS,13949
+61780942,2025-10-09,os,agriculture,Linux,12103
+61780943,2025-10-09,os,agriculture,(not set),1095
+61709416,2025-10-08,os,agriculture,Windows,506035
+61709417,2025-10-08,os,agriculture,iOS,119834
+61709418,2025-10-08,os,agriculture,Macintosh,59274
+61709419,2025-10-08,os,agriculture,Android,57818
+61709420,2025-10-08,os,agriculture,Chrome OS,14088
+61709421,2025-10-08,os,agriculture,Linux,13214
+61709422,2025-10-08,os,agriculture,(not set),1027
+61641908,2025-10-07,os,agriculture,Windows,597037
+61641909,2025-10-07,os,agriculture,iOS,134335
+61641910,2025-10-07,os,agriculture,Macintosh,65824
+61641911,2025-10-07,os,agriculture,Android,57517
+61641912,2025-10-07,os,agriculture,Chrome OS,14552
+61641913,2025-10-07,os,agriculture,Linux,12487
+61641914,2025-10-07,os,agriculture,(not set),930
+61572746,2025-10-06,os,agriculture,Windows,592012
+61572747,2025-10-06,os,agriculture,iOS,146265
+61572748,2025-10-06,os,agriculture,Android,66742
+61572749,2025-10-06,os,agriculture,Macintosh,66450
+61572750,2025-10-06,os,agriculture,Chrome OS,14410
+61572751,2025-10-06,os,agriculture,Linux,11266
+61572752,2025-10-06,os,agriculture,(not set),999
+61511828,2025-10-05,os,agriculture,Windows,514602
+61511829,2025-10-05,os,agriculture,iOS,148544
+61511830,2025-10-05,os,agriculture,Android,69252
+61511831,2025-10-05,os,agriculture,Macintosh,50717
+61511832,2025-10-05,os,agriculture,Linux,10206
+61511833,2025-10-05,os,agriculture,Chrome OS,3592
+61511834,2025-10-05,os,agriculture,(not set),1006
+61455608,2025-10-04,os,agriculture,Windows,381784
+61455609,2025-10-04,os,agriculture,iOS,190126
+61455610,2025-10-04,os,agriculture,Android,70763
+61455611,2025-10-04,os,agriculture,Macintosh,44209
+61455612,2025-10-04,os,agriculture,Linux,11009
+61455613,2025-10-04,os,agriculture,Chrome OS,2414
+61455614,2025-10-04,os,agriculture,(not set),759
+61391177,2025-10-03,os,agriculture,Windows,348207
+61391178,2025-10-03,os,agriculture,iOS,329765
+61391179,2025-10-03,os,agriculture,Android,115008
+61391180,2025-10-03,os,agriculture,Macintosh,69643
+61391181,2025-10-03,os,agriculture,Linux,14098
+61391182,2025-10-03,os,agriculture,Chrome OS,13158
+61391183,2025-10-03,os,agriculture,(not set),784
+61323558,2025-10-02,os,agriculture,iOS,544086
+61323559,2025-10-02,os,agriculture,Windows,409140
+61323560,2025-10-02,os,agriculture,Android,169026
+61323561,2025-10-02,os,agriculture,Macintosh,89955
+61323562,2025-10-02,os,agriculture,Linux,16243
+61323563,2025-10-02,os,agriculture,Chrome OS,15400
+61323564,2025-10-02,os,agriculture,(not set),887
+61188588,2025-10-01,os,agriculture,Windows,452625
+61188589,2025-10-01,os,agriculture,iOS,246432
+61188591,2025-10-01,os,agriculture,Android,104476
+61188593,2025-10-01,os,agriculture,Macintosh,74575
+61188595,2025-10-01,os,agriculture,(other),35488
+61188597,2025-10-01,os,agriculture,Linux,15577
+61188599,2025-10-01,os,agriculture,Chrome OS,15516
+61188602,2025-10-01,os,agriculture,,687
+61296328,2025-10-01,os,agriculture,(not set),966
+61188587,2025-09-30,os,agriculture,Windows,453060
+61188590,2025-09-30,os,agriculture,iOS,143487
+61188592,2025-09-30,os,agriculture,Macintosh,67709
+61188594,2025-09-30,os,agriculture,Android,65213
+61188596,2025-09-30,os,agriculture,Chrome OS,16449
+61188598,2025-09-30,os,agriculture,Linux,13108
+61188600,2025-09-30,os,agriculture,(not set),1159
+61113657,2025-09-29,os,agriculture,Windows,473427
+61113658,2025-09-29,os,agriculture,iOS,140371
+61113659,2025-09-29,os,agriculture,Macintosh,69414
+61113660,2025-09-29,os,agriculture,Android,69602
+61113661,2025-09-29,os,agriculture,(other),18792
+61113662,2025-09-29,os,agriculture,Linux,13775
+61113663,2025-09-29,os,agriculture,Chrome OS,14302
+61113664,2025-09-29,os,agriculture,,828
+61188601,2025-09-29,os,agriculture,(not set),952
+61054829,2025-09-28,os,agriculture,iOS,124460
+61054830,2025-09-28,os,agriculture,Windows,112783
+61054831,2025-09-28,os,agriculture,Android,61694
+61054832,2025-09-28,os,agriculture,Macintosh,46382
+61054833,2025-09-28,os,agriculture,Linux,14498
+61054834,2025-09-28,os,agriculture,Chrome OS,3681
+61054835,2025-09-28,os,agriculture,(not set),1108
+61000154,2025-09-27,os,agriculture,Windows,178507
+61000155,2025-09-27,os,agriculture,iOS,107662
+61000156,2025-09-27,os,agriculture,Android,52846
+61000157,2025-09-27,os,agriculture,Macintosh,33622
+61000158,2025-09-27,os,agriculture,Linux,12437
+61000159,2025-09-27,os,agriculture,Chrome OS,2496
+61000160,2025-09-27,os,agriculture,(not set),973
+60933417,2025-09-26,os,agriculture,Windows,433034
+60933418,2025-09-26,os,agriculture,iOS,115246
+60933419,2025-09-26,os,agriculture,Android,61154
+60933420,2025-09-26,os,agriculture,Macintosh,51098
+60933421,2025-09-26,os,agriculture,Linux,28020
+60933422,2025-09-26,os,agriculture,Chrome OS,11887
+60933424,2025-09-26,os,agriculture,(not set),1427
+60860163,2025-09-25,os,agriculture,Windows,369953
+60860164,2025-09-25,os,agriculture,iOS,108265
+60860165,2025-09-25,os,agriculture,Macintosh,56911
+60860166,2025-09-25,os,agriculture,Android,52939
+60860167,2025-09-25,os,agriculture,Linux,42218
+60860168,2025-09-25,os,agriculture,Chrome OS,15878
+60860169,2025-09-25,os,agriculture,(other),9205
+60860170,2025-09-25,os,agriculture,,1367
+60860171,2025-09-25,os,agriculture,BlackBerry,168
+60933423,2025-09-25,os,agriculture,(not set),1427
+60790387,2025-09-24,os,agriculture,Windows,445877
+60790388,2025-09-24,os,agriculture,iOS,100276
+60790389,2025-09-24,os,agriculture,Macintosh,57767
+60790390,2025-09-24,os,agriculture,Android,49594
+60790391,2025-09-24,os,agriculture,Linux,16450
+60790392,2025-09-24,os,agriculture,Chrome OS,16035
+60790394,2025-09-24,os,agriculture,(not set),1020
+60720997,2025-09-23,os,agriculture,Windows,469277
+60720998,2025-09-23,os,agriculture,iOS,107672
+60720999,2025-09-23,os,agriculture,Macintosh,62864
+60721000,2025-09-23,os,agriculture,Android,51433
+60721001,2025-09-23,os,agriculture,(other),13512
+60721002,2025-09-23,os,agriculture,Linux,13610
+60721003,2025-09-23,os,agriculture,Chrome OS,14626
+60721005,2025-09-23,os,agriculture,,1036
+60790393,2025-09-23,os,agriculture,(not set),1124
+60644497,2025-09-22,os,agriculture,Windows,452826
+60644498,2025-09-22,os,agriculture,iOS,116778
+60644499,2025-09-22,os,agriculture,Android,60739
+60644500,2025-09-22,os,agriculture,Macintosh,55842
+60644501,2025-09-22,os,agriculture,Linux,14512
+60644502,2025-09-22,os,agriculture,Chrome OS,14564
+60644503,2025-09-22,os,agriculture,(other),12266
+60644504,2025-09-22,os,agriculture,,1164
+60721004,2025-09-22,os,agriculture,(not set),1237
+60595119,2025-09-21,os,agriculture,Windows,290784
+60595120,2025-09-21,os,agriculture,iOS,94190
+60595121,2025-09-21,os,agriculture,Android,47012
+60595122,2025-09-21,os,agriculture,Macintosh,35544
+60595123,2025-09-21,os,agriculture,Linux,11422
+60595124,2025-09-21,os,agriculture,Chrome OS,3355
+60595125,2025-09-21,os,agriculture,(not set),965
+60537784,2025-09-20,os,agriculture,Windows,281744
+60537785,2025-09-20,os,agriculture,iOS,94577
+60537786,2025-09-20,os,agriculture,Android,47331
+60537787,2025-09-20,os,agriculture,Macintosh,34571
+60537788,2025-09-20,os,agriculture,Linux,13385
+60537789,2025-09-20,os,agriculture,Chrome OS,2308
+60537790,2025-09-20,os,agriculture,(not set),998
+60472763,2025-09-19,os,agriculture,Windows,368420
+60472764,2025-09-19,os,agriculture,iOS,100443
+60472765,2025-09-19,os,agriculture,Macintosh,54576
+60472766,2025-09-19,os,agriculture,Android,46983
+60472767,2025-09-19,os,agriculture,Chrome OS,12241
+60472768,2025-09-19,os,agriculture,Linux,11319
+60472769,2025-09-19,os,agriculture,(not set),1100
+60399956,2025-09-18,os,agriculture,Windows,402407
+60399957,2025-09-18,os,agriculture,iOS,99824
+60399958,2025-09-18,os,agriculture,Macintosh,63890
+60399959,2025-09-18,os,agriculture,Android,52643
+60399960,2025-09-18,os,agriculture,Linux,16083
+60399961,2025-09-18,os,agriculture,Chrome OS,14404
+60399963,2025-09-18,os,agriculture,(not set),921
+60320510,2025-09-17,os,agriculture,Windows,390411
+60320511,2025-09-17,os,agriculture,iOS,102331
+60320512,2025-09-17,os,agriculture,Macintosh,62277
+60320513,2025-09-17,os,agriculture,Android,53568
+60320514,2025-09-17,os,agriculture,Linux,16345
+60320515,2025-09-17,os,agriculture,Chrome OS,15342
+60320516,2025-09-17,os,agriculture,(other),8257
+60320517,2025-09-17,os,agriculture,,880
+60399962,2025-09-17,os,agriculture,(not set),931
+60259590,2025-09-16,os,agriculture,Windows,409793
+60259591,2025-09-16,os,agriculture,iOS,107427
+60259592,2025-09-16,os,agriculture,Macintosh,61462
+60259593,2025-09-16,os,agriculture,Android,53629
+60259594,2025-09-16,os,agriculture,Linux,19232
+60259595,2025-09-16,os,agriculture,Chrome OS,16234
+60259596,2025-09-16,os,agriculture,(not set),1200
+60193810,2025-09-15,os,agriculture,Windows,415163
+60193811,2025-09-15,os,agriculture,iOS,101469
+60193812,2025-09-15,os,agriculture,Macintosh,56655
+60193813,2025-09-15,os,agriculture,Android,52071
+60193814,2025-09-15,os,agriculture,Chrome OS,14921
+60193815,2025-09-15,os,agriculture,Linux,11794
+60193816,2025-09-15,os,agriculture,(not set),969
+60135817,2025-09-14,os,agriculture,Windows,94366
+60135818,2025-09-14,os,agriculture,iOS,94244
+60135819,2025-09-14,os,agriculture,Android,46622
+60135820,2025-09-14,os,agriculture,Macintosh,46335
+60135821,2025-09-14,os,agriculture,Linux,8647
+60135822,2025-09-14,os,agriculture,Chrome OS,3403
+60135823,2025-09-14,os,agriculture,(not set),1147
+60081424,2025-09-13,os,agriculture,Windows,164004
+60081425,2025-09-13,os,agriculture,iOS,91411
+60081426,2025-09-13,os,agriculture,Android,44563
+60081427,2025-09-13,os,agriculture,Macintosh,29779
+60081428,2025-09-13,os,agriculture,Linux,8778
+60081429,2025-09-13,os,agriculture,Chrome OS,2155
+60081430,2025-09-13,os,agriculture,(not set),977
+60016233,2025-09-12,os,agriculture,Windows,331824
+60016234,2025-09-12,os,agriculture,iOS,95921
+60016235,2025-09-12,os,agriculture,Android,49220
+60016236,2025-09-12,os,agriculture,Macintosh,43373
+60016237,2025-09-12,os,agriculture,Chrome OS,12952
+60016238,2025-09-12,os,agriculture,Linux,10661
+60016239,2025-09-12,os,agriculture,(not set),915
+59939720,2025-09-11,os,agriculture,Windows,265591
+59939721,2025-09-11,os,agriculture,iOS,96699
+59939722,2025-09-11,os,agriculture,Macintosh,47602
+59939723,2025-09-11,os,agriculture,Android,46640
+59939724,2025-09-11,os,agriculture,Chrome OS,15647
+59939725,2025-09-11,os,agriculture,Linux,11174
+59939726,2025-09-11,os,agriculture,(not set),1023
+59863125,2025-09-10,os,agriculture,Windows,273545
+59863126,2025-09-10,os,agriculture,iOS,97328
+59863127,2025-09-10,os,agriculture,Macintosh,52311
+59863128,2025-09-10,os,agriculture,Android,49921
+59863129,2025-09-10,os,agriculture,Chrome OS,15365
+59863130,2025-09-10,os,agriculture,Linux,10707
+59863131,2025-09-10,os,agriculture,(other),4815
+59863133,2025-09-10,os,agriculture,,945
+59939727,2025-09-10,os,agriculture,(not set),972
+59786524,2025-09-09,os,agriculture,Windows,270840
+59786525,2025-09-09,os,agriculture,iOS,104073
+59786526,2025-09-09,os,agriculture,Macintosh,57880
+59786527,2025-09-09,os,agriculture,Android,50957
+59786528,2025-09-09,os,agriculture,Chrome OS,16044
+59786529,2025-09-09,os,agriculture,Linux,10125
+59786530,2025-09-09,os,agriculture,(other),5917
+59786531,2025-09-09,os,agriculture,,1266
+59863132,2025-09-09,os,agriculture,(not set),1316
+59722721,2025-09-08,os,agriculture,Windows,427911
+59722722,2025-09-08,os,agriculture,iOS,104726
+59722723,2025-09-08,os,agriculture,Macintosh,59538
+59722724,2025-09-08,os,agriculture,Android,52933
+59722725,2025-09-08,os,agriculture,Chrome OS,14550
+59722726,2025-09-08,os,agriculture,(other),11834
+59722727,2025-09-08,os,agriculture,Linux,10974
+59722728,2025-09-08,os,agriculture,,901
+59786532,2025-09-08,os,agriculture,(not set),998

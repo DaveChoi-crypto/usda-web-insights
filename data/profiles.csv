@@ -1,0 +1,6 @@
+profile_id,profile,sessions,share_of_genuine,engaged_rate,predicted_likelihood,returning_share,mobile_share,top_pages,status
+P1,Returning US desktop,2034179.0,0.2949640266905904,0.6603784622690531,0.6541565256015559,0.372129263248595,0.0,"Homepage (80%), Press Releases (10%), Grants and Loans (6%)",well served
+P2,Returning US mobile,487885.0,0.07074526094406573,0.6420508931408017,0.6385665168325756,0.3168725881098105,1.0,"Homepage (71%), Grants and Loans (15%), Press Releases (9%)",well served
+P3,New US desktop,928106.0,0.13457905275577867,0.5583176921601627,0.557497600698049,0.18139966111448574,0.0,"Homepage (83%), Radio (10%), Press Releases (5%)",average
+P4,New US mobile,2162828.0,0.3136186421741431,0.5149877845117596,0.5165690262147438,0.19289609809982391,1.0,"Homepage (92%), Grants and Loans (7%), Radio (1%)",underserved
+P5,International,1283365.0,0.18609301743542211,0.40086023851359515,0.4047055505529859,0.21182529219327279,0.1894776622395032,"Homepage (55%), Radio (36%), Press Releases (9%)",underserved
