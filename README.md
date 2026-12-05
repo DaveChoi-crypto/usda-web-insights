@@ -12,7 +12,8 @@ The interactive app (`app.py`) presents the results and includes an AI advisor c
 ## Repository structure
 
 ```
-app.py                     Streamlit app (7 views incl. six-page explorer + AI advisor)
+app.py                     Streamlit app: 7 tabs (Overview, Six-page explorer, Bot screening,
+                           Predictive drivers, User profiles, Friction map, AI advisor)
 requirements.txt
 .streamlit/config.toml     app theme
 .streamlit/secrets.toml.example   template for the Groq API key (never commit the real key)
@@ -25,6 +26,7 @@ src/
   model_tuned.py           tuned Random Forest and tuned gradient boosting (classification), model comparison
   eda.py                   exploratory analysis tables for the six pages
   profiles.py              user profiles and friction map
+  whatif.py                logistic grid behind the what-if simulator
   build_knowledge.py       recommendations and the knowledge file that grounds the chatbot
 data/
   raw/USDA_Dataset_Raw.xlsx        USDA GA4 export (input)
@@ -37,6 +39,7 @@ data/
   model_comparison.csv, rf_importance.csv, tuned_params.json, rf_tuning_log.csv
   eda_*.csv                        exploratory analysis tables
   profiles.csv, friction_map.csv, recommendations.csv
+  whatif_grid.csv                  what-if simulator predictions (page x device x location x returning share x weekend)
   gsa_*.csv                        system-wide summaries
   advisor_knowledge.md             results summary used by the AI advisor
 docs/
@@ -54,6 +57,7 @@ python src/model.py data/usda_model.csv data
 python src/model_tuned.py data/usda_model.csv data
 python src/profiles.py data/usda_model.csv data
 python src/eda.py data/usda_model.csv data
+python src/whatif.py data/usda_model.csv data
 python src/gsa_summary.py data/gsa data/usda_clean.csv data
 python src/build_knowledge.py data
 streamlit run app.py
@@ -78,6 +82,7 @@ No bot labels exist, so screening combines transparent rules with an unsupervise
 - **Models**: weighted binomial GLM (logistic regression on rates, quasi-binomial errors) for effect sizes; a **tuned Random Forest classifier** (each cell expanded into engaged and not-engaged rows weighted by sessions) as the main predictor and for profile likelihoods; tuned gradient boosting as a check. Tuning uses a time-based validation split inside the training period (fit Sep 2025 to Feb 2026, validate Mar to May 2026).
 - **Validation**: train Sep 2025 to May 2026, test Jun to Sep 2026. Tuned Random Forest: AUC 0.647, log loss 0.644 (baseline 0.656), segment-level error 40% below the page-average baseline; tuned gradient boosting 24%; logistic 8%. See `data/model_comparison.csv`.
 - **Ranked drivers**: content area (45% of explained deviance), returning-user share (12%), US vs non-US (4%), month (4%), device (3%), weekend (1%). Details: `docs/model_notes.md`.
+- **What-if simulator**: the app's simulator reads `data/whatif_grid.csv`, built by `src/whatif.py` from a logistic model (page, device, US, returning share, weekend, page x mobile) fit on genuine traffic. We use the logistic model here because its estimate moves smoothly when one setting changes; the deep Random Forest jumps between neighbouring settings. Combinations with fewer than 5,000 genuine sessions show a warning.
 
 ## User profiles
 Groups of traffic (not individuals) built from the top drivers: Returning US desktop, Returning US mobile, New US desktop, New US mobile, International. A cell is "returning-heavy" when 25%+ of its users are returning. Each profile has a recommended service and an AI-support priority (`data/recommendations.csv`).
